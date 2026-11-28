@@ -1,0 +1,47 @@
+market_id,market_name,rank_base,rank_equal,rank_drop_whitespace,rank_drop_pull,rank_drop_emerging,rank_drop_exit,rank_drop_talent,rank_drop_buyer,rank_drop_leadership,robust
+1001,Revenue Intelligence,1,1,1,1,1,1,1,1,1,True
+1051,Email Security,2,4,2,4,2,4,2,2,3,True
+1054,Reverse ETL,3,11,7,5,3,2,3,3,2,True
+1039,Quality Management,4,3,11,2,5,8,5,4,5,True
+1026,Legal Billing,5,2,5,3,15,6,10,5,7,True
+1053,Data Clean Rooms,6,8,6,8,14,5,6,8,4,True
+1002,Procurement Orchestration,7,14,25,7,13,3,4,9,6,False
+1021,API Security,8,10,12,12,9,7,9,6,8,True
+1050,Identity Governance,9,5,16,6,12,9,15,15,11,False
+1023,Vector Databases,10,6,9,11,11,15,17,10,14,False
+1027,Restaurant Inventory,11,20,17,17,6,18,8,7,13,False
+1033,Subscription Billing,12,9,4,22,17,10,11,14,12,False
+1015,Board Portal,13,7,3,10,19,17,18,17,9,False
+1031,Sales Engagement,14,28,30,18,10,19,7,13,10,False
+1003,Clinical Trial Management,15,15,36,16,4,14,12,20,15,False
+1022,Secrets Management,16,19,20,23,8,11,14,11,17,False
+1030,E-Signature,17,29,31,15,16,12,16,12,16,False
+1044,Digital Asset Management,18,17,37,13,7,16,19,19,18,False
+1034,Accounts Payable Automation,19,31,39,9,24,13,13,16,19,False
+1036,Treasury Management,20,12,14,20,20,20,22,21,22,False
+1035,Expense Management,21,22,22,14,21,23,20,18,21,False
+1046,Session Replay,22,16,8,25,22,21,25,22,20,False
+1016,Carbon Accounting,23,27,24,21,30,22,21,23,23,False
+1024,LLM Observability,24,30,44,19,23,24,23,25,25,False
+1043,Survey Software,25,26,15,29,25,33,27,24,24,False
+1049,Cloud Cost Management,26,13,10,34,27,25,30,27,29,False
+1025,Dental Practice Management,27,25,41,24,26,29,24,31,33,False
+1047,Load Testing,28,23,13,26,35,35,28,33,26,False
+1019,Employee Recognition,29,18,21,27,28,36,29,34,34,False
+1032,Conversation Intelligence,30,42,38,33,29,28,26,28,28,False
+1011,Lab Information Management,31,40,45,30,18,26,33,26,31,False
+1042,Learning Experience Platforms,32,33,27,35,32,27,36,32,27,False
+1041,Background Screening,33,36,18,41,31,32,31,29,30,False
+1018,Customer Success Platforms,34,32,26,28,36,30,35,30,32,False
+1004,Construction Estimating,35,34,40,32,34,34,34,35,37,False
+1040,Shift Scheduling,36,21,19,37,37,37,43,38,38,False
+1014,Grant Management,37,44,42,36,44,31,32,37,35,False
+1020,Visitor Management,38,35,23,40,40,38,38,36,39,False
+1028,Property Management,39,24,32,31,41,40,40,41,40,False
+1017,Product Analytics,40,41,43,39,33,41,37,39,36,False
+1045,Headless CMS,41,37,33,45,39,39,39,43,41,False
+1052,Penetration Testing Platforms,42,39,29,42,43,43,42,40,42,False
+1037,Warehouse Management,43,46,28,46,45,42,41,42,43,False
+1038,Route Optimization,44,38,35,43,42,44,45,44,44,False
+1048,Incident Management,45,43,34,38,46,46,46,45,45,False
+1029,Hotel Channel Managers,46,45,46,44,38,45,44,46,46,False

@@ -1,0 +1,198 @@
+market_id,vendor_name,domain,harmonic_urn,founded_year,headcount,headcount_added_365d,headcount_growth_365d,stage,last_funding_date
+1001,Quaquazen,quaquazen.com,urn:harmonic:company:5005,2020,884,276,45.3,Series A,2025-07-01
+1001,Oxvexdar,oxvexdar.com,urn:harmonic:company:5006,2023,547,219,66.6,Seed,2025-04-01
+1001,Lynortra,lynortra.com,urn:harmonic:company:5007,2020,466,130,38.8,Series B,2026-07-01
+1001,Kavexlum,kavexlum.com,urn:harmonic:company:5002,2023,462,90,24.2,Pre-Seed,2024-06-01
+1001,Panorly,panorly.com,urn:harmonic:company:5003,2020,153,16,11.7,Series A,2024-05-01
+1001,Darkadar,darkadar.com,urn:harmonic:company:5001,2018,212,2,0.9,Seed,2023-04-01
+1001,Riquatra,riquatra.com,urn:harmonic:company:5004,2018,537,-19,-3.5,Seed,2024-01-01
+1002,Lyzenly,lyzenly.com,urn:harmonic:company:5008,2022,787,410,108.8,Seed,2026-09-01
+1002,Palumvex,palumvex.com,urn:harmonic:company:5010,2017,809,371,84.8,Series A,2026-03-01
+1002,Soldarpa,soldarpa.com,urn:harmonic:company:5011,2021,456,164,55.9,Series A,2023-08-01
+1002,Kanorly,kanorly.com,urn:harmonic:company:5012,2021,849,141,19.8,Series C,2024-06-01
+1002,Pavexdar,pavexdar.com,urn:harmonic:company:5013,2023,225,121,115.6,Series C,2026-05-01
+1002,Oxoxsol,oxoxsol.com,urn:harmonic:company:5009,2022,504,24,4.9,Seed,2026-08-01
+1003,Vexzenver,vexzenver.com,urn:harmonic:company:5014,2018,426,200,88.1,Seed,2026-03-01
+1003,Solminor,solminor.com,urn:harmonic:company:5017,2020,161,69,74.8,Seed,2026-04-01
+1003,Oxnorvex,oxnorvex.com,urn:harmonic:company:5018,2023,740,57,8.4,Seed,2026-08-01
+1003,Lypalum,lypalum.com,urn:harmonic:company:5019,2023,415,48,13.0,Series A,2023-09-01
+1003,Pakari,pakari.com,urn:harmonic:company:5016,2023,274,39,16.5,Seed,2023-09-01
+1003,Iokalum,iokalum.com,urn:harmonic:company:5015,2019,52,18,53.0,Series C,2025-06-01
+1003,Oxvextra,oxvextra.com,urn:harmonic:company:5020,2020,565,-57,-9.2,Series B,2024-01-01
+1004,Zendarqua,zendarqua.com,urn:harmonic:company:5024,2022,804,376,87.7,Series B,2025-02-01
+1004,Ridarka,ridarka.com,urn:harmonic:company:5023,2021,760,321,73.3,Series C,2026-07-01
+1004,Solmika,solmika.com,urn:harmonic:company:5021,2018,211,102,93.6,Series B,2026-02-01
+1004,Zenvernor,zenvernor.com,urn:harmonic:company:5022,2018,473,56,13.5,Series B,2026-09-01
+1005,Qualumtra,qualumtra.com,urn:harmonic:company:5029,2020,880,383,77.1,Series C,2023-01-01
+1005,Lypadar,lypadar.com,urn:harmonic:company:5025,2021,879,313,55.4,Series A,2026-03-01
+1005,Oxvertra,oxvertra.com,urn:harmonic:company:5028,2023,566,215,61.5,Pre-Seed,2023-08-01
+1005,Zeniodar,zeniodar.com,urn:harmonic:company:5027,2022,410,126,44.6,Series A,2024-01-01
+1005,Darquaver,darquaver.com,urn:harmonic:company:5026,2022,95,19,24.6,Series B,2025-09-01
+1007,Iozenver,iozenver.com,urn:harmonic:company:5032,2020,555,293,112.2,Seed,2026-07-01
+1007,Zenquaver,zenquaver.com,urn:harmonic:company:5031,2022,359,122,51.6,Seed,2025-03-01
+1007,Zentraly,zentraly.com,urn:harmonic:company:5030,2020,410,-34,-7.7,Series B,2025-02-01
+1008,Soltrami,soltrami.com,urn:harmonic:company:5036,2017,601,260,76.4,Series B,2025-07-01
+1008,Vexpavex,vexpavex.com,urn:harmonic:company:5035,2021,253,67,36.3,Pre-Seed,2023-05-01
+1008,Verlyka,verlyka.com,urn:harmonic:company:5033,2019,135,59,76.6,Series C,2026-06-01
+1008,Kaverka,kaverka.com,urn:harmonic:company:5034,2021,372,-16,-4.2,Series C,2025-01-01
+1009,Tralumlum,tralumlum.com,urn:harmonic:company:5042,2021,803,423,111.4,Series A,2026-08-01
+1009,Miverpa,miverpa.com,urn:harmonic:company:5037,2018,837,364,77.0,Series A,2025-02-01
+1009,Vextrazen,vextrazen.com,urn:harmonic:company:5041,2020,822,340,70.4,Pre-Seed,2023-04-01
+1009,Oxkaka,oxkaka.com,urn:harmonic:company:5040,2019,377,179,90.2,Pre-Seed,2025-03-01
+1009,Lydartra,lydartra.com,urn:harmonic:company:5043,2023,190,88,86.4,Series C,2023-02-01
+1009,Rizenio,rizenio.com,urn:harmonic:company:5039,2022,64,28,79.4,Series B,2024-05-01
+1009,Pamisol,pamisol.com,urn:harmonic:company:5038,2017,346,1,0.2,Seed,2025-09-01
+1010,Qualumka,qualumka.com,urn:harmonic:company:5044,2021,832,379,83.8,Series C,2024-06-01
+1010,Riquadar,riquadar.com,urn:harmonic:company:5046,2019,745,372,99.5,Pre-Seed,2023-07-01
+1010,Solzenzen,solzenzen.com,urn:harmonic:company:5045,2022,308,166,117.2,Series C,2025-07-01
+1010,Quanorri,quanorri.com,urn:harmonic:company:5048,2017,313,160,104.5,Seed,2025-03-01
+1010,Lummiqua,lummiqua.com,urn:harmonic:company:5047,2017,699,1,0.1,Series B,2024-09-01
+1011,Iooxqua,iooxqua.com,urn:harmonic:company:5055,2021,751,404,116.5,Pre-Seed,2024-01-01
+1011,Pamimi,pamimi.com,urn:harmonic:company:5054,2021,628,305,94.6,Seed,2024-01-01
+1011,Parivex,parivex.com,urn:harmonic:company:5053,2021,447,239,114.7,Series B,2024-03-01
+1011,Vexdarzen,vexdarzen.com,urn:harmonic:company:5050,2019,834,171,25.7,Series B,2025-02-01
+1011,Lyriri,lyriri.com,urn:harmonic:company:5052,2017,272,136,99.4,Series B,2026-02-01
+1011,Vernordar,vernordar.com,urn:harmonic:company:5051,2020,11,-1,-8.8,Series A,2023-01-01
+1011,Darpaox,darpaox.com,urn:harmonic:company:5049,2017,214,-2,-0.9,Seed,2026-01-01
+1012,Traripa,traripa.com,urn:harmonic:company:5061,2017,784,315,67.0,Pre-Seed,2025-06-01
+1012,Lyvexqua,lyvexqua.com,urn:harmonic:company:5056,2023,833,232,38.6,Series B,2025-02-01
+1012,Darnorio,darnorio.com,urn:harmonic:company:5058,2020,434,131,43.1,Pre-Seed,2026-07-01
+1012,Oxmisol,oxmisol.com,urn:harmonic:company:5059,2020,215,117,119.5,Seed,2023-02-01
+1012,Lumtraly,lumtraly.com,urn:harmonic:company:5060,2019,376,80,26.8,Seed,2026-03-01
+1012,Qualumver,qualumver.com,urn:harmonic:company:5057,2017,92,34,58.7,Series C,2025-09-01
+1013,Norpavex,norpavex.com,urn:harmonic:company:5062,2022,458,175,61.7,Series B,2025-02-01
+1013,Darlyri,darlyri.com,urn:harmonic:company:5066,2021,736,133,22.0,Seed,2025-02-01
+1013,Vexnorsol,vexnorsol.com,urn:harmonic:company:5064,2022,324,73,29.2,Seed,2023-01-01
+1013,Tranorver,tranorver.com,urn:harmonic:company:5063,2018,194,27,16.3,Pre-Seed,2026-02-01
+1013,Darvexsol,darvexsol.com,urn:harmonic:company:5065,2023,772,8,1.0,Pre-Seed,2023-01-01
+1014,Quaoxver,quaoxver.com,urn:harmonic:company:5068,2020,193,15,8.4,Seed,2026-07-01
+1014,Norsolqua,norsolqua.com,urn:harmonic:company:5067,2019,10,1,16.1,Series C,2025-04-01
+1014,Darvexqua,darvexqua.com,urn:harmonic:company:5069,2021,210,-18,-7.8,Series C,2026-08-01
+1015,Vexrilum,vexrilum.com,urn:harmonic:company:5071,2020,695,298,75.0,Seed,2024-03-01
+1015,Oxtraqua,oxtraqua.com,urn:harmonic:company:5072,2021,115,40,53.7,Seed,2023-09-01
+1015,Traquatra,traquatra.com,urn:harmonic:company:5070,2021,213,-15,-6.5,Series B,2026-06-01
+1016,Rikazen,rikazen.com,urn:harmonic:company:5074,2017,747,316,73.4,Series B,2023-02-01
+1016,Lumzenka,lumzenka.com,urn:harmonic:company:5076,2019,181,66,57.3,Series C,2026-02-01
+1016,Miionor,miionor.com,urn:harmonic:company:5077,2020,145,65,80.4,Series A,2024-01-01
+1016,Lyverox,lyverox.com,urn:harmonic:company:5075,2023,216,49,29.6,Series A,2024-07-01
+1016,Solvexsol,solvexsol.com,urn:harmonic:company:5073,2018,75,17,28.4,Series B,2026-08-01
+1017,Kalypa,kalypa.com,urn:harmonic:company:5079,2019,618,277,81.2,Seed,2025-01-01
+1017,Ritratra,ritratra.com,urn:harmonic:company:5078,2017,516,189,58.0,Series A,2026-09-01
+1018,Rimiio,rimiio.com,urn:harmonic:company:5081,2023,584,191,48.6,Series B,2026-05-01
+1018,Iomimi,iomimi.com,urn:harmonic:company:5080,2019,200,107,115.5,Seed,2026-09-01
+1019,Pamilum,pamilum.com,urn:harmonic:company:5085,2022,683,308,82.2,Series A,2023-01-01
+1019,Iolysol,iolysol.com,urn:harmonic:company:5082,2019,367,150,69.1,Series A,2025-02-01
+1019,Soliozen,soliozen.com,urn:harmonic:company:5083,2023,252,114,83.2,Series B,2024-09-01
+1019,Traoxvex,traoxvex.com,urn:harmonic:company:5088,2018,273,74,37.2,Series C,2026-09-01
+1019,Vexpazen,vexpazen.com,urn:harmonic:company:5087,2022,87,39,79.5,Series C,2024-06-01
+1019,Paoxtra,paoxtra.com,urn:harmonic:company:5086,2017,101,25,32.0,Pre-Seed,2025-03-01
+1019,Rizenqua,rizenqua.com,urn:harmonic:company:5084,2017,165,-1,-0.4,Seed,2025-09-01
+1020,Lylydar,lylydar.com,urn:harmonic:company:5089,2023,442,53,13.7,Series A,2024-02-01
+1020,Quarizen,quarizen.com,urn:harmonic:company:5090,2019,420,15,3.7,Seed,2025-08-01
+1021,Sollyvex,sollyvex.com,urn:harmonic:company:5092,2023,748,364,95.0,Series A,2026-04-01
+1021,Dartradar,dartradar.com,urn:harmonic:company:5091,2018,564,151,36.7,Series B,2024-05-01
+1021,Solvexdar,solvexdar.com,urn:harmonic:company:5097,2019,314,91,40.9,Series C,2023-06-01
+1021,Mimiri,mimiri.com,urn:harmonic:company:5093,2017,360,72,25.1,Series A,2023-02-01
+1021,Kaverdar,kaverdar.com,urn:harmonic:company:5095,2018,824,10,1.2,Pre-Seed,2024-03-01
+1021,Vexkatra,vexkatra.com,urn:harmonic:company:5094,2017,13,3,31.3,Series A,2023-09-01
+1021,Rizenqua,rizenqua.com,urn:harmonic:company:5096,2019,17,2,9.8,Pre-Seed,2023-07-01
+1022,Kaquasol,kaquasol.com,urn:harmonic:company:5099,2017,513,241,88.3,Series A,2024-07-01
+1022,Lummiio,lummiio.com,urn:harmonic:company:5103,2020,835,220,35.9,Series A,2023-07-01
+1022,Rivexvex,rivexvex.com,urn:harmonic:company:5101,2017,394,209,113.4,Pre-Seed,2024-02-01
+1022,Zenlypa,zenlypa.com,urn:harmonic:company:5098,2022,371,174,87.9,Series C,2025-02-01
+1022,Rivextra,rivextra.com,urn:harmonic:company:5102,2017,546,54,10.9,Series B,2025-06-01
+1022,Oxoxpa,oxoxpa.com,urn:harmonic:company:5100,2019,505,18,3.6,Pre-Seed,2025-04-01
+1024,Kariver,kariver.com,urn:harmonic:company:5104,2018,692,280,68.0,Seed,2024-04-01
+1024,Travexsol,travexsol.com,urn:harmonic:company:5106,2022,632,189,42.6,Series B,2025-01-01
+1024,Solpaio,solpaio.com,urn:harmonic:company:5105,2023,242,15,6.8,Series B,2025-09-01
+1025,Rikavex,rikavex.com,urn:harmonic:company:5107,2020,796,-69,-8.0,Series A,2023-09-01
+1026,Iozenqua,iozenqua.com,urn:harmonic:company:5108,2023,758,315,71.0,Series A,2026-06-01
+1026,Iotraox,iotraox.com,urn:harmonic:company:5111,2017,735,279,61.2,Series B,2024-08-01
+1026,Risolly,risolly.com,urn:harmonic:company:5110,2022,317,143,81.7,Seed,2026-06-01
+1026,Patralum,patralum.com,urn:harmonic:company:5109,2018,128,6,5.3,Series C,2025-05-01
+1027,Rilytra,rilytra.com,urn:harmonic:company:5113,2020,621,335,117.3,Series B,2023-01-01
+1027,Nordario,nordario.com,urn:harmonic:company:5112,2018,539,246,84.3,Seed,2025-06-01
+1028,Ioriio,ioriio.com,urn:harmonic:company:5115,2021,849,458,117.0,Series B,2024-03-01
+1028,Norvexnor,norvexnor.com,urn:harmonic:company:5114,2017,585,58,11.0,Series C,2023-01-01
+1029,Solquaox,solquaox.com,urn:harmonic:company:5119,2018,793,401,102.5,Series B,2025-01-01
+1029,Kazenzen,kazenzen.com,urn:harmonic:company:5116,2020,784,225,40.4,Series B,2026-01-01
+1029,Quakaox,quakaox.com,urn:harmonic:company:5117,2017,312,162,107.8,Pre-Seed,2023-07-01
+1029,Tramiox,tramiox.com,urn:harmonic:company:5120,2017,566,160,39.2,Seed,2026-09-01
+1029,Nordarly,nordarly.com,urn:harmonic:company:5118,2021,330,47,16.4,Series C,2025-05-01
+1030,Mimitra,mimitra.com,urn:harmonic:company:5121,2017,830,363,77.9,Series C,2023-03-01
+1030,Lyvexdar,lyvexdar.com,urn:harmonic:company:5125,2021,610,328,116.5,Series A,2025-05-01
+1030,Solpaox,solpaox.com,urn:harmonic:company:5124,2017,470,219,87.4,Series C,2026-07-01
+1030,Zenlyox,zenlyox.com,urn:harmonic:company:5123,2020,651,89,15.7,Pre-Seed,2024-07-01
+1030,Zenquadar,zenquadar.com,urn:harmonic:company:5127,2020,289,68,30.7,Series C,2024-02-01
+1030,Panordar,panordar.com,urn:harmonic:company:5122,2023,743,9,1.2,Series C,2026-07-01
+1030,Iodarmi,iodarmi.com,urn:harmonic:company:5126,2023,387,-9,-2.4,Seed,2026-01-01
+1031,Paquatra,paquatra.com,urn:harmonic:company:5128,2021,797,434,119.4,Series B,2023-05-01
+1032,Darlumqua,darlumqua.com,urn:harmonic:company:5130,2018,396,186,88.3,Seed,2026-09-01
+1032,Zenkadar,zenkadar.com,urn:harmonic:company:5129,2021,739,44,6.4,Series A,2026-01-01
+1032,Darrilum,darrilum.com,urn:harmonic:company:5131,2022,29,11,61.7,Series B,2023-05-01
+1033,Padarver,padarver.com,urn:harmonic:company:5135,2020,767,273,55.2,Series B,2026-06-01
+1033,Verquami,verquami.com,urn:harmonic:company:5134,2018,623,266,74.4,Series B,2023-02-01
+1033,Vernorri,vernorri.com,urn:harmonic:company:5132,2023,845,248,41.4,Series A,2024-03-01
+1033,Lypalum,lypalum.com,urn:harmonic:company:5133,2019,518,144,38.6,Series C,2026-03-01
+1034,Misollum,misollum.com,urn:harmonic:company:5136,2020,650,71,12.3,Series A,2026-03-01
+1035,Paverio,paverio.com,urn:harmonic:company:5137,2023,844,328,63.6,Series B,2025-07-01
+1035,Mimily,mimily.com,urn:harmonic:company:5138,2020,11,2,21.9,Series A,2026-02-01
+1036,Dardarnor,dardarnor.com,urn:harmonic:company:5140,2020,803,406,102.3,Pre-Seed,2026-01-01
+1036,Iomiio,iomiio.com,urn:harmonic:company:5141,2021,725,226,45.2,Seed,2023-06-01
+1036,Solkaver,solkaver.com,urn:harmonic:company:5142,2019,275,112,69.1,Series A,2024-09-01
+1036,Kazenzen,kazenzen.com,urn:harmonic:company:5139,2021,495,93,23.2,Series C,2025-01-01
+1037,Verzenver,verzenver.com,urn:harmonic:company:5147,2021,770,382,98.5,Seed,2026-04-01
+1037,Solpalum,solpalum.com,urn:harmonic:company:5143,2021,532,257,93.6,Series A,2023-05-01
+1037,Vexnorka,vexnorka.com,urn:harmonic:company:5145,2020,564,196,53.1,Series A,2025-01-01
+1037,Paioqua,paioqua.com,urn:harmonic:company:5149,2021,437,143,48.9,Seed,2024-05-01
+1037,Verlumtra,verlumtra.com,urn:harmonic:company:5146,2023,314,118,60.1,Series C,2024-08-01
+1037,Lytralum,lytralum.com,urn:harmonic:company:5144,2019,556,-17,-3.0,Series C,2025-04-01
+1037,Vernormi,vernormi.com,urn:harmonic:company:5148,2021,634,-26,-3.9,Series C,2026-03-01
+1038,Solpami,solpami.com,urn:harmonic:company:5152,2023,761,75,11.0,Seed,2024-01-01
+1038,Kasolvex,kasolvex.com,urn:harmonic:company:5150,2019,77,38,100.0,Seed,2023-03-01
+1038,Lylyver,lylyver.com,urn:harmonic:company:5151,2023,28,10,55.0,Series C,2026-07-01
+1039,Nordario,nordario.com,urn:harmonic:company:5156,2022,579,299,106.8,Series C,2024-02-01
+1039,Darsolnor,darsolnor.com,urn:harmonic:company:5157,2019,523,205,64.7,Series B,2024-04-01
+1039,Iolumio,iolumio.com,urn:harmonic:company:5154,2019,384,185,93.1,Pre-Seed,2025-06-01
+1039,Verlumver,verlumver.com,urn:harmonic:company:5158,2019,339,175,107.2,Series C,2024-06-01
+1039,Iodarvex,iodarvex.com,urn:harmonic:company:5153,2018,483,54,12.7,Series C,2025-07-01
+1039,Mivexox,mivexox.com,urn:harmonic:company:5155,2023,94,46,95.4,Seed,2023-05-01
+1040,Milyri,milyri.com,urn:harmonic:company:5159,2020,507,276,119.8,Series A,2025-08-01
+1041,Oxlumvex,oxlumvex.com,urn:harmonic:company:5160,2023,161,79,97.5,Series C,2026-07-01
+1043,Riverqua,riverqua.com,urn:harmonic:company:5163,2023,621,315,103.2,Pre-Seed,2023-05-01
+1043,Verlyka,verlyka.com,urn:harmonic:company:5165,2019,587,315,115.9,Seed,2025-09-01
+1043,Soldarox,soldarox.com,urn:harmonic:company:5162,2022,200,102,103.1,Series A,2023-08-01
+1043,Quatravex,quatravex.com,urn:harmonic:company:5161,2020,157,79,100.8,Series A,2026-01-01
+1043,Solnorvex,solnorvex.com,urn:harmonic:company:5164,2019,448,17,3.9,Pre-Seed,2024-07-01
+1044,Kalumver,kalumver.com,urn:harmonic:company:5169,2021,334,137,69.5,Series B,2026-07-01
+1044,Midarri,midarri.com,urn:harmonic:company:5166,2019,668,136,25.5,Series C,2026-05-01
+1044,Lytrasol,lytrasol.com,urn:harmonic:company:5168,2021,265,113,74.8,Series A,2026-07-01
+1044,Noriovex,noriovex.com,urn:harmonic:company:5167,2018,578,-27,-4.4,Pre-Seed,2025-03-01
+1045,Lyverlum,lyverlum.com,urn:harmonic:company:5170,2017,437,80,22.5,Series B,2024-01-01
+1047,Solridar,solridar.com,urn:harmonic:company:5171,2020,701,376,115.5,Series C,2026-06-01
+1047,Solvexqua,solvexqua.com,urn:harmonic:company:5173,2018,684,367,115.5,Series A,2026-05-01
+1047,Norlumly,norlumly.com,urn:harmonic:company:5174,2021,653,207,46.5,Series B,2023-03-01
+1047,Verkalum,verkalum.com,urn:harmonic:company:5172,2019,146,9,6.9,Series C,2024-08-01
+1048,Verlumlum,verlumlum.com,urn:harmonic:company:5181,2021,655,225,52.4,Series A,2025-05-01
+1048,Iopaly,iopaly.com,urn:harmonic:company:5177,2017,639,222,53.1,Seed,2023-01-01
+1048,Vexmidar,vexmidar.com,urn:harmonic:company:5176,2019,316,101,47.3,Seed,2024-01-01
+1048,Lumoxvex,lumoxvex.com,urn:harmonic:company:5180,2023,97,2,2.2,Pre-Seed,2026-09-01
+1048,Solsolzen,solsolzen.com,urn:harmonic:company:5179,2023,48,0,0.7,Seed,2026-04-01
+1048,Lumtraqua,lumtraqua.com,urn:harmonic:company:5178,2018,105,-3,-3.0,Series B,2024-05-01
+1048,Vexlyox,vexlyox.com,urn:harmonic:company:5175,2023,581,-9,-1.5,Series B,2026-09-01
+1049,Lumnorlum,lumnorlum.com,urn:harmonic:company:5182,2017,682,323,89.7,Series C,2025-08-01
+1049,Karivex,karivex.com,urn:harmonic:company:5183,2018,853,241,39.3,Pre-Seed,2026-06-01
+1050,Lumnorlum,lumnorlum.com,urn:harmonic:company:5187,2018,748,376,101.1,Pre-Seed,2026-09-01
+1050,Lumdarpa,lumdarpa.com,urn:harmonic:company:5186,2021,822,280,51.7,Series C,2023-01-01
+1050,Papaio,papaio.com,urn:harmonic:company:5188,2020,324,156,93.3,Seed,2023-01-01
+1050,Versolver,versolver.com,urn:harmonic:company:5189,2018,618,105,20.6,Series C,2026-08-01
+1050,Mimilum,mimilum.com,urn:harmonic:company:5185,2022,171,74,76.8,Series B,2026-08-01
+1050,Versolri,versolri.com,urn:harmonic:company:5190,2023,181,68,60.3,Series C,2024-03-01
+1050,Oxriox,oxriox.com,urn:harmonic:company:5184,2019,43,20,86.9,Series C,2025-09-01
+1051,Iovexvex,iovexvex.com,urn:harmonic:company:5192,2020,786,388,97.3,Seed,2026-02-01
+1051,Vexzenvex,vexzenvex.com,urn:harmonic:company:5191,2019,526,195,59.0,Series A,2025-01-01
+1051,Lumvexio,lumvexio.com,urn:harmonic:company:5193,2021,494,186,60.6,Seed,2023-06-01
+1054,Darridar,darridar.com,urn:harmonic:company:5197,2022,589,281,91.3,Pre-Seed,2025-02-01
+1054,Norverio,norverio.com,urn:harmonic:company:5194,2017,280,133,91.1,Series A,2023-03-01
+1054,Rizenvex,rizenvex.com,urn:harmonic:company:5196,2019,374,-21,-5.3,Series B,2024-09-01
+1054,Kazentra,kazentra.com,urn:harmonic:company:5195,2018,738,-23,-3.1,Series B,2024-03-01

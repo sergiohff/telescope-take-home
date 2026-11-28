@@ -1,0 +1,16 @@
+rank,tier,market_id,market_name,parent_name,total,whitespace,pull,emerging,exit,talent,buyer,leadership,whitespace_path,robust,low_confidence,missing_pillars,why_now
+1,depth,1001,Revenue Intelligence,Revenue Software,98.6225,97.8261,98.8878,98.9130,98.8889,98.8504,98.9130,98.8366,fragmentation,True,False,,Review volume grew 2.60x as fast as G2 overall
+2,depth,1051,Email Security,Category Group 5,68.6745,72.8261,84.2433,53.9855,73.3333,72.4498,3.2609,88.2846,fragmentation,True,False,,Incumbents lose net switchers equal to 25% of their reviews
+3,depth,1054,Reverse ETL,Category Group 8,67.1658,88.0435,78.5474,69.9275,45.1852,58.7341,7.6087,48.5660,fragmentation,True,False,,Young vendors' web traffic changed a median +65% in a year
+4,depth,1039,Quality Management,Category Group 1,63.0698,81.5217,39.8888,59.0580,69.2593,50.9910,68.4783,79.7619,fragmentation,True,False,,44% of active products got their first review in the last 24 months
+5,depth,1026,Legal Billing,Category Group 4,61.6482,59.7826,36.5858,84.4203,40.3704,89.7727,85.8696,63.5011,complacency,True,False,,"62% of matched vendors are young (founded 2017 or later, 10-1,000 people)"
+6,next,1053,Data Clean Rooms,Category Group 7,61.1075,61.9565,65.4702,81.5217,33.3333,51.7838,93.4783,27.3539,complacency,True,False,,79% of recent reviews come from mid-market or enterprise buyers
+7,next,1002,Procurement Orchestration,Procurement Software,60.3320,97.8261,58.3418,70.6522,17.4074,16.1866,81.5217,35.4167,complacency,False,False,,Incumbents' average rating fell 0.55 stars year over year
+8,next,1021,API Security,Category Group 7,59.3472,75.0000,64.8129,53.9855,33.3333,64.1253,44.5652,63.9340,fragmentation,True,False,,Review volume grew 2.16x as fast as G2 overall
+9,next,1050,Identity Governance,Category Group 4,57.4271,70.6522,43.4951,48.1884,40.3704,80.4572,90.2174,56.3041,fragmentation,False,False,,Review volume grew 2.09x as fast as G2 overall
+10,next,1023,Vector Databases,Category Group 1,56.9213,53.2609,47.8261,45.2899,69.2593,90.8430,35.8696,74.3236,complacency,False,False,,Young vendors' engineering teams changed a median +68% in a year
+11,next,1027,Restaurant Inventory,Category Group 5,56.7950,68.4783,69.3124,37.3188,73.3333,36.5618,5.4348,68.4253,complacency,False,False,,Incumbents' average rating fell 0.34 stars year over year
+12,next,1033,Subscription Billing,Category Group 3,56.4933,38.0435,81.2437,61.9565,51.4815,41.4244,70.6522,58.9015,complacency,False,False,,32% of young vendors have a leader with a prior exit
+13,next,1015,Board Portal,Category Group 1,56.3253,35.8696,42.9558,70.6522,69.2593,88.4646,83.6957,24.3236,fragmentation,False,False,,30% of incumbents' recent reviewers say the product is not heading in the right direction
+14,next,1031,Sales Engagement,Category Group 1,55.6628,85.8696,64.4759,37.3188,69.2593,3.4091,46.7391,15.3950,fragmentation,False,False,,30% of vendors in the parent category were acquired or went public since 2016
+15,next,1003,Clinical Trial Management,Clinical Software,54.8199,94.5652,55.2073,14.1304,53.3333,27.6823,96.7391,34.1180,fragmentation,False,False,,The top 3 vendors hold only 13% of reviews

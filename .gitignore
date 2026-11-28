@@ -1,0 +1,26 @@
+# Credentials: the token lives only in the environment or a local .env
+.env
+.env.*
+*.token
+
+# Small warehouse aggregates cached during the run (deleted with `make clean-cache`)
+cache/
+
+# Public vendor samples used for local tests; not part of the deliverable
+prep/samples/
+
+# Dry-run outputs against the fake warehouse (never part of the deliverable)
+output/dryrun/
+
+# Local fake warehouse (rebuilt by `make fake`)
+tools/fake_mcp/*.duckdb
+tools/fake_mcp/*.duckdb.wal
+
+# Python and tooling
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.DS_Store

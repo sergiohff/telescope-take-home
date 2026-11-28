@@ -1,0 +1,8 @@
+{
+  "attribution_mode": "product_leaf_split",
+  "snapshot_max_date": "2026-10-31",
+  "recent": "2025-10-01..2026-09-30",
+  "prior": "2024-10-01..2025-09-30",
+  "gate_min_reviews_last24": 150,
+  "source": "synthetic test fixtures"
+}
