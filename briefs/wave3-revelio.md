@@ -1,4 +1,4 @@
-# Wave 3: Revelio pass (2:15-2:45, model opus)
+# Wave 3: Revelio pass (2:15-2:45, model sonnet)
 
 MODE: IMPLEMENT. Role: Revelio churn annotation for the top 30 markets only. Stop at 2:40.
 Prepend briefs/_common.md.

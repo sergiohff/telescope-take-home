@@ -1,4 +1,4 @@
-# Wave 3: synthesizer (2:15-2:45, model fable)
+# Wave 3: synthesizer (2:15-2:45, model opus)
 
 MODE: IMPLEMENT. Role: synthesizer. Stop at 2:45 on the clock.
 Prepend briefs/_common.md, with one difference: you do NOT query the warehouse at all.

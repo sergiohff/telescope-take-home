@@ -45,7 +45,8 @@ The brief is at /Users/sergiolemoshermsdorff/Downloads/Technical_Take_Home.md. R
 - The guard rejects the Snowflake GET() function; use `col:path` or GET_PATH.
 - Crunchbase columns are lowercase and must be double-quoted. Dates may be `{precision, value}` variants.
 - Two companies can share a rank-1 domain. vendor_company.sql keeps one match per product.
-- If the fable model is unavailable on this account, run the synthesizer on opus.
+- Models (usage limit of this account): supervisor, synthesizer and critic on opus;
+  discovery, pillar and Revelio agents on sonnet. A sonnet unit that FAILS twice is re-run once on opus.
 - tools/fake_mcp is for pre-clock testing only. Never use its output for results.
 
 ## Starting the clock (only when the developer says "go")

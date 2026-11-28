@@ -198,14 +198,18 @@ def test_tool_selection_rules(monkeypatch: pytest.MonkeyPatch) -> None:
 
 
 def test_url_and_token_configuration(monkeypatch: pytest.MonkeyPatch, tmp_path: Path) -> None:
+    # tmp_path stands in for the repo root so a developer's real .env never leaks into the test.
     monkeypatch.delenv("PIPELINE_MCP_URL", raising=False)
     with pytest.raises(WarehouseConfigError, match="PIPELINE_MCP_URL"):
-        load_url()
+        load_url(tmp_path)
     monkeypatch.delenv("MCP_BEARER_TOKEN", raising=False)
     with pytest.raises(WarehouseConfigError, match="MCP_BEARER_TOKEN"):
         load_token(tmp_path)
-    (tmp_path / ".env").write_text("OTHER=1\nexport MCP_BEARER_TOKEN='from-dotenv'\n")
+    (tmp_path / ".env").write_text(
+        "OTHER=1\nexport MCP_BEARER_TOKEN='from-dotenv'\nPIPELINE_MCP_URL=http://127.0.0.1:1/x\n"
+    )
     assert load_token(tmp_path) == "from-dotenv"
+    assert load_url(tmp_path) == "http://127.0.0.1:1/x"
     monkeypatch.setenv("MCP_BEARER_TOKEN", "from-env")
     assert load_token(tmp_path) == "from-env"
 

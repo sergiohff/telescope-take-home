@@ -1,4 +1,4 @@
-# Wave 2: capital-exits agent (0:45-2:15, model opus)
+# Wave 2: capital-exits agent (0:45-2:15, model sonnet)
 
 MODE: IMPLEMENT. Role: capital-exits pillar. Stop at 2:10 on the clock.
 Prepend briefs/_common.md.
