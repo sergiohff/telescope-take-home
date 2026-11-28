@@ -52,9 +52,11 @@ SIGNAL_PHRASES: dict[str, Phrase] = {
     "X1_exit_rate": Phrase(
         "{value} of vendors in the parent category were acquired or went public since 2016",
         "share"),
-    "X2_exit_multiple": Phrase("Median exit price was {value} total funding", "multiple"),
+    "X2_exit_multiple": Phrase(
+        "Parent-category exits: median exit price was {value} total funding", "multiple"),
     "X3_distinct_acquirers": Phrase(
-        "{value} distinct acquirers bought vendors in the parent category since 2016", "count"),
+        "Parent-category exits: {value} distinct acquirers bought vendors in the parent "
+        "category since 2016", "count"),
 }
 
 PILLAR_LABELS: dict[str, str] = {
@@ -71,7 +73,7 @@ PILLAR_RISKS: dict[str, str] = {
     "whitespace": "the market looks locked up; leaders are concentrated and keep their users",
     "pull": "demand is not growing much faster than G2 overall",
     "emerging": "few new vendors or early rounds, so the window may not be open yet",
-    "exit": "thin exit history in the parent category, so the payoff path is unproven",
+    "exit": "low exit rate in the parent category, so the payoff path is unproven",
     "talent": "young vendors here are not hiring fast",
     "buyer": "buyers skew small, so contract values may stay low",
     "leadership": "few experienced operators are building here yet",

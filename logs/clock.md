@@ -2,11 +2,13 @@
 
 All times in BRT (UTC-3). Filled in by the supervisor on the clock.
 
-| Event | Time |
-|---|---|
-| Start (first warehouse query) | |
-| 0:15 schema confirmed | |
-| 1:30 G2-only ranked CSV | |
-| 3:00 feature freeze | |
-| 3:45 README final and committed | |
-| End (last warehouse query) | |
+Developer said "go" at 2026-11-28 13:52:16 BRT. Hard stop for all queries: 17:52 BRT.
+
+| Event | Target (BRT) | Time |
+|---|---|---|
+| Start (first warehouse query) | 13:52 | 13:52 (go; wave 0 launched) |
+| 0:15 schema confirmed | 14:07 | 13:56 (all 3 discovery returns patched into config.py) |
+| 1:30 G2-only ranked CSV | 15:22 | 14:01 (run_all: 1,946 markets after exclusions, output/shortlist.csv) |
+| 3:00 feature freeze | 16:52 | |
+| 3:45 README final and committed | 17:37 | |
+| End (last warehouse query) | 17:52 | |

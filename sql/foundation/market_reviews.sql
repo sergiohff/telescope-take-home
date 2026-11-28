@@ -29,9 +29,17 @@ market_reviews AS (
         r.{{G2_REVIEW.PREVIOUS_SOLUTION}}                      AS previous_solution,
         r.{{G2_REVIEW.SEGMENT}}                                AS buyer_segment,
         r.{{G2_REVIEW.COMPANY_SIZE}}                           AS buyer_size,
-        LOWER(COALESCE(r.{{G2_REVIEW.BUYER_DOMAIN}}, r.{{G2_REVIEW.BUYER_COMPANY}})) AS buyer_key
+        LOWER(r.{{G2_REVIEW.SOURCE}})                          AS review_source,
+        -- No buyer-domain column exists; the company name is the only buyer key (33% populated).
+        LOWER(NULLIF(TRIM(r.{{G2_REVIEW.BUYER_COMPANY}}), ''))  AS buyer_key
     FROM {{G2_REVIEW}} r
     JOIN product_leaves pl
         ON pl.product_id = r.{{G2_REVIEW.PRODUCT_ID}}
-    WHERE COALESCE(LOWER(r.{{G2_REVIEW.SOURCE}}), '') <> 'vendor'
+    -- REVIEW_SOURCE has no literal 'vendor' value. Vendor-solicited = 'Invitation from a seller
+    -- or affiliate...' and 'G2 Invite. On behalf of seller...'. A bare '%seller%' would also drop
+    -- the organic source ('written entirely without invitation ... from G2, a seller, ...').
+    -- Removes 190,682 of 429,863 prior and 229,442 of 582,819 recent reviews
+    -- (output/discovery/review_source_by_window.csv).
+    WHERE NOT (COALESCE(LOWER(r.{{G2_REVIEW.SOURCE}}), '') LIKE 'invitation from a seller%'
+            OR COALESCE(LOWER(r.{{G2_REVIEW.SOURCE}}), '') LIKE '%on behalf of seller%')
 )

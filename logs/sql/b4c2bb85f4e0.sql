@@ -1,0 +1,1 @@
+SELECT UUID, TO_JSON("identifier"), TO_JSON("founded_on"), TO_JSON("website"), TO_JSON("funding_total"), "status", "operating_status", "num_employees_enum" FROM CRUNCHBASE_ADVANCED_FINANCIALS.PUBLIC.ORGANIZATIONS WHERE "funding_total" IS NOT NULL LIMIT 2

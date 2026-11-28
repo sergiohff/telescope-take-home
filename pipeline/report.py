@@ -17,6 +17,9 @@ from pipeline.scoring import ScoringResult
 ANNOTATION_SIGNALS: tuple[str, ...] = (
     "A_greenfield_switch_share", "A_switch_to_young_share", "T3_young_churn",
 )
+# Scored, but never quoted as a reason: a raw acquirer count grows with the parent's size
+# (the AI parent has ~17k vendors and a 3.7% exit rate), so "379 acquirers" would mislead.
+NOT_A_REASON: tuple[str, ...] = ("X3_distinct_acquirers",)
 WHO_TO_CALL_LIMIT = 5
 # Naming a "risk" for a pillar in the top 40% would mislead; say it is not weak instead.
 STRONG_PILLAR_FLOOR = 60
@@ -30,6 +33,7 @@ class ReportInputs:
     run_meta: dict[str, object] = field(default_factory=dict)
     missing_pillar_files: tuple[str, ...] = ()
     weights: dict[str, float] = field(default_factory=lambda: dict(config.WEIGHTS))
+    campaign: pd.DataFrame | None = None
 
 
 def _value(result: ScoringResult, market_id: str, signal_id: str) -> float:
@@ -43,8 +47,8 @@ def top_signals(result: ScoringResult, market_id: str, count: int) -> list[tuple
     """The market's highest-percentile scored signals as (signal_id, percentile)."""
     if market_id not in result.percentiles.index:
         return []
-    row = result.percentiles.loc[market_id].dropna().sort_values(ascending=False)
-    return list(row.head(count).items())
+    row = result.percentiles.loc[market_id].drop(labels=list(NOT_A_REASON), errors="ignore")
+    return list(row.dropna().sort_values(ascending=False).head(count).items())
 
 
 def why_now_lines(result: ScoringResult, market_id: str, count: int = 3) -> list[str]:
@@ -137,18 +141,28 @@ def shortlist_table(result: ScoringResult) -> pd.DataFrame:
     top["tier"] = ["depth"] * min(depth, len(top)) + ["next"] * max(len(top) - depth, 0)
     top["why_now"] = [one_line_reason(result, market_id) for market_id in top["market_id"]]
     columns = ["rank", "tier", "market_id", "market_name", "parent_name", "total", *PILLARS,
-               "whitespace_path", "robust", "low_confidence", "missing_pillars", "why_now"]
+               "whitespace_path", "robust", "mostly_robust", "low_confidence", "missing_pillars",
+               "why_now"]
     return top[columns].reset_index(drop=True)
 
 
+WHY_LISTED = {
+    "watchlist": "below the size gates, growing fast",
+    "too_new": "passes every gate, prior-window base too small to measure growth",
+}
+
+
 def watchlist_table(result: ScoringResult) -> pd.DataFrame:
-    watch = result.scored[result.scored["status"] == "watchlist"].copy()
+    watch = result.scored[result.scored["status"].isin(list(WHY_LISTED))].copy()
+    watch["why_listed"] = watch["status"].map(WHY_LISTED)
     watch["review_growth_rel"] = [
         _value(result, market_id, "P1_review_growth_rel") for market_id in watch["market_id"]
     ]
-    columns = ["market_id", "market_name", "parent_name", "n_products_last24",
+    columns = ["market_id", "market_name", "parent_name", "why_listed", "n_products_last24",
                "n_reviews_last24", "review_growth_rel", "failed_gates"]
-    return watch.sort_values("review_growth_rel", ascending=False)[columns].reset_index(drop=True)
+    ordered = watch.sort_values(["status", "review_growth_rel"], ascending=[False, False],
+                                na_position="last")
+    return ordered[columns].reset_index(drop=True)
 
 
 def robustness_table(result: ScoringResult) -> pd.DataFrame:
@@ -156,4 +170,4 @@ def robustness_table(result: ScoringResult) -> pd.DataFrame:
     table = result.robustness.join(names).dropna(subset=["rank_base"]).sort_values("rank_base")
     rank_columns = [column for column in table.columns if column.startswith("rank_")]
     table[rank_columns] = table[rank_columns].astype("Int64")
-    return table.reset_index()[["market_id", "market_name", *rank_columns, "robust"]]
+    return table.reset_index()[["market_id", "market_name", *rank_columns, "robust", "mostly_robust"]]

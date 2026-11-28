@@ -1,0 +1,1 @@
+SELECT COUNT(*), MIN("went_public_on"), MAX("went_public_on"), COUNT_IF("went_public_on" IS NULL) FROM CRUNCHBASE_ADVANCED_FINANCIALS.PUBLIC.IPOS

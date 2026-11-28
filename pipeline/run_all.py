@@ -13,6 +13,7 @@ Conventions (contracts/layout.md):
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -24,13 +25,35 @@ from pipeline.query import run_sql
 from pipeline.sql_template import REPO_ROOT, SQL_ROOT
 
 PILLARS: tuple[str, ...] = ("demand", "company", "capital", "revelio")
+# Revelio annotates the ranking, so it runs after scoring, on the current top markets.
+SCORED_PILLARS: tuple[str, ...] = ("demand", "company", "capital")
 LONG_COLUMNS: tuple[str, ...] = ("market_id", "signal_id", "value", "n_basis", "note")
+REVELIO_TOP_N = 30
+DOMAIN_PATTERN = re.compile(r"^[a-z0-9][a-z0-9.\-]*\.[a-z]{2,}$")
 
 
-def run_file(sql_path: Path) -> pandas.DataFrame:
+def run_file(sql_path: Path, params: dict[str, str] | None = None) -> pandas.DataFrame:
     """Run one SQL file through the guarded, logged runner."""
     source = sql_path.relative_to(REPO_ROOT).as_posix()
-    return run_sql(sql_path.read_text(encoding="utf-8"), source=source)
+    return run_sql(sql_path.read_text(encoding="utf-8"), source=source, params=params)
+
+
+def revelio_params(out_root: Path) -> dict[str, str]:
+    """'<domain> <market_id>' pairs for young vendors of the top-ranked markets."""
+    scored = pandas.read_csv(out_root / "scored_markets.csv")
+    top = scored.dropna(subset=["rank"]).sort_values("rank").head(REVELIO_TOP_N)
+    vendors = pandas.read_csv(out_root / "signals" / "company_vendors.csv")
+    vendors = vendors[vendors["market_id"].isin(top["market_id"])]
+    pairs = sorted(
+        {
+            f"'{domain} {int(market_id)}'"
+            for domain, market_id in zip(vendors["domain"], vendors["market_id"], strict=True)
+            if isinstance(domain, str) and DOMAIN_PATTERN.match(domain)
+        }
+    )
+    if not pairs:
+        raise PipelineError("no young-vendor domains for the top markets; build company first")
+    return {"vendor_pairs": ", ".join(pairs)}
 
 
 def build_foundation(out_root: Path) -> pandas.DataFrame:
@@ -61,12 +84,29 @@ def write_run_meta(path: Path) -> None:
         "prior_window": f"{config.PRIOR[0]} to {config.PRIOR[1]}",
         "exit_window": f"{config.EXIT_WINDOW[0]} to {config.EXIT_WINDOW[1]}",
         "gate_min_reviews_last24": config.GATE_MIN_REVIEWS_LAST24,
+        "growth_min_prior": config.GROWTH_MIN_PRIOR,
+        "growth_pseudo_count": config.GROWTH_PSEUDO_COUNT,
+        "vendor_solicited_rule": "REVIEW_SOURCE LIKE 'invitation from a seller%' OR '%on behalf of seller%'",
+        "revelio_top_n": REVELIO_TOP_N,
     }
     path.write_text(json.dumps(meta, indent=2), encoding="utf-8")
 
 
+def build_checks(out_root: Path) -> list[Path]:
+    """Robustness checks (sql/checks/*.sql): reported next to the ranking, never scored."""
+    checks_dir = out_root / "checks"
+    checks_dir.mkdir(parents=True, exist_ok=True)
+    written: list[Path] = []
+    for sql_path in sorted((SQL_ROOT / "checks").glob("*.sql")):
+        path = checks_dir / f"{sql_path.stem}.csv"
+        run_file(sql_path).to_csv(path, index=False)
+        written.append(path)
+    return written
+
+
 def build_pillar(pillar: str, out_root: Path) -> list[Path]:
     """Concatenate a pillar's long-format SQL results into its signal file."""
+    params = revelio_params(out_root) if pillar == "revelio" else None
     pillar_dir = SQL_ROOT / "signals" / pillar
     sql_files = sorted(pillar_dir.glob("*.sql")) if pillar_dir.is_dir() else []
     if pillar == "demand" and not sql_files:
@@ -76,7 +116,7 @@ def build_pillar(pillar: str, out_root: Path) -> list[Path]:
     signals_dir = out_root / "signals"
     signals_dir.mkdir(parents=True, exist_ok=True)
     for sql_path in sql_files:
-        frame = run_file(sql_path)
+        frame = run_file(sql_path, params)
         if sql_path.stem == "vendors":
             vendor_path = signals_dir / f"{pillar}_vendors.csv"
             frame.to_csv(vendor_path, index=False)
@@ -107,9 +147,14 @@ def main(argv: list[str] | None = None) -> int:
         if not arguments.score_only:
             markets = build_foundation(out_root)
             print(f"foundation: {len(markets)} leaf categories")
-            for pillar in PILLARS:
+            for pillar in SCORED_PILLARS:
                 for path in build_pillar(pillar, out_root):
                     print(f"wrote {path}")
+            for path in build_checks(out_root):
+                print(f"wrote {path}")
+            score.run(out_root)
+            for path in build_pillar("revelio", out_root):
+                print(f"wrote {path}")
         for path in score.run(out_root):
             print(f"wrote {path}")
     except PipelineError as error:

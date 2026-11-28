@@ -108,13 +108,17 @@ def _watchlist_section(inputs: ReportInputs) -> list[str]:
     if watch.empty:
         return ["## Watchlist", "", "No market qualified for the watchlist.", ""]
     rows = [
-        [str(row.market_name), str(row.parent_name), f"{row.n_products_last24:.0f}",
-         f"{row.n_reviews_last24:.0f}", f"{row.review_growth_rel:.2f}x"]
+        [str(row.market_name), str(row.parent_name), str(row.why_listed),
+         f"{row.n_products_last24:.0f}", f"{row.n_reviews_last24:.0f}",
+         f"{row.review_growth_rel:.2f}x" if pd.notna(row.review_growth_rel) else "too new"]
         for row in watch.itertuples(index=False)
     ]
-    headers = ["Market", "Parent", "Products", "Reviews (24 mo)", "Review growth vs G2"]
-    intro = ("Too small to rank today, but review volume is growing at least "
-             f"{config.WATCHLIST_MIN_PULL}x as fast as G2 overall.")
+    headers = ["Market", "Parent", "Why listed", "Products", "Reviews (24 mo)",
+               "Review growth vs G2"]
+    intro = ("Not ranked, but worth a look: markets below the size gates whose review volume "
+             f"grows at least {config.WATCHLIST_MIN_PULL}x as fast as G2, and markets that pass "
+             "every gate but are too new to measure growth (fewer than "
+             f"{config.GROWTH_MIN_PRIOR} prior-window reviews).")
     return ["## Watchlist", "", intro, "", *_table(headers, rows), ""]
 
 
@@ -137,6 +141,34 @@ def _how_to_read() -> list[str]:
     ]
 
 
+def _campaign_section(inputs: ReportInputs, ranked: pd.DataFrame) -> list[str]:
+    if inputs.campaign is None or inputs.campaign.empty:
+        return []
+    top = ranked.head(config.SHORTLIST_DEPTH + config.SHORTLIST_NEXT)
+    checks = top.merge(inputs.campaign, on="market_id", how="left")
+    rows = []
+    for row in checks.itertuples(index=False):
+        p1 = inputs.result.values.at[row.market_id, "P1_review_growth_rel"] \
+            if row.market_id in inputs.result.values.index else float("nan")
+        shift = row.incentive_share_recent - row.incentive_share_prior
+        flag = "campaign-driven" if pd.notna(shift) and shift >= config.CAMPAIGN_SHIFT_FLAG else ""
+        rows.append([f"{row.rank}", str(row.market_name), _fmt(p1, "{:.2f}x"),
+                     _fmt(row.p1_organic, "{:.2f}x"),
+                     f"{_fmt(row.incentive_share_prior, '{:.0%}')} -> "
+                     f"{_fmt(row.incentive_share_recent, '{:.0%}')}", flag])
+    headers = ["Rank", "Market", "Review growth vs G2", "Organic-only growth vs G2",
+               "G2 incentive share (prior -> recent)", "Flag"]
+    intro = ("Review growth includes G2's own incentive campaigns (gift-card invites, in-app "
+             "prompts, G2 Gives). They are real buyers, so the score keeps them, but a market "
+             f"whose incentive share rose by {config.CAMPAIGN_SHIFT_FLAG:.0%} points or more is "
+             "flagged: read its pull on the organic-only column.")
+    return ["## Campaign check (top 15)", "", intro, "", *_table(headers, rows), ""]
+
+
+def _fmt(value: float, pattern: str) -> str:
+    return pattern.format(value) if pd.notna(value) else "n/a"
+
+
 def render_report(inputs: ReportInputs) -> str:
     ranked = qualified_ranked(inputs.result)
     lines = [f"# {TITLE}", "", *_metadata_section(inputs), *_funnel_section(inputs)]
@@ -144,6 +176,7 @@ def render_report(inputs: ReportInputs) -> str:
     for _, market in ranked.head(config.SHORTLIST_DEPTH).iterrows():
         lines += _market_section(inputs, market)
     lines += _next_section(inputs, ranked)
+    lines += _campaign_section(inputs, ranked)
     lines += _watchlist_section(inputs)
     lines += _how_to_read()
     return "\n".join(lines).rstrip() + "\n"

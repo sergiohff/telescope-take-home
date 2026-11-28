@@ -1,0 +1,1 @@
+SELECT TO_JSON("organization_identifier"), TO_JSON("amount_raised"), TO_JSON("went_public_on") FROM CRUNCHBASE_ADVANCED_FINANCIALS.PUBLIC.IPOS LIMIT 2

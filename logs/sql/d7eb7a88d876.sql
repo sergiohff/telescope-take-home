@@ -1,0 +1,1 @@
+SELECT TO_JSON("person_identifier"), TO_JSON("organization_identifier"), TO_JSON("started_on"), TO_JSON("ended_on"), "title", "is_current", "job_type" FROM CRUNCHBASE_ADVANCED_FINANCIALS.PUBLIC.JOBS WHERE "ended_on" IS NOT NULL LIMIT 2

@@ -4,6 +4,7 @@ Standard library only. The URL comes from PIPELINE_MCP_URL and has no default on
 nothing in this repo may reach the real warehouse unless the operator points it there.
 """
 
+import http.client
 import itertools
 import json
 import os
@@ -14,8 +15,9 @@ from collections.abc import Mapping
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from pipeline import config
 from pipeline.errors import WarehouseAuthError, WarehouseConfigError, WarehouseQueryError
-from pipeline.mcp_results import rows_from_tool_result
+from pipeline.mcp_results import TruncatedResultError, rows_from_tool_result
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 PROTOCOL_VERSION = "2025-06-18"
@@ -93,7 +95,44 @@ class McpClient:
         return cls(url=load_url(), token=load_token(), tool_override=override)
 
     def query(self, sql_text: str) -> list[dict[str, object]]:
-        """Run one SQL statement through the warehouse tool and return its rows."""
+        """Run one SQL statement and return all its rows, paging past the proxy's partition cap."""
+        try:
+            return self._query_once(sql_text)
+        except TruncatedResultError as truncated:
+            return self._query_paged(sql_text, truncated)
+
+    def _query_paged(
+        self, sql_text: str, truncated: TruncatedResultError
+    ) -> list[dict[str, object]]:
+        # The proxy returns only Snowflake's first result partition. Re-run the same
+        # (already guarded) statement in deterministic pages; ORDER BY ALL keeps pages disjoint.
+        if truncated.expected > config.MAX_RESULT_ROWS:
+            raise WarehouseQueryError(
+                f"result has {truncated.expected} rows, above MAX_RESULT_ROWS; aggregate further"
+            )
+        body = sql_text.strip().rstrip(";")
+        page_size = max(1, int(truncated.returned * 0.9))
+        rows: list[dict[str, object]] = []
+        while len(rows) < truncated.expected:
+            paged_sql = (
+                f"SELECT * FROM (\n{body}\n) AS paged ORDER BY ALL "
+                f"LIMIT {page_size} OFFSET {len(rows)}"
+            )
+            try:
+                page = self._query_once(paged_sql)
+            except TruncatedResultError as smaller:
+                page_size = max(1, int(smaller.returned * 0.9))
+                continue
+            if not page:
+                break
+            rows.extend(page)
+        if len(rows) != truncated.expected:
+            raise WarehouseQueryError(
+                f"paging returned {len(rows)} of {truncated.expected} rows; refusing a partial result"
+            )
+        return rows
+
+    def _query_once(self, sql_text: str) -> list[dict[str, object]]:
         if self.tool_name is None or self.argument_name is None:
             self.connect()
         assert self.tool_name is not None and self.argument_name is not None
@@ -184,6 +223,9 @@ class McpClient:
             raise _RetryableError(f"connection error: {error.reason}") from error
         except ConnectionError as error:
             raise _RetryableError(f"connection error: {error}") from error
+        except http.client.IncompleteRead as error:
+            # Seen on the real proxy mid-run: the response body was cut off. A read-only query is safe to resend.
+            raise _RetryableError(f"incomplete response: {len(error.partial)} bytes read") from error
         session_id = response_headers.get("Mcp-Session-Id")
         if session_id:
             self.session_id = session_id

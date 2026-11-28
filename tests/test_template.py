@@ -14,7 +14,7 @@ def test_table_column_window_and_const_placeholders() -> None:
         "HAVING COUNT(*) >= {{CONST.MIN_N}} AND s > {{CONST.GATE_MAX_SOLO_SHARE}}"
     )
     assert rendered == (
-        f"SELECT SUBMITTED_DATE FROM {config.TABLES['G2_REVIEW']} "
+        f"SELECT {config.COLUMNS['G2_REVIEW']['SUBMITTED_DATE']} FROM {config.TABLES['G2_REVIEW']} "
         "WHERE d BETWEEN '2025-10-01'::date AND '2026-09-30'::date "
         "HAVING COUNT(*) >= 5 AND s > 0.2"
     )

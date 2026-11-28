@@ -148,3 +148,19 @@ def test_pure_samples_of_large_tables(sql_text: str, allowed: bool) -> None:
     else:
         with pytest.raises(GuardError):
             guard.check_sql(sql_text)
+
+
+def test_revelio_information_schema_is_metadata_not_a_scan() -> None:
+    guard.check_sql(
+        "SELECT TABLE_NAME, COLUMN_NAME, DATA_TYPE FROM ARCHIVE_REVELIO.INFORMATION_SCHEMA.COLUMNS "
+        "WHERE TABLE_SCHEMA = 'TELESCOPE'"
+    )
+    with pytest.raises(GuardError):
+        guard.check_sql(f"SELECT COUNT(*) FROM {REVELIO}")
+
+
+def test_revelio_company_ref_by_url_list_is_accepted() -> None:
+    ref = config.TABLES["RV_COMPANY_REF"]
+    guard.check_sql(f"SELECT RCID, URL FROM {ref} WHERE URL IN ('a.com', 'b.io') LIMIT 100")
+    with pytest.raises(GuardError, match="RCID"):
+        guard.check_sql(f"SELECT RCID, URL FROM {ref} WHERE SAAS_COMPANY = 'true' LIMIT 100")

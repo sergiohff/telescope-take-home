@@ -1,0 +1,1 @@
+SELECT organization_identifier:uuid::string, TO_JSON("amount_raised"), went_public_on FROM CRUNCHBASE_ADVANCED_FINANCIALS.PUBLIC.IPOS LIMIT 2

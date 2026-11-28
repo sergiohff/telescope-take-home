@@ -1,0 +1,1 @@
+SELECT column_name FROM TELESCOPE_PROD.INFORMATION_SCHEMA.COLUMNS WHERE table_schema='MARTS' AND table_name IN ('COMPANY_DATA','COMPANY_FUNDING') AND (column_name ILIKE '%LAST%' OR column_name ILIKE '%ROUND%' OR column_name ILIKE '%DATE%')

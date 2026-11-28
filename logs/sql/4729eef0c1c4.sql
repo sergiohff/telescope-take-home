@@ -1,0 +1,1 @@
+SELECT COUNT(*), MIN("announced_on":value::date), MAX("announced_on":value::date), COUNT_IF("price" IS NULL), COUNT_IF("price":value_usd IS NULL) FROM CRUNCHBASE_ADVANCED_FINANCIALS.PUBLIC.ACQUISITIONS

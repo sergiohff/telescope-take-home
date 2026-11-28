@@ -19,11 +19,34 @@ def rows_from_tool_result(result: Mapping[str, object]) -> list[dict[str, object
     return rows
 
 
+class TruncatedResultError(RuntimeError):
+    """The proxy returned fewer rows than Snowflake reports; never rank on a partial result."""
+
+    def __init__(self, returned: int, expected: int) -> None:
+        super().__init__(f"proxy returned {returned} of {expected} rows (first partition only)")
+        self.returned = returned
+        self.expected = expected
+
+
 def _rows_from_value(value: object) -> list[dict[str, object]] | None:
+    if isinstance(value, list) and value and all(
+        isinstance(row, dict) and "result_set" in row for row in value
+    ):
+        # The real proxy wraps each statement as {query_id, result_set}.
+        rows: list[dict[str, object]] = []
+        for row in value:
+            nested = _rows_from_value(_decoded(row["result_set"]))
+            rows.extend(nested or [])
+        return rows
     if isinstance(value, list) and all(isinstance(row, dict) for row in value):
         return [dict(row) for row in value]
     if not isinstance(value, dict):
         return None
+    if "result_set" in value:
+        return _rows_from_value(_decoded(value["result_set"]))
+    metadata, data = value.get("resultSetMetaData"), value.get("data")
+    if isinstance(metadata, dict) and isinstance(data, list):
+        return _rows_from_snowflake(metadata, data)
     columns, column_rows = value.get("columns"), value.get("rows")
     if isinstance(columns, list) and isinstance(column_rows, list):
         names = [_column_name(column) for column in columns]
@@ -34,6 +57,31 @@ def _rows_from_value(value: object) -> list[dict[str, object]] | None:
         if nested is not None:
             return nested
     return None
+
+
+def _decoded(value: object) -> object:
+    if isinstance(value, str):
+        try:
+            return json.loads(value)
+        except json.JSONDecodeError:
+            return value
+    return value
+
+
+def _rows_from_snowflake(
+    metadata: Mapping[str, object], data: list[object]
+) -> list[dict[str, object]]:
+    """Snowflake SQL API shape: column names in resultSetMetaData.rowType, rows as lists."""
+    row_type = metadata.get("rowType")
+    names = [_column_name(column) for column in row_type] if isinstance(row_type, list) else []
+    expected = metadata.get("numRows")
+    if isinstance(expected, int) and expected > len(data):
+        raise TruncatedResultError(returned=len(data), expected=expected)
+    return [
+        {name: (cell if cell != "" else None) for name, cell in zip(names, row, strict=False)}
+        for row in data
+        if isinstance(row, list)
+    ]
 
 
 def _column_name(column: object) -> str:

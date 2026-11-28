@@ -1,0 +1,1 @@
+SELECT "acquiree_identifier":uuid::string AS acquiree, "acquirer_identifier":uuid::string acquirer, "announced_on" ann, "price" price, "acquisition_type" t FROM CRUNCHBASE_ADVANCED_FINANCIALS.PUBLIC.ACQUISITIONS LIMIT 3

@@ -42,8 +42,10 @@ TABLES: dict[str, str] = {
 # Columns (SQL expressions) ------------------------------------------------------------
 
 COLUMNS: dict[str, dict[str, str]] = {
+    # G2 confirmed by discovery-g2 (output/discovery/g2.md). Text fields use '' for missing,
+    # not NULL; roots have PARENT_ID = 0. SWITCH_FROM_PRODUCT_ID is TEXT (TRY_TO_NUMBER it).
     "G2_CATEGORY": {
-        "ID": "ID",
+        "ID": "CATEGORY_ID",
         "NAME": "NAME",
         "PARENT_ID": "PARENT_ID",
         "PARENTRY": "PARENTRY",
@@ -65,67 +67,76 @@ COLUMNS: dict[str, dict[str, str]] = {
         "COMPANY_WEBSITE": "COMPANY_WEBSITE",
     },
     "G2_REVIEW": {
-        "ID": "REVIEW_ID",
+        "ID": "SURVEY_RESPONSE_ID",
         "PRODUCT_ID": "PRODUCT_ID",
-        "SUBMITTED_DATE": "SUBMITTED_DATE",
+        "SUBMITTED_DATE": "SUBMITTED_AT",
         "STAR_RATING": "STAR_RATING",
         "NPS": "NPS",
-        "RIGHT_DIRECTION": "GOING_IN_RIGHT_DIRECTION",
-        "SWITCHED": "SWITCHED_FROM_ANOTHER_SOLUTION",
-        "PREVIOUS_SOLUTION": "PREVIOUS_SOLUTION_USED",
-        "SWITCH_REASON": "REASON_FOR_SWITCHING",
-        "SEGMENT": "USER_COMPANY_SEGMENT",
-        "COMPANY_SIZE": "USER_COMPANY_SIZE",
-        "BUYER_COMPANY": "USER_COMPANY",
-        "BUYER_DOMAIN": "USER_COMPANY_DOMAIN",
-        "SOURCE": "REVIEW_SOURCE",
-        "FOR_CATEGORIES": "REVIEW_FOR_CATEGORIES",
+        "RIGHT_DIRECTION": "IS_THIS_PRODUCT_HEADED_IN_THE_RIGHT_DIRECTION",
+        "SWITCHED": "DID_YOU_SWITCH_FROM_ANOTHER_SOFTWARE",
+        "PREVIOUS_SOLUTION": "WHICH_SOFTWARE_DID_YOU_SWITCH_FROM",
+        "SWITCH_FROM_PRODUCT_ID": "SWITCH_FROM_PRODUCT_ID",
+        "SWITCH_REASON": "WHY_DID_YOU_SWITCH",
+        "SEGMENT": "COMPANY_SEGMENT",
+        "COMPANY_SIZE": "COMPANY_SIZE",
+        "BUYER_COMPANY": "COMPANY",  # 33% populated; there is no buyer-domain column
+        "SOURCE": "REVIEW_SOURCE",  # long descriptive text, e.g. 'Invitation from seller'
+        "ORGANIC": "ORGANIC",
+        "FOR_CATEGORIES": "CATEGORIES",  # comma-joined names; attribution uses CATEGORY_PRODUCT
     },
     "COMPANY_IDENTIFIERS": {
         "URN": "HARMONIC_URN",
         "TYPE": "IDENTIFIER_TYPE",
-        "VALUE": "VALUE",
+        "VALUE": "IDENTIFIER_VALUE",
         "RANK": "VALUE_RANK",
     },
+    # Confirmed by discovery-companies (output/discovery/companies.md). Growth columns are
+    # fractions (0.125 = +12.5%). There is no highlights or leadership-history column, so
+    # L1 cannot come from this table.
     "COMPANY_DATA": {
         "URN": "HARMONIC_URN",
         "FOUNDED_DATE": "FOUNDED_DATE",
+        "FOUNDED_YEAR": "FOUNDED_YEAR",
         "HEADCOUNT": "HEADCOUNT",
-        "HEADCOUNT_GROWTH_365D": "HEADCOUNT_365D_PERCENT_CHANGE",
-        "ENG_GROWTH_365D": "HEADCOUNT_ENGINEERING_365D_PERCENT_CHANGE",
-        "TRAFFIC_GROWTH_365D": "WEB_TRAFFIC_365D_PERCENT_CHANGE",
+        "HEADCOUNT_GROWTH_365D": "HEADCOUNT_GROWTH_365D",
+        "ENG_GROWTH_365D": "HEADCOUNT_DEPT_GROWTH_365D_ENGINEERING",
+        "TRAFFIC_GROWTH_365D": "WEB_TRAFFIC_GROWTH_365D",
         "CUSTOMER_TYPE": "CUSTOMER_TYPE",
-        "TECHNOLOGY_TYPE": "TECHNOLOGY_TYPE",
-        "HIGHLIGHTS": "EMPLOYEE_HIGHLIGHTS",
-        "LEADERSHIP_PRIOR": "LEADERSHIP_PRIOR_COMPANIES",
-        "STAGE": "STAGE",
+        "CUSTOMER_TYPES": "CUSTOMER_TYPES",  # ARRAY
+        "TECHNOLOGY_TYPES": "TECHNOLOGY_TYPES",  # ARRAY
+        "IS_SOFTWARE": "IS_SOFTWARE",
+        "STAGE": "FUNDING_STAGE",
+        "STATUS": "COMPANY_STATUS",
+        "LAST_ROUND_AT": "LAST_ROUND_AT",
     },
     "COMPANY_FUNDING": {
         "URN": "HARMONIC_URN",
         "CB_UUID": "CB_UUID",
-        "TOTAL_FUNDING_USD": "TOTAL_FUNDING_USD",
+        "TOTAL_FUNDING_USD": "TOTAL_RAISED_USD",
         "EXIT_TYPE": "EXIT_TYPE",
         "EXITED_AT": "EXITED_AT",
     },
+    # Crunchbase confirmed by discovery-crunchbase (output/discovery/crunchbase.md): ids and
+    # money are nested variants; acquisition price is null on 84% of rows.
     "CB_ACQUISITIONS": {
-        "ACQUIREE_UUID": '"acquiree_uuid"',
-        "ACQUIRER_UUID": '"acquirer_uuid"',
+        "ACQUIREE_UUID": '"acquiree_identifier":uuid::string',
+        "ACQUIRER_UUID": '"acquirer_identifier":uuid::string',
         "ANNOUNCED_ON": '"announced_on":value::date',
-        "PRICE_USD": '"price_usd"',
+        "PRICE_USD": '"price":value_usd::number',
     },
     "CB_IPOS": {
-        "ORG_UUID": '"org_uuid"',
+        "ORG_UUID": '"organization_identifier":uuid::string',
         "WENT_PUBLIC_ON": '"went_public_on"::date',
     },
     "CB_FUNDING_ROUNDS": {
-        "ORG_UUID": '"org_uuid"',
+        "ORG_UUID": '"funded_organization_identifier":uuid::string',
         "ANNOUNCED_ON": '"announced_on"::date',
         "INVESTMENT_TYPE": '"investment_type"',
-        "RAISED_USD": '"raised_amount_usd"',
+        "RAISED_USD": '"money_raised":value_usd::number',
     },
     "CB_JOBS": {
-        "PERSON_UUID": '"person_uuid"',
-        "ORG_UUID": '"org_uuid"',
+        "PERSON_UUID": '"person_identifier":uuid::string',
+        "ORG_UUID": '"organization_identifier":uuid::string',
         "TITLE": '"title"',
         "IS_CURRENT": '"is_current"',
         "STARTED_ON": '"started_on":value::date',
@@ -136,11 +147,17 @@ COLUMNS: dict[str, dict[str, str]] = {
         "URL": "URL",
         "LINKEDIN_URL": "LINKEDIN_URL",
         "SAAS": "SAAS_COMPANY",
+        "IS_DOMAIN_PRIMARY": "IS_DOMAIN_PRIMARY",
+        "EMPLOYEE_COUNT": '"COUNT"',  # modeled headcount; quoted because COUNT is a function name
     },
+    # Revelio confirmed from ARCHIVE_REVELIO.INFORMATION_SCHEMA (output/discovery/revelio_columns.csv).
+    # A snapshot, not a monthly series: windows are columns (CHURN_1M..5Y), rows split by CATEGORY_TYPE.
     "RV_GROWTH": {
         "RCID": "RCID",
-        "MONTH": "MONTH",
-        "CHURN": "CHURN_RATE",
+        "CATEGORY_TYPE": "CATEGORY_TYPE",
+        "CATEGORY": "CATEGORY",
+        "CHURN": "CHURN_1Y",
+        "GROWTH": "GROWTH_1Y",
     },
 }
 
@@ -171,6 +188,13 @@ YOUNG_FOUNDED_FROM_YEAR = 2017
 YOUNG_HEADCOUNT_MIN = 10
 YOUNG_HEADCOUNT_MAX = 1_000
 MIN_N = 5
+# Growth ratios (P1/P2): below this prior-window base a market is "too new to rank"; above
+# it the ratio is shrunk toward the G2-wide ratio with this pseudo-count.
+GROWTH_MIN_PRIOR = 10
+GROWTH_PSEUDO_COUNT = 20
+# Report flag: G2 incentive campaigns (gift cards, in-app, G2 Gives) rose by at least this many
+# points of a market's review mix between windows (sql/checks/campaign_exposure.sql).
+CAMPAIGN_SHIFT_FLAG = 0.25
 EXIT_MULTIPLE_MIN_FUNDING_USD = 5_000_000
 EXIT_MULTIPLE_MIN_DISCLOSED = 3
 

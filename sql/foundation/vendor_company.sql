@@ -8,8 +8,10 @@ vendor_company AS (
         p.{{G2_PRODUCT.ID}}                                    AS product_id,
         p.{{G2_PRODUCT.VENDOR_ID}}                             AS vendor_id,
         v.{{G2_VENDOR.NAME}}                                   AS vendor_name,
+        -- G2 stores missing text as '', not NULL, so NULLIF lets a blank vendor website fall
+        -- back to the product domain (critic finding).
         REGEXP_REPLACE(
-            LOWER(TRIM(COALESCE(v.{{G2_VENDOR.COMPANY_WEBSITE}}, p.{{G2_PRODUCT.DOMAIN}}))),
+            LOWER(TRIM(COALESCE(NULLIF(TRIM(v.{{G2_VENDOR.COMPANY_WEBSITE}}), ''), p.{{G2_PRODUCT.DOMAIN}}))),
             '^([a-z]+://)?(www\\.)?([^/:?#]+).*$', '\\3'
         )                                                      AS domain,
         ci.{{COMPANY_IDENTIFIERS.URN}}                         AS harmonic_urn
@@ -22,7 +24,7 @@ vendor_company AS (
        AND REGEXP_REPLACE(LOWER(TRIM(ci.{{COMPANY_IDENTIFIERS.VALUE}})),
                           '^([a-z]+://)?(www\\.)?([^/:?#]+).*$', '\\3')
          = REGEXP_REPLACE(
-               LOWER(TRIM(COALESCE(v.{{G2_VENDOR.COMPANY_WEBSITE}}, p.{{G2_PRODUCT.DOMAIN}}))),
+               LOWER(TRIM(COALESCE(NULLIF(TRIM(v.{{G2_VENDOR.COMPANY_WEBSITE}}), ''), p.{{G2_PRODUCT.DOMAIN}}))),
                '^([a-z]+://)?(www\\.)?([^/:?#]+).*$', '\\3'
            )
     QUALIFY ROW_NUMBER() OVER (

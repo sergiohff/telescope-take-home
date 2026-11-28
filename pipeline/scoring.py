@@ -20,7 +20,7 @@ from pipeline.registry import (
 )
 
 GateId = Literal["G1", "G2", "G3", "G4", "G5"]
-MarketStatus = Literal["excluded", "qualified", "watchlist", "gated"]
+MarketStatus = Literal["excluded", "qualified", "too_new", "watchlist", "gated"]
 WhitespacePath = Literal["fragmentation", "complacency"]
 GateOutcome = Literal["pass", "fail", "skip"]
 
@@ -123,7 +123,9 @@ def apply_gates(markets: pd.DataFrame, values: pd.DataFrame) -> pd.DataFrame:
         pull = _signal_value(values, market["market_id"], "P1_review_growth_rel")
         status: MarketStatus
         if not failed:
-            status = "qualified"
+            # Passing every gate but with no measurable pull (prior base < 10) is listed, not ranked:
+            # growth cannot be compared yet (prep/market-design.md section 6).
+            status = "too_new" if "G5" in skipped else "qualified"
         elif _is_watchlist(market, failed, pull):
             status = "watchlist"
         else:
@@ -142,6 +144,8 @@ def gate_funnel(gates: pd.DataFrame) -> pd.DataFrame:
     for gate in GATE_IDS:
         remaining = remaining[remaining[f"gate_{gate}"] != "fail"]
         steps.append({"step": f"after {gate}", "markets_remaining": len(remaining)})
+    ranked = remaining[remaining["status"] == "qualified"]
+    steps.append({"step": "ranked (too new to rank removed)", "markets_remaining": len(ranked)})
     return pd.DataFrame(steps)
 
 
@@ -231,11 +235,13 @@ def weight_variants(weights: dict[str, float]) -> dict[str, dict[str, float]]:
 
 
 def robustness(pillars: pd.DataFrame, weights: dict[str, float], top_n: int) -> pd.DataFrame:
-    """Rank under every weight variant; robust = top_n in all of them."""
+    """Rank under every weight variant; robust = top_n in all, mostly_robust = in all but two."""
     ranks = pd.DataFrame(index=pillars.index)
     for name, variant in weight_variants(weights).items():
         ranks[f"rank_{name}"] = rank_totals(weighted_total(pillars, variant)["total"])
-    ranks["robust"] = (ranks <= top_n).all(axis=1)
+    in_top = ranks <= top_n
+    ranks["robust"] = in_top.all(axis=1)
+    ranks["mostly_robust"] = in_top.sum(axis=1) >= len(in_top.columns) - 2
     return ranks
 
 
@@ -259,9 +265,10 @@ def score_markets(
     per_market = pd.concat([pillars, totals, robust], axis=1)
     per_market["rank"] = per_market["rank_base"]
     keep = [*PILLARS, "fragmentation", "complacency", "whitespace_path",
-            "total", "rank", "robust", "missing_pillars"]
+            "total", "rank", "robust", "mostly_robust", "missing_pillars"]
     scored = scored.merge(per_market[keep], left_on="market_id", right_index=True, how="left")
     scored["robust"] = scored["robust"].fillna(False).astype(bool)
+    scored["mostly_robust"] = scored["mostly_robust"].fillna(False).astype(bool)
     scored["rank"] = scored["rank"].astype("Int64")
     coverage = pd.to_numeric(scored["coverage"], errors="coerce").fillna(0)
     scored["low_confidence"] = coverage < config.GATE_MIN_COVERAGE_FOR_VENDOR_GATES

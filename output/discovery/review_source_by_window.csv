@@ -1,0 +1,21 @@
+window_name,review_source,is_seller,n_reviews
+prior,"This review was written entirely without invitation or incentive from G2, a seller, or an affiliate.",true,173097
+prior,Invitation from a seller or affiliate.,true,114371
+prior,G2 Invite. On behalf of seller.,true,72961
+prior,Invitation from G2. This reviewer was offered a nominal gift card as thank you for completing this review.,false,39479
+prior,This review was generated through an in-app integration or from one of G2s partnership integrations.,false,14835
+prior,G2 Gives Campaign. This reviewer was offered a donation to a charitable cause in their name as thanks for completing this review.,false,9749
+prior,Invitation from a seller or affiliate. This reviewer was not provided any incentive by G2 for completing this review.,true,2259
+prior,Invitation from G2. This reviewer was not provided any incentive by G2 for completing this review.,false,1885
+prior,G2 Invite. On behalf of seller. This reviewer was not provided any incentive by G2 for completing this review.,true,1091
+prior,Referral to G2 from another user. This reviewer was offered a nominal gift card as thanks for completing this review.,false,136
+recent,"This review was written entirely without invitation or incentive from G2, a seller, or an affiliate.",true,210437
+recent,Invitation from a seller or affiliate.,true,142430
+recent,Invitation from G2. This reviewer was offered a nominal gift card as thank you for completing this review.,false,83399
+recent,G2 Invite. On behalf of seller.,true,64817
+recent,This review was generated through an in-app integration or from one of G2s partnership integrations.,false,42780
+recent,Invitation from a seller or affiliate. This reviewer was not provided any incentive by G2 for completing this review.,true,14232
+recent,G2 Gives Campaign. This reviewer was offered a donation to a charitable cause in their name as thanks for completing this review.,false,14024
+recent,G2 Invite. On behalf of seller. This reviewer was not provided any incentive by G2 for completing this review.,true,7963
+recent,Invitation from G2. This reviewer was not provided any incentive by G2 for completing this review.,false,2736
+recent,Referral to G2 from another user. This reviewer was offered a nominal gift card as thanks for completing this review.,false,1

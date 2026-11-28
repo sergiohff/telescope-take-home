@@ -30,7 +30,9 @@ GROUP_BY_PATTERN = re.compile(r"\bGROUP\s+BY\b", re.IGNORECASE)
 LIMIT_PATTERN = re.compile(r"\bLIMIT\s+(\d+)\b", re.IGNORECASE)
 JOIN_PATTERN = re.compile(r"\bJOIN\b", re.IGNORECASE)
 ON_PATTERN = re.compile(r"\bON\b", re.IGNORECASE)
-RCID_PATTERN = re.compile(r"(?<![\w$])\"?RCID\"?(?![\w$])", re.IGNORECASE)
+# Revelio rows must be selected by company key: RCID, or the URL / LINKEDIN_URL used to map
+# vendors to RCIDs (briefs/wave3-revelio.md step 1).
+RCID_PATTERN = re.compile(r"(?<![\w$])\"?(RCID|URL|LINKEDIN_URL)\"?(?![\w$])", re.IGNORECASE)
 # Anything that forces the warehouse to read the whole table before returning rows.
 FULL_READ_PATTERN = re.compile(
     r"\b(ORDER\s+BY|GROUP\s+BY|DISTINCT|OVER|JOIN|UNION|INTERSECT|EXCEPT|MINUS|"
@@ -146,7 +148,8 @@ def _is_pure_sample(views: _Views) -> bool:
 def _table_pattern(qualified_name: str, *, prefix: bool) -> re.Pattern[str]:
     parts = [re.escape(part) for part in qualified_name.strip(".").split(".")]
     body = r'"?\s*\.\s*"?'.join(parts)
-    tail = r'"?\s*\.' if prefix else r'"?(?![\w$])'
+    # A schema prefix never matches its INFORMATION_SCHEMA: column metadata reads no rows.
+    tail = r'"?\s*\.(?!\s*"?INFORMATION_SCHEMA\b)' if prefix else r'"?(?![\w$])'
     return re.compile(r'(?<![\w.$"])"?' + body + tail, re.IGNORECASE)
 
 

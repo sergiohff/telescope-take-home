@@ -1,0 +1,1 @@
+SELECT COUNT(*), MIN("announced_on"), MAX("announced_on"), COUNT_IF("announced_on" IS NULL), COUNT_IF("money_raised" IS NULL), COUNT_IF("investment_type" IS NULL) FROM CRUNCHBASE_ADVANCED_FINANCIALS.PUBLIC.FUNDING_ROUNDS

@@ -1,0 +1,1 @@
+SELECT URL AS url, RCID AS rcid, LINKEDIN_URL AS li FROM ARCHIVE_REVELIO.TELESCOPE.COMPANY_REF_202609 WHERE URL IN ('grains.no','www.grains.no','https://grains.no','cloudfiles.io','contracthero.com') LIMIT 20

@@ -1,0 +1,11 @@
+{
+  "attribution_mode": "fractional (1/k per leaf)",
+  "recent_window": "2025-10-01 to 2026-09-30",
+  "prior_window": "2024-10-01 to 2025-09-30",
+  "exit_window": "2016-10-01 to 2026-09-30",
+  "gate_min_reviews_last24": 150,
+  "growth_min_prior": 10,
+  "growth_pseudo_count": 20,
+  "vendor_solicited_rule": "REVIEW_SOURCE LIKE 'invitation from a seller%' OR '%on behalf of seller%'",
+  "revelio_top_n": 30
+}

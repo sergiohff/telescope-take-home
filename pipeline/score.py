@@ -34,6 +34,7 @@ class PipelineInputs:
     vendors: pd.DataFrame | None
     run_meta: dict[str, object]
     missing_pillar_files: tuple[str, ...]
+    campaign: pd.DataFrame | None = None
 
 
 def _read_csv(path: Path) -> pd.DataFrame:
@@ -67,6 +68,7 @@ def load_inputs(root: Path | None = None) -> PipelineInputs:
     funnel_path = base / "foundation" / "funnel.csv"
     vendors_path = base / "signals" / VENDOR_FILE
     meta_path = base / "run_meta.json"
+    campaign_path = base / "checks" / "campaign_exposure.csv"
     signals, missing = load_signals(base / "signals")
     return PipelineInputs(
         markets=markets,
@@ -75,6 +77,7 @@ def load_inputs(root: Path | None = None) -> PipelineInputs:
         vendors=_read_csv(vendors_path) if vendors_path.exists() else None,
         run_meta=json.loads(meta_path.read_text()) if meta_path.exists() else {},
         missing_pillar_files=missing,
+        campaign=_read_csv(campaign_path) if campaign_path.exists() else None,
     )
 
 
@@ -82,7 +85,8 @@ def report_inputs(inputs: PipelineInputs, result: ScoringResult,
                   weights: dict[str, float]) -> ReportInputs:
     return ReportInputs(result=result, foundation_funnel=inputs.foundation_funnel,
                         vendors=inputs.vendors, run_meta=inputs.run_meta,
-                        missing_pillar_files=inputs.missing_pillar_files, weights=weights)
+                        missing_pillar_files=inputs.missing_pillar_files, weights=weights,
+                        campaign=inputs.campaign)
 
 
 def write_outputs(base: Path, report: ReportInputs) -> list[Path]:

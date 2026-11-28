@@ -1,0 +1,1 @@
+SELECT TO_JSON("funded_organization_identifier"), TO_JSON("money_raised"), "announced_on", "investment_stage" FROM CRUNCHBASE_ADVANCED_FINANCIALS.PUBLIC.FUNDING_ROUNDS WHERE "money_raised" IS NOT NULL LIMIT 2
