@@ -25,30 +25,40 @@ SQL_ARGUMENT_NAMES = ("query", "sql", "statement")
 MAX_TOOL_PAGES = 20
 
 
-def load_token(repo_root: Path = REPO_ROOT) -> str:
-    """MCP_BEARER_TOKEN from the environment, else from <repo>/.env."""
-    token = os.environ.get("MCP_BEARER_TOKEN", "").strip()
-    if token:
-        return token
+def setting(name: str, repo_root: Path = REPO_ROOT) -> str:
+    """A setting from the environment, else from <repo>/.env; empty string when absent.
+
+    .env support matters because sessions started from a desktop app do not inherit
+    terminal exports.
+    """
+    value = os.environ.get(name, "").strip()
+    if value:
+        return value
     env_file = repo_root / ".env"
     if env_file.is_file():
         for line in env_file.read_text(encoding="utf-8").splitlines():
-            key, separator, value = line.strip().removeprefix("export ").partition("=")
-            if separator and key.strip() == "MCP_BEARER_TOKEN":
-                token = value.strip().strip("'\"")
-                if token:
-                    return token
+            key, separator, raw_value = line.strip().removeprefix("export ").partition("=")
+            if separator and key.strip() == name:
+                return raw_value.strip().strip("'\"")
+    return ""
+
+
+def load_token(repo_root: Path = REPO_ROOT) -> str:
+    """MCP_BEARER_TOKEN from the environment, else from <repo>/.env."""
+    token = setting("MCP_BEARER_TOKEN", repo_root)
+    if token:
+        return token
     raise WarehouseConfigError(
         "MCP_BEARER_TOKEN is not set (export it or add MCP_BEARER_TOKEN=... to .env)"
     )
 
 
-def load_url() -> str:
-    """PIPELINE_MCP_URL from the environment; there is deliberately no fallback."""
-    url = os.environ.get("PIPELINE_MCP_URL", "").strip()
+def load_url(repo_root: Path = REPO_ROOT) -> str:
+    """PIPELINE_MCP_URL from the environment or .env; deliberately no default in code."""
+    url = setting("PIPELINE_MCP_URL", repo_root)
     if not url:
         raise WarehouseConfigError(
-            "PIPELINE_MCP_URL is not set; export it to the MCP endpoint (a local fake for tests)"
+            "PIPELINE_MCP_URL is not set; export it or add PIPELINE_MCP_URL=... to .env"
         )
     if not url.startswith(("http://", "https://")):
         raise WarehouseConfigError("PIPELINE_MCP_URL must start with http:// or https://")
