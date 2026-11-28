@@ -1,6 +1,6 @@
 """Single source of truth for warehouse names, definitions and scoring knobs.
 
-Column names are hypotheses from public vendor docs (prep/schema-reference.md) until
+Column names were first hypotheses from public vendor docs, until
 on-clock discovery confirms them. SQL files reference these through placeholders, so
 discovery patches this file only:
 
@@ -177,7 +177,7 @@ LARGE_SCHEMA_PREFIXES: tuple[str, ...] = ("ARCHIVE_REVELIO.",)
 MAX_RESULT_ROWS = 20_000
 MAX_SAMPLE_LIMIT = 1_000
 
-# Definitions (mirror contracts/definitions.md) ----------------------------------------
+# Definitions -----------------------------------------------------------------------
 
 RECENT = (date(2025, 10, 1), date(2026, 9, 30))
 PRIOR = (date(2024, 10, 1), date(2025, 9, 30))

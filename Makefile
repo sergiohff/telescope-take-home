@@ -1,10 +1,7 @@
-.PHONY: all rank setup fake foundation v0 validate score notebook run-all test clean-cache
+.PHONY: all rank setup foundation v0 validate score notebook run-all test clean-cache
 
 setup:            ## install the environment
 	uv sync
-
-fake:             ## start the local fake warehouse on :8765 (pre-clock testing only)
-	uv run python -m tools.fake_mcp --port 8765
 
 foundation:       ## market list and gate inputs
 	uv run python -m pipeline.query sql/foundation/markets.sql --out output/foundation/markets.csv

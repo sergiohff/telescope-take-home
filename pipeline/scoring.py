@@ -1,6 +1,6 @@
 """Pure scoring functions: gates, percentiles, pillar scores, totals and robustness.
 
-Every rule mirrors contracts/definitions.md. Thresholds and weights come from
+Thresholds come from
 pipeline/config.py so a partner can change them in one place.
 """
 
@@ -124,7 +124,7 @@ def apply_gates(markets: pd.DataFrame, values: pd.DataFrame) -> pd.DataFrame:
         status: MarketStatus
         if not failed:
             # Passing every gate but with no measurable pull (prior base < 10) is listed, not ranked:
-            # growth cannot be compared yet (prep/market-design.md section 6).
+            # growth cannot be compared yet.
             status = "too_new" if "G5" in skipped else "qualified"
         elif _is_watchlist(market, failed, pull):
             status = "watchlist"

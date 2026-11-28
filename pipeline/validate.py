@@ -1,4 +1,4 @@
-"""CLI: check every output/signals/*.csv against contracts/signal-output.md.
+"""CLI: check every output/signals/*.csv against the signal registry.
 
     uv run python -m pipeline.validate
 

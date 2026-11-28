@@ -1,4 +1,4 @@
-"""The signal registry from contracts/signal-output.md, as typed code.
+"""The signal registry, as typed code.
 
 The contract is the source of truth; this module mirrors it so scoring and validation
 never re-parse markdown.

@@ -4,7 +4,7 @@
     uv run python -m pipeline.run_all --pillar demand  # rebuild one pillar's signal file
     uv run python -m pipeline.run_all --score-only     # re-score existing outputs
 
-Conventions (contracts/layout.md):
+Conventions:
 - sql/foundation/markets.sql -> <out>/foundation/markets.csv
 - every sql/signals/<pillar>/*.sql returns long-format rows; they are concatenated into
   <out>/signals/<pillar>.csv. A file named vendors.sql goes to <out>/signals/<pillar>_vendors.csv.

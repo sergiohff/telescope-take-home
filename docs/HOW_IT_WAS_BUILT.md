@@ -5,9 +5,9 @@ Source: `logs/agent_runs.md` (written at every launch and return), `logs/clock.m
 ## Setup before the clock
 
 - A Telescope company profile for EngineOS (routing, warehouse rules, auditability, git rules), loaded by hooks for this repo.
-- Market design and contracts (`contracts/`: definitions, signal output, layout) frozen before the clock; a critic agent reviewed them
+- Market design and contracts frozen before the clock; a critic agent reviewed them
   (6 serious and 4 minor findings applied).
-- One brief per agent (`briefs/`, with a launch sheet) so each agent has one question, one folder and the audit header for its SQL.
+- One brief per agent so each agent has one question, one folder and the audit header for its SQL.
 - Built offline before the challenge: runner, guard, MCP client, scoring, report, notebook, a local fake warehouse (tests only, never used for results).
 
 ## The team
@@ -22,12 +22,12 @@ Source: `logs/agent_runs.md` (written at every launch and return), `logs/clock.m
 | company | sonnet | 2 | young-vendor, vendor-mix signals (L1 null by design) | OK |
 | capital | sonnet | 2 | exits, early rounds, leader titles | OK |
 | revelio | sonnet | 3 | young-vendor churn (26 of 30 markets valued) | OK (its 432 hard-coded domain pairs were rejected and rewritten) |
-| synthesizer | opus | 3 | `output/synthesis.md` (now in `archive/hand-weighted-v1/`): tensions, proposals | OK, all 3 proposals accepted; numbers later stale |
+| synthesizer | opus | 3 | a synthesis of tensions and proposals | OK, all 3 proposals accepted; numbers later stale |
 | critic | opus (read-only) | 4 | 4 serious and 5 minor findings | DEGRADED, no blocking finding |
 | methodology-reviewer | opus (critic, read-only, offline) | review | 30 sensitivity variants, 8 findings | OK |
 | face-validity | sonnet | review | mature-market check, top-20 coverage, funded "young" vendors | OK |
 | supervisor 2 (handoff) | opus | models | model B (time series, out of time) and its one query; notebook and README integration | OK |
-| model-C-weights | sonnet | models | Monte Carlo over weights, offline (`archive/hand-weighted-v1/review/weights_montecarlo.py`; dropped with the hand weights) | OK, sanity check passed |
+| model-C-weights | sonnet | models | Monte Carlo over weights, offline (dropped with the hand weights) | OK, sanity check passed |
 | model-A-backtest | sonnet | models | proxy-label backtest and its query (`review/backtest.py`) | OK (3 SQL compile failures before the run) |
 | docs-writer | sonnet | models | README and this file, from the logs | OK |
 | supervisor 2 | opus | learned ranking | `sql/model/current_features.sql` and `review/model_ranking.py` (ridge, grouped CV, bootstrap) | OK |

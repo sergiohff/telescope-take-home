@@ -1,6 +1,6 @@
 -- CTE fragment: vendor_company. No dependencies.
 -- One row per G2 product: its vendor and the Harmonic company matched on the normalized
--- domain. G2 has no company id, so the domain is the only bridge (contracts/definitions.md).
+-- domain. G2 has no company id, so the domain is the only bridge.
 -- Several companies can claim the same rank-1 domain; the QUALIFY keeps one per product so
 -- a shared domain cannot double-count a vendor.
 vendor_company AS (

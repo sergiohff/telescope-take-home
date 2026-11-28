@@ -1,5 +1,5 @@
 -- CTE fragment: leaves. Include after WITH. No dependencies.
--- A market is a G2 category with products and no child categories (contracts/definitions.md).
+-- A market is a G2 category with products and no child categories.
 leaves AS (
     SELECT
         c.{{G2_CATEGORY.ID}}                                   AS market_id,

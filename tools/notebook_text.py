@@ -197,4 +197,4 @@ APPENDIX2 = """## Appendix
 | Bootstrap refits (parent categories resampled, 1,000 times) | Section 7 | Measures how much the top 15 depends on the exact learned weights | Efron (1979) |
 
 - Method summary: `README.md`. How AI was used to build this: `docs/HOW_IT_WAS_BUILT.md`.
-- Reproduce everything: `make all`. The first, hand-weighted version is kept for the record in `archive/hand-weighted-v1/`."""
+- Reproduce everything: `make all`."""

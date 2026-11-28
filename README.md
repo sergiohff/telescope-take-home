@@ -23,7 +23,7 @@ offline part from the shipped market-level outputs:
 ```bash
 uv sync
 make notebook     # re-executes walkthrough.ipynb from output/ only (no warehouse)
-uv run pytest -q  # offline tests; 17 skipped: fake-warehouse tests whose column names predate discovery
+uv run pytest -q  # offline tests
 ```
 
 Re-running offline reproduces every number and chart. The "who to call" names come from a company-level file that

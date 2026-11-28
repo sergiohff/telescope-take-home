@@ -6,9 +6,6 @@
 # Small warehouse aggregates cached during the run (deleted with `make clean-cache`)
 cache/
 
-# Public vendor samples used for local tests; not part of the deliverable
-prep/samples/
-
 # Dry-run outputs against the fake warehouse (never part of the deliverable)
 output/dryrun/
 
@@ -17,10 +14,6 @@ output/dryrun/
 output/signals/company_vendors.csv
 output/discovery/*.md
 output/review/funded_young_list.csv
-
-# Local fake warehouse (rebuilt by `make fake`)
-tools/fake_mcp/*.duckdb
-tools/fake_mcp/*.duckdb.wal
 
 # Python and tooling
 .venv/

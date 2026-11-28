@@ -1,4 +1,4 @@
--- Output: output/foundation/markets.csv (contracts/signal-output.md "Foundation outputs").
+-- Output: output/foundation/markets.csv.
 WITH
 -- @include foundation/leaves.sql
 ,

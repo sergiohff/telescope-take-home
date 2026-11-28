@@ -31,7 +31,7 @@ LIMIT_PATTERN = re.compile(r"\bLIMIT\s+(\d+)\b", re.IGNORECASE)
 JOIN_PATTERN = re.compile(r"\bJOIN\b", re.IGNORECASE)
 ON_PATTERN = re.compile(r"\bON\b", re.IGNORECASE)
 # Revelio rows must be selected by company key: RCID, or the URL / LINKEDIN_URL used to map
-# vendors to RCIDs (briefs/wave3-revelio.md step 1).
+# vendors to RCIDs (Revelio maps vendors by URL).
 RCID_PATTERN = re.compile(r"(?<![\w$])\"?(RCID|URL|LINKEDIN_URL)\"?(?![\w$])", re.IGNORECASE)
 # Anything that forces the warehouse to read the whole table before returning rows.
 FULL_READ_PATTERN = re.compile(
