@@ -188,6 +188,10 @@ YOUNG_FOUNDED_FROM_YEAR = 2017
 YOUNG_HEADCOUNT_MIN = 10
 YOUNG_HEADCOUNT_MAX = 1_000
 MIN_N = 5
+# Funded-scale-up cap on "young vendor" (phase-2 sensitivity): when on, a vendor at Series C or
+# later (or PE / post-IPO) or with >= YOUNG_MAX_FUNDING_USD raised is not young.
+YOUNG_FUNDED_CAP_ON = 1
+YOUNG_MAX_FUNDING_USD = 100_000_000
 # Growth ratios (P1/P2): below this prior-window base a market is "too new to rank"; above
 # it the ratio is shrunk toward the G2-wide ratio with this pseudo-count.
 GROWTH_MIN_PRIOR = 10
@@ -224,8 +228,14 @@ WEIGHTS: dict[str, float] = {
     "exit": 0.15,
     "talent": 0.10,
     "buyer": 0.05,
-    "leadership": 0.05,
+    # Phase-2 review (output/review/methodology.md): L1 has no source column and L2 is 70% zeros
+    # (191 markets tied), punishing zero but not missing. Kept as an annotation, not scored; the
+    # other weights renormalise per market, so this equals spreading 0.05 proportionally.
+    "leadership": 0.0,
 }
 SHORTLIST_DEPTH = 5
 SHORTLIST_NEXT = 10
+# Shortlist markets within this many points of #15 (and challengers just below) form the
+# "bubble" band: their order flips under reasonable sensitivity variants.
+BUBBLE_POINTS = 1.0
 ROBUST_TOP_N = 15

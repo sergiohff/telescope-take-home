@@ -92,7 +92,7 @@ def test_robust_flag(result: ScoringResult) -> None:
     assert top["rank"] == 1
     assert bool(top["robust"])
     rank_columns = [c for c in result.robustness.columns if c.startswith("rank_")]
-    assert len(rank_columns) == 2 + len(config.WEIGHTS)
+    assert len(rank_columns) == 2 + sum(weight > 0 for weight in config.WEIGHTS.values())
     flagged = result.robustness["robust"]
     in_every_top = (result.robustness[rank_columns] <= config.ROBUST_TOP_N).all(axis=1)
     assert flagged.equals(in_every_top)

@@ -16,6 +16,7 @@ output/dryrun/
 # company_vendors.csv lists individual companies; discovery notes quote LIMIT 5 sample rows.
 output/signals/company_vendors.csv
 output/discovery/*.md
+output/review/funded_young_list.csv
 
 # Local fake warehouse (rebuilt by `make fake`)
 tools/fake_mcp/*.duckdb

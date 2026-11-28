@@ -2163,7 +2163,7 @@ market_id,signal_id,value,n_basis,note
 179,X3_distinct_acquirers,169.000000000,189,
 184,X1_exit_rate,0.111220000,1025,exits 114
 184,X2_exit_multiple,4.213561500,18,
-184,X3_distinct_acquirers,87.000000000,94,
+184,X3_distinct_acquirers,86.000000000,94,
 188,X1_exit_rate,0.073833000,921,exits 68
 188,X2_exit_multiple,5.226776500,6,
 188,X3_distinct_acquirers,54.000000000,57,
@@ -2481,7 +2481,7 @@ market_id,signal_id,value,n_basis,note
 361,X3_distinct_acquirers,300.000000000,346,
 362,X1_exit_rate,0.111220000,1025,exits 114
 362,X2_exit_multiple,4.213561500,18,
-362,X3_distinct_acquirers,87.000000000,94,
+362,X3_distinct_acquirers,86.000000000,94,
 363,X1_exit_rate,0.124272000,1030,exits 128
 363,X2_exit_multiple,4.071661000,15,
 363,X3_distinct_acquirers,94.000000000,104,
@@ -3120,7 +3120,7 @@ market_id,signal_id,value,n_basis,note
 899,X3_distinct_acquirers,34.000000000,35,
 901,X1_exit_rate,0.111220000,1025,exits 114
 901,X2_exit_multiple,4.213561500,18,
-901,X3_distinct_acquirers,87.000000000,94,
+901,X3_distinct_acquirers,86.000000000,94,
 935,X1_exit_rate,0.086207000,174,exits 15
 935,X2_exit_multiple,,0,fewer than min disclosed prices
 935,X3_distinct_acquirers,11.000000000,13,
@@ -3504,7 +3504,7 @@ market_id,signal_id,value,n_basis,note
 1236,X3_distinct_acquirers,217.000000000,264,
 1239,X1_exit_rate,0.096386000,498,exits 48
 1239,X2_exit_multiple,5.434210500,4,
-1239,X3_distinct_acquirers,38.000000000,40,
+1239,X3_distinct_acquirers,37.000000000,40,
 1241,X1_exit_rate,0.081921000,1770,exits 145
 1241,X2_exit_multiple,5.189687000,8,
 1241,X3_distinct_acquirers,106.000000000,125,
@@ -3738,7 +3738,7 @@ market_id,signal_id,value,n_basis,note
 1370,X3_distinct_acquirers,454.000000000,524,
 1371,X1_exit_rate,0.111220000,1025,exits 114
 1371,X2_exit_multiple,4.213561500,18,
-1371,X3_distinct_acquirers,87.000000000,94,
+1371,X3_distinct_acquirers,86.000000000,94,
 1372,X1_exit_rate,0.163043000,92,exits 15
 1372,X2_exit_multiple,,2,fewer than min disclosed prices
 1372,X3_distinct_acquirers,9.000000000,9,
@@ -4416,7 +4416,7 @@ market_id,signal_id,value,n_basis,note
 1649,X3_distinct_acquirers,300.000000000,346,
 1650,X1_exit_rate,0.096386000,498,exits 48
 1650,X2_exit_multiple,5.434210500,4,
-1650,X3_distinct_acquirers,38.000000000,40,
+1650,X3_distinct_acquirers,37.000000000,40,
 1651,X1_exit_rate,0.146821000,865,exits 127
 1651,X2_exit_multiple,4.259124000,12,
 1651,X3_distinct_acquirers,96.000000000,105,
@@ -4521,10 +4521,10 @@ market_id,signal_id,value,n_basis,note
 1695,X3_distinct_acquirers,344.000000000,427,
 1696,X1_exit_rate,0.111220000,1025,exits 114
 1696,X2_exit_multiple,4.213561500,18,
-1696,X3_distinct_acquirers,87.000000000,94,
+1696,X3_distinct_acquirers,86.000000000,94,
 1697,X1_exit_rate,0.111220000,1025,exits 114
 1697,X2_exit_multiple,4.213561500,18,
-1697,X3_distinct_acquirers,87.000000000,94,
+1697,X3_distinct_acquirers,86.000000000,94,
 1698,X1_exit_rate,0.066667000,1875,exits 125
 1698,X2_exit_multiple,5.195345000,13,
 1698,X3_distinct_acquirers,95.000000000,103,
@@ -5004,7 +5004,7 @@ market_id,signal_id,value,n_basis,note
 2031,X3_distinct_acquirers,79.000000000,87,
 2032,X1_exit_rate,0.111220000,1025,exits 114
 2032,X2_exit_multiple,4.213561500,18,
-2032,X3_distinct_acquirers,87.000000000,94,
+2032,X3_distinct_acquirers,86.000000000,94,
 2033,X1_exit_rate,0.153420000,2705,exits 415
 2033,X2_exit_multiple,5.869197000,47,
 2033,X3_distinct_acquirers,285.000000000,344,
@@ -5061,7 +5061,7 @@ market_id,signal_id,value,n_basis,note
 2061,X3_distinct_acquirers,323.000000000,365,
 2096,X1_exit_rate,0.111220000,1025,exits 114
 2096,X2_exit_multiple,4.213561500,18,
-2096,X3_distinct_acquirers,87.000000000,94,
+2096,X3_distinct_acquirers,86.000000000,94,
 2098,X1_exit_rate,0.113990000,193,exits 22
 2098,X2_exit_multiple,4.071661000,3,
 2098,X3_distinct_acquirers,19.000000000,19,
@@ -5358,7 +5358,7 @@ market_id,signal_id,value,n_basis,note
 2335,X3_distinct_acquirers,37.000000000,43,
 2336,X1_exit_rate,0.096386000,498,exits 48
 2336,X2_exit_multiple,5.434210500,4,
-2336,X3_distinct_acquirers,38.000000000,40,
+2336,X3_distinct_acquirers,37.000000000,40,
 2337,X1_exit_rate,0.122892000,415,exits 51
 2337,X2_exit_multiple,6.546687500,4,
 2337,X3_distinct_acquirers,37.000000000,43,
@@ -5370,7 +5370,7 @@ market_id,signal_id,value,n_basis,note
 2339,X3_distinct_acquirers,71.000000000,80,
 2340,X1_exit_rate,0.111220000,1025,exits 114
 2340,X2_exit_multiple,4.213561500,18,
-2340,X3_distinct_acquirers,87.000000000,94,
+2340,X3_distinct_acquirers,86.000000000,94,
 2341,X1_exit_rate,0.166008000,253,exits 42
 2341,X2_exit_multiple,6.896552000,9,
 2341,X3_distinct_acquirers,29.000000000,34,
@@ -5586,7 +5586,7 @@ market_id,signal_id,value,n_basis,note
 2450,X3_distinct_acquirers,285.000000000,344,
 2453,X1_exit_rate,0.096386000,498,exits 48
 2453,X2_exit_multiple,5.434210500,4,
-2453,X3_distinct_acquirers,38.000000000,40,
+2453,X3_distinct_acquirers,37.000000000,40,
 2485,X1_exit_rate,0.153420000,2705,exits 415
 2485,X2_exit_multiple,5.869197000,47,
 2485,X3_distinct_acquirers,285.000000000,344,
@@ -5697,7 +5697,7 @@ market_id,signal_id,value,n_basis,note
 2594,X3_distinct_acquirers,130.000000000,140,
 2596,X1_exit_rate,0.096386000,498,exits 48
 2596,X2_exit_multiple,5.434210500,4,
-2596,X3_distinct_acquirers,38.000000000,40,
+2596,X3_distinct_acquirers,37.000000000,40,
 2598,X1_exit_rate,0.153420000,2705,exits 415
 2598,X2_exit_multiple,5.869197000,47,
 2598,X3_distinct_acquirers,285.000000000,344,
@@ -5958,13 +5958,13 @@ market_id,signal_id,value,n_basis,note
 1003605,X3_distinct_acquirers,48.000000000,52,
 1003671,X1_exit_rate,0.096386000,498,exits 48
 1003671,X2_exit_multiple,5.434210500,4,
-1003671,X3_distinct_acquirers,38.000000000,40,
+1003671,X3_distinct_acquirers,37.000000000,40,
 1003704,X1_exit_rate,0.053030000,396,exits 21
 1003704,X2_exit_multiple,18.421053000,3,
 1003704,X3_distinct_acquirers,17.000000000,17,
 1003770,X1_exit_rate,0.111220000,1025,exits 114
 1003770,X2_exit_multiple,4.213561500,18,
-1003770,X3_distinct_acquirers,87.000000000,94,
+1003770,X3_distinct_acquirers,86.000000000,94,
 1003803,X1_exit_rate,0.110128000,1017,exits 112
 1003803,X2_exit_multiple,5.759775000,15,
 1003803,X3_distinct_acquirers,85.000000000,91,
@@ -6447,7 +6447,7 @@ market_id,signal_id,value,n_basis,note
 1010353,X3_distinct_acquirers,454.000000000,524,
 1010386,X1_exit_rate,0.111220000,1025,exits 114
 1010386,X2_exit_multiple,4.213561500,18,
-1010386,X3_distinct_acquirers,87.000000000,94,
+1010386,X3_distinct_acquirers,86.000000000,94,
 1010419,X1_exit_rate,0.104317000,1668,exits 174
 1010419,X2_exit_multiple,7.843137000,19,
 1010419,X3_distinct_acquirers,121.000000000,134,
@@ -6603,7 +6603,7 @@ market_id,signal_id,value,n_basis,note
 1012139,X3_distinct_acquirers,454.000000000,524,
 1012172,X1_exit_rate,0.111220000,1025,exits 114
 1012172,X2_exit_multiple,4.213561500,18,
-1012172,X3_distinct_acquirers,87.000000000,94,
+1012172,X3_distinct_acquirers,86.000000000,94,
 1012205,X1_exit_rate,0.083333000,3660,exits 305
 1012205,X2_exit_multiple,3.825137000,23,
 1012205,X3_distinct_acquirers,217.000000000,253,
@@ -7158,7 +7158,7 @@ market_id,signal_id,value,n_basis,note
 1014471,X3_distinct_acquirers,224.000000000,244,
 1014472,X1_exit_rate,0.111220000,1025,exits 114
 1014472,X2_exit_multiple,4.213561500,18,
-1014472,X3_distinct_acquirers,87.000000000,94,
+1014472,X3_distinct_acquirers,86.000000000,94,
 1014473,X1_exit_rate,0.095656000,4673,exits 447
 1014473,X2_exit_multiple,5.396825000,55,
 1014473,X3_distinct_acquirers,302.000000000,376,

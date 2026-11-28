@@ -6,6 +6,9 @@ from pipeline import config
 from pipeline.report import (
     ReportInputs,
     annotation_lines,
+    band,
+    bubble_challengers,
+    cutoff_total,
     main_risk_line,
     one_line_reason,
     qualified_ranked,
@@ -91,16 +94,41 @@ def _market_section(inputs: ReportInputs, market: pd.Series) -> list[str]:
     return lines
 
 
+def _robust_label(market: pd.Series) -> str:
+    if market["robust"]:
+        return "yes"
+    return "mostly" if market.get("mostly_robust", False) else "no"
+
+
 def _next_section(inputs: ReportInputs, ranked: pd.DataFrame) -> list[str]:
     following = ranked.iloc[config.SHORTLIST_DEPTH:config.SHORTLIST_DEPTH + config.SHORTLIST_NEXT]
+    cutoff = cutoff_total(inputs.result)
     rows = [
         [str(int(market["rank"])), str(market["market_name"]), str(market["parent_name"]),
-         f"{market['total']:.1f}", "yes" if market["robust"] else "no",
-         one_line_reason(inputs.result, market["market_id"])]
+         f"{market['total']:.1f}", band(market["total"], cutoff), _robust_label(market),
+         _gaps(market), one_line_reason(inputs.result, market["market_id"])]
         for _, market in following.iterrows()
     ]
-    headers = ["Rank", "Market", "Parent", "Score", "Robust", "Reason"]
-    return [f"## The next {len(rows)}", "", *_table(headers, rows), ""]
+    headers = ["Rank", "Market", "Parent", "Score", "Band", "Robust", "No data for", "Reason"]
+    return [f"## The next {len(rows)}", "", *_table(headers, rows), "", *_bubble_section(inputs)]
+
+
+def _gaps(market: pd.Series) -> str:
+    missing = market["missing_pillars"]
+    if not isinstance(missing, str) or not missing:
+        return ""
+    return ", ".join(PILLAR_LABELS[pillar] for pillar in missing.split(";"))
+
+
+def _bubble_section(inputs: ReportInputs) -> list[str]:
+    cutoff = cutoff_total(inputs.result)
+    challengers = bubble_challengers(inputs.result)
+    names = ", ".join(f"{row.market_name} (#{int(row.rank)}, {row.total:.1f})"
+                      for row in challengers.itertuples(index=False)) or "none"
+    return [f"**The bubble.** #15 scores {cutoff:.1f}. Markets within {config.BUBBLE_POINTS:.0f} "
+            "point of it are marked *bubble*: their order flips under reasonable changes to "
+            "weights, gates or tie-breaks, so treat them as one group. Challengers just below "
+            f"the cut: {names}.", ""]
 
 
 def _watchlist_section(inputs: ReportInputs) -> list[str]:

@@ -16,10 +16,14 @@ from pipeline.scoring import ScoringResult
 
 ANNOTATION_SIGNALS: tuple[str, ...] = (
     "A_greenfield_switch_share", "A_switch_to_young_share", "T3_young_churn",
+    "L2_same_space_leader_share",
 )
 # Scored, but never quoted as a reason: a raw acquirer count grows with the parent's size
 # (the AI parent has ~17k vendors and a 3.7% exit rate), so "379 acquirers" would mislead.
-NOT_A_REASON: tuple[str, ...] = ("X3_distinct_acquirers",)
+# Leadership signals are annotations since the phase-2 review (weight 0), so never a reason either.
+NOT_A_REASON: tuple[str, ...] = (
+    "X3_distinct_acquirers", "L1_prior_exit_share", "L2_same_space_leader_share",
+)
 WHO_TO_CALL_LIMIT = 5
 # Naming a "risk" for a pillar in the top 40% would mislead; say it is not weak instead.
 STRONG_PILLAR_FLOOR = 60
@@ -84,7 +88,8 @@ def whitespace_line(result: ScoringResult, market: pd.Series) -> str:
 
 
 def main_risk_line(market: pd.Series) -> str:
-    scores = {pillar: market[pillar] for pillar in PILLARS if pd.notna(market[pillar])}
+    scores = {pillar: market[pillar] for pillar in PILLARS
+              if pd.notna(market[pillar]) and config.WEIGHTS.get(pillar, 0) > 0}
     if not scores:
         return "No pillar scores available."
     weakest = min(scores, key=lambda pillar: scores[pillar])
@@ -135,12 +140,35 @@ def qualified_ranked(result: ScoringResult) -> pd.DataFrame:
     return scored[scored["status"] == "qualified"].sort_values("rank")
 
 
+def cutoff_total(result: ScoringResult) -> float:
+    """Score of the last market on the shortlist (#15)."""
+    ranked = qualified_ranked(result)
+    size = config.SHORTLIST_DEPTH + config.SHORTLIST_NEXT
+    return float(ranked["total"].iloc[min(size, len(ranked)) - 1]) if len(ranked) else float("nan")
+
+
+def band(total: float, cutoff: float) -> str:
+    # Ranks 12-16 sat within ~1 point and swapped under 30 sensitivity variants
+    # (output/review/methodology.md), so a market that close to the cut is not "in" or "out".
+    return "bubble" if abs(total - cutoff) <= config.BUBBLE_POINTS else "core"
+
+
+def bubble_challengers(result: ScoringResult) -> pd.DataFrame:
+    """Markets just below the shortlist cut but within BUBBLE_POINTS of it."""
+    ranked = qualified_ranked(result)
+    size = config.SHORTLIST_DEPTH + config.SHORTLIST_NEXT
+    below = ranked.iloc[size:]
+    return below[below["total"] >= cutoff_total(result) - config.BUBBLE_POINTS]
+
+
 def shortlist_table(result: ScoringResult) -> pd.DataFrame:
     depth, following = config.SHORTLIST_DEPTH, config.SHORTLIST_NEXT
     top = qualified_ranked(result).head(depth + following).copy()
     top["tier"] = ["depth"] * min(depth, len(top)) + ["next"] * max(len(top) - depth, 0)
+    cutoff = cutoff_total(result)
+    top["band"] = [band(total, cutoff) for total in top["total"]]
     top["why_now"] = [one_line_reason(result, market_id) for market_id in top["market_id"]]
-    columns = ["rank", "tier", "market_id", "market_name", "parent_name", "total", *PILLARS,
+    columns = ["rank", "tier", "band", "market_id", "market_name", "parent_name", "total", *PILLARS,
                "whitespace_path", "robust", "mostly_robust", "low_confidence", "missing_pillars",
                "why_now"]
     return top[columns].reset_index(drop=True)

@@ -1,0 +1,16 @@
+rank,tier,market_id,market_name,parent_name,total,whitespace,pull,emerging,exit,talent,buyer,leadership,whitespace_path,robust,mostly_robust,low_confidence,missing_pillars,why_now
+1,depth,1009064,AI Legal Assistant,Legal,84.3144,90.6250,89.3231,98.1431,50.5005,96.2273,55.0272,35.1103,fragmentation,True,True,False,,Young vendors' engineering teams changed a median +45% in a year
+2,depth,1009692,Large Language Model Operationalization (LLMOps),Generative AI,82.2163,85.1902,90.9140,95.6069,48.0404,97.7731,50.4076,83.8235,fragmentation,True,True,False,,Young vendors' headcount changed a median +47% in a year
+3,depth,1010585,Answer Engine Optimization (AEO),Artificial Intelligence,79.2125,99.8641,90.4713,76.4040,48.2878,83.2926,26.7663,35.1103,fragmentation,False,True,False,,The top 3 vendors hold only 19% of reviews
+4,depth,1012865,Agentic Analytics,Analytics Tools & Software,74.8680,72.4185,84.1728,74.2301,67.2149,,75.4076,35.1103,complacency,False,True,False,talent,Distinct buyer companies grew 2.68x as fast as G2 overall
+5,depth,1012436,AI Security Solutions,Artificial Intelligence,74.3133,58.2880,89.9673,96.1957,48.2878,70.1861,90.6250,84.9265,fragmentation,False,True,False,,"50% of matched vendors are young (founded 2017 or later, 10-1,000 people)"
+6,next,1080,Threat Intelligence,System Security,74.2429,95.2446,70.6956,80.3895,64.1930,21.3863,94.7011,79.5956,fragmentation,False,True,False,,The top 3 vendors hold only 27% of reviews
+7,next,1652,Insurance Analytics,Insurance,73.7616,72.9620,94.4293,58.1975,63.3027,,88.7228,,complacency,False,True,False,talent,Distinct buyer companies grew 2.50x as fast as G2 overall
+8,next,1005889,AI Code Generation,Generative AI,73.6997,79.2120,69.3930,87.9982,48.0404,95.5049,39.5380,35.1103,complacency,False,True,False,,Young vendors' headcount changed a median +37% in a year
+9,next,1580,RFP,Procurement,73.4743,93.3424,50.3483,92.9801,40.7774,76.2696,81.1141,35.1103,fragmentation,False,True,False,,Incumbents' average rating fell 0.26 stars year over year
+10,next,2873,Contractor Payments,HR,72.6405,76.7663,83.6280,78.8949,50.7205,92.3544,9.3750,35.1103,fragmentation,False,False,False,,Young vendors' headcount changed a median +33% in a year
+11,next,1010786,AI Coding Assistants,Generative AI,72.2578,75.9511,75.8433,97.0562,48.0404,57.3127,42.7989,35.1103,fragmentation,False,False,False,,Review volume grew 4.71x as fast as G2 overall
+12,next,1011644,AI Recruiting,Recruiting,72.1578,91.1685,67.4615,87.6359,39.5125,70.1119,36.0054,35.1103,fragmentation,False,False,False,,74% of active products got their first review in the last 24 months
+13,next,257,Identity and Access Management (IAM),Identity Management,71.7320,74.3207,74.8418,66.3949,75.7130,55.9272,87.3641,79.5956,fragmentation,False,False,False,,Parent-category exits: median exit price was 14.8x total funding
+14,next,90,Billing,Accounting & Finance,71.2458,97.9620,61.0354,67.8895,60.3376,77.9357,11.2772,81.0662,fragmentation,False,False,False,,The top 3 vendors hold only 24% of reviews
+15,next,2387,Data Exchange Platforms,IT Infrastructure,71.1961,84.9185,76.4072,89.7192,74.9958,4.8506,28.9402,35.1103,complacency,False,False,False,,5% of incumbents' recent reviewers say the product is not heading in the right direction

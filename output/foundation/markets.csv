@@ -796,8 +796,8 @@ market_id,market_name,parent_id,parent_name,top_level_name,excluded_reason,n_pro
 1261,Digital Governance,72,IT Management,Information Technology,,25,179.714877,1.000000,2014-10-22
 1966,Legal Document Drafting,190,Legal,Information Technology,,47,178.828990,0.957447,2012-10-01
 330,School Management,219,Education,Information Technology,,63,178.400009,0.984127,2015-05-01
-1014459,Reporting,273,Analytics Tools & Software,Information Technology,,1,178.263894,1.000000,2016-03-31
 1014564,Nonprofit Project Management,151,Nonprofit,Information Technology,,1,178.263894,1.000000,2016-03-31
+1014459,Reporting,273,Analytics Tools & Software,Information Technology,,1,178.263894,1.000000,2016-03-31
 2171,Data Subject Access Request (DSAR),2117,Data Privacy,Information Technology,,58,177.707933,0.965517,2015-12-11
 1549,Channel Management,1419,Hotel,Information Technology,,22,177.566659,1.000000,2016-07-20
 2834,Payments Orchestration,2046,Payment,Information Technology,,29,176.763102,0.965517,2012-09-28
@@ -1243,8 +1243,8 @@ market_id,market_name,parent_id,parent_name,top_level_name,excluded_reason,n_pro
 602,Insurance Compliance,210,Insurance,Information Technology,,13,64.433333,1.000000,2016-12-13
 1858,Drug Testing,896,Pre-Employment Screening,Information Technology,,30,64.321775,1.000000,2014-03-19
 1454,Yard Management,130,Supply Chain & Logistics,Information Technology,,15,63.991678,0.933333,2018-07-25
-1788,Cannabis POS Systems,1906,Cannabis Industry,Information Technology,,12,63.500000,1.000000,2019-06-11
 2330,Employee Identity Theft Protection,2117,Data Privacy,Information Technology,,11,63.500000,1.000000,2019-03-07
+1788,Cannabis POS Systems,1906,Cannabis Industry,Information Technology,,12,63.500000,1.000000,2019-06-11
 1851,Customer-to-Customer (C2C) Community Marketing,5,Marketing,Information Technology,,8,63.445243,1.000000,2013-05-31
 1012799,IT Financial Management (ITFM),72,IT Management,Information Technology,,2,63.333333,1.000000,2018-08-20
 1498,Sales & Ops Planning,130,Supply Chain & Logistics,Information Technology,,34,63.100244,1.000000,2012-10-02
@@ -1330,8 +1330,8 @@ market_id,market_name,parent_id,parent_name,top_level_name,excluded_reason,n_pro
 1008070,Application Security Posture Management (ASPM),1084,Cloud Security,Information Technology,,20,48.222667,1.000000,2015-10-05
 2372,Academic Scheduling,219,Education,Information Technology,,17,48.166661,0.941176,2015-01-17
 538,Desktop Database,103,Database Software,Information Technology,,9,48.128570,0.888889,2012-09-13
-1014650,Architecture,186,Vertical Industry,Information Technology,,2,48.062372,1.000000,2013-02-17
 1014647,Floor Plan,238,Real Estate,Information Technology,,2,48.062372,1.000000,2013-02-17
+1014650,Architecture,186,Vertical Industry,Information Technology,,2,48.062372,1.000000,2013-02-17
 1008466,Professional Tax,1013560,Tax Software,Information Technology,,25,48.060594,1.000000,2015-06-17
 1006186,Software Supply Chain Security Tools,166,Development,Information Technology,,22,47.979094,1.000000,2015-05-02
 1010518,SAP Security Software,1089,Application Security,Information Technology,,4,47.766659,1.000000,2017-10-25
@@ -1346,8 +1346,8 @@ market_id,market_name,parent_id,parent_name,top_level_name,excluded_reason,n_pro
 804,HR Consulting,802,HR Services,Information Technology,services,24,46.885242,0.916667,2012-09-18
 1452,Application Shielding,1089,Application Security,Information Technology,,14,46.817356,1.000000,2015-08-11
 2053,Desktop as a Service (DaaS),121,IT Infrastructure,Information Technology,,18,46.670440,1.000000,2012-09-19
-633,Other Conversion Rate Optimization,272,Conversion Rate Optimization Tools,Information Technology,other,17,46.500000,1.000000,2017-11-27
 343,Virtual Tour,88,Design,Information Technology,,10,46.500000,0.900000,2016-08-03
+633,Other Conversion Rate Optimization,272,Conversion Rate Optimization Tools,Information Technology,other,17,46.500000,1.000000,2017-11-27
 1010819,OT Security Tools,1106,System Security,Information Technology,,12,46.221188,1.000000,2018-01-10
 805,Health & Safety,802,HR Services,Information Technology,services,7,46.200000,1.000000,2017-11-30
 2353,Public Records Management,1230,Public Sector,Information Technology,,9,46.021422,1.000000,2015-02-11
@@ -1498,8 +1498,8 @@ market_id,market_name,parent_id,parent_name,top_level_name,excluded_reason,n_pro
 1199,Managed Services,12,Professional Services,Information Technology,services,34,30.207485,1.000000,2012-09-13
 2119,Other Privacy,2117,Data Privacy,Information Technology,other,11,30.125000,1.000000,2013-12-31
 1774,IoT Development Tools,533,IoT Management,Information Technology,,13,30.018759,1.000000,2016-02-06
-1591,Commenting Systems,167,Content Management,Information Technology,,8,30.000000,1.000000,2018-09-05
 1295,Servers,85,IT Hardware,Information Technology,,10,30.000000,1.000000,2018-11-06
+1591,Commenting Systems,167,Content Management,Information Technology,,8,30.000000,1.000000,2018-09-05
 1172,Google Workspace Project Management,1402,Marketplace Apps,Information Technology,,12,29.981811,1.000000,2012-12-03
 1893,Property Restoration,383,Construction,Information Technology,,13,29.924233,1.000000,2015-01-15
 2242,PR CRM,182,Public Relations (PR),Information Technology,,14,29.907146,1.000000,2013-01-15
@@ -1626,8 +1626,8 @@ market_id,market_name,parent_id,parent_name,top_level_name,excluded_reason,n_pro
 1014392,Integrated Risk Management,107,"Governance, Risk & Compliance",Information Technology,,6,19.344777,1.000000,2016-07-01
 1012073,Chemical Management,2238,"Environmental, Quality and Safety Management",Information Technology,,10,19.061979,1.000000,2018-05-15
 1971,Database Comparison,103,Database Software,Information Technology,,10,19.011899,1.000000,2013-02-21
-1289,Networking Hardware,85,IT Hardware,Information Technology,,8,19.000000,1.000000,2018-06-15
 1680,Interior Design Services,1045,Creative Services,Information Technology,services,4,19.000000,1.000000,2025-10-08
+1289,Networking Hardware,85,IT Hardware,Information Technology,,8,19.000000,1.000000,2018-06-15
 1269,AR Content Management Systems,1213,Augmented Reality,Information Technology,,5,18.847222,1.000000,2018-06-15
 1010088,Remote Patient Monitoring (RPM),1780,Patient Experience,Information Technology,,10,18.833333,1.000000,2018-02-02
 1374,Tutoring,219,Education,Information Technology,,17,18.833328,0.941176,2015-06-11
@@ -1642,8 +1642,8 @@ market_id,market_name,parent_id,parent_name,top_level_name,excluded_reason,n_pro
 1922,Shopify Web Developers,1919,Shopify Consulting Partners,Information Technology,services,22,18.215468,1.000000,2018-09-25
 1367,Ride Sharing,1343,B2B Marketplaces,Information Technology,,11,18.166668,1.000000,2018-09-14
 331,Special Education,219,Education,Information Technology,,9,18.083333,1.000000,2015-06-08
-1007144,Medical Billing Companies,1647,Health Services,Information Technology,services,8,18.000000,1.000000,2016-01-06
 548,Python Web Frameworks,545,Web Frameworks,Information Technology,,3,18.000000,1.000000,2015-06-22
+1007144,Medical Billing Companies,1647,Health Services,Information Technology,services,8,18.000000,1.000000,2016-01-06
 1187,Other Cloud Integration,121,IT Infrastructure,Information Technology,other,14,17.983333,0.928571,2017-02-15
 1063,PHP Developers,1058,Web Developers,Information Technology,services,34,17.858213,1.000000,2015-07-15
 1003506,WordPress Site Management Service,1045,Creative Services,Information Technology,services,9,17.799998,1.000000,2021-06-08
@@ -1693,8 +1693,8 @@ market_id,market_name,parent_id,parent_name,top_level_name,excluded_reason,n_pro
 1013726,Trade Show and Exhibition Solutions,53,Event Management,Information Technology,,3,14.075000,1.000000,2015-10-01
 1012733,Media & Document Accessibility,2247,Web Accessibility,Information Technology,,8,14.050000,1.000000,2019-03-14
 1013229,Dealer Management Systems,45,ERP,Information Technology,,11,14.033328,1.000000,2016-01-06
-1014397,IT Service,72,IT Management,Information Technology,,2,14.022827,1.000000,2014-10-24
 1014633,Managed Service Providers (MSP),72,IT Management,Information Technology,,2,14.022827,1.000000,2014-10-24
+1014397,IT Service,72,IT Management,Information Technology,,2,14.022827,1.000000,2014-10-24
 1008004,Snowflake Consulting Services,1003048,Ecosystem Service Providers,Information Technology,services,28,14.021167,1.000000,2012-09-18
 1012370,ACA Compliance,21,HR,Information Technology,,4,14.000000,1.000000,2018-04-11
 428,Fire Department,427,Public Safety,Information Technology,,10,13.958331,1.000000,2015-07-06
@@ -1726,8 +1726,8 @@ market_id,market_name,parent_id,parent_name,top_level_name,excluded_reason,n_pro
 1015087,MCP Server Infrastructure Platforms,404,Artificial Intelligence,Information Technology,,6,12.083325,1.000000,2021-10-31
 767,IT Infrastructure Consulting,762,Solution Consulting,Information Technology,services,26,12.080165,1.000000,2012-09-13
 2340,BIM Objects,183,CAD & PLM,Information Technology,,5,12.000000,1.000000,2018-03-20
-1708,"Commodity Trading, Transaction, and Risk Management (CTRM)",130,Supply Chain & Logistics,Information Technology,,1,12.000000,1.000000,2019-07-14
 1013163,AI Virtual Staging,238,Real Estate,Information Technology,,8,12.000000,1.000000,2024-08-02
+1708,"Commodity Trading, Transaction, and Risk Management (CTRM)",130,Supply Chain & Logistics,Information Technology,,1,12.000000,1.000000,2019-07-14
 2312,Retail IoT,1026,Retail,Information Technology,,5,11.999990,1.000000,2021-06-01
 1015041,Marketing,5,Marketing,Information Technology,,2,11.983292,1.000000,2019-09-11
 1011545,eMAR,204,Health Care,Information Technology,,6,11.949999,1.000000,2017-11-30
@@ -1775,8 +1775,8 @@ market_id,market_name,parent_id,parent_name,top_level_name,excluded_reason,n_pro
 1540,Asset Leasing,1530,Asset Management,Information Technology,,7,9.833332,1.000000,2017-08-01
 1011347,Ergonomics,2238,"Environmental, Quality and Safety Management",Information Technology,,8,9.827449,1.000000,2019-04-16
 1787,Payment Analytics,2046,Payment,Information Technology,,11,9.727266,0.909091,2015-12-14
-1014547,Issue Tracking,121,IT Infrastructure,Information Technology,,2,9.642780,1.000000,2012-09-20
 1014356,Customer Satisfaction,8,Customer Service,Information Technology,,2,9.642780,1.000000,2012-09-20
+1014547,Issue Tracking,121,IT Infrastructure,Information Technology,,2,9.642780,1.000000,2012-09-20
 2321,Managed IoT Services,12,Professional Services,Information Technology,services,6,9.590477,1.000000,2018-10-29
 595,Insurance Policy Administration Systems,210,Insurance,Information Technology,,5,9.583335,1.000000,2017-12-13
 1008998,Oracle Resellers,1003048,Ecosystem Service Providers,Information Technology,services,7,9.571106,1.000000,2012-09-18
@@ -1796,9 +1796,9 @@ market_id,market_name,parent_id,parent_name,top_level_name,excluded_reason,n_pro
 2037,IT Infrastructure Utility Services,12,Professional Services,Information Technology,services,9,9.108067,1.000000,2012-09-18
 1683,Mobile Banking,209,Financial Services,Information Technology,services,11,9.067456,1.000000,2017-10-18
 1014675,Procurement,45,ERP,Information Technology,,2,9.036114,1.000000,2016-05-02
-812,Other Legal Services,809,Legal Services,Information Technology,other,5,9.000000,1.000000,2018-10-20
-2049,Font Management,88,Design,Information Technology,,7,9.000000,1.000000,2018-01-15
 1012932,Energy Site Selection Tools,1501,Utilities,Information Technology,,2,9.000000,1.000000,2022-02-09
+2049,Font Management,88,Design,Information Technology,,7,9.000000,1.000000,2018-01-15
+812,Other Legal Services,809,Legal Services,Information Technology,other,5,9.000000,1.000000,2018-10-20
 1014478,Small Business Payroll,21,HR,Information Technology,,2,8.951934,1.000000,2015-04-30
 743,Website Localization,736,Localization Services,Information Technology,services,15,8.932484,0.933333,2015-08-19
 1056,Wearable App Development,1051,Mobile App Development,Information Technology,services,17,8.891722,1.000000,2015-07-21
@@ -1807,9 +1807,9 @@ market_id,market_name,parent_id,parent_name,top_level_name,excluded_reason,n_pro
 2370,Education HR,2369,Education ERP,Information Technology,,8,8.666667,1.000000,2015-03-29
 1502,Meter Data Management Systems,1501,Utilities,Information Technology,,5,8.633333,1.000000,2016-10-31
 1006153,Banking as a Service (BaaS),209,Financial Services,Information Technology,services,12,8.587302,1.000000,2018-05-15
-1014666,Identity Management,201,Security,Information Technology,,1,8.581564,1.000000,2018-01-31
 1014491,Team Management,109,"Project, Portfolio & Program Management",Information Technology,,1,8.581564,1.000000,2018-01-31
 1014654,Cloud Security,201,Security,Information Technology,,1,8.581564,1.000000,2018-01-31
+1014666,Identity Management,201,Security,Information Technology,,1,8.581564,1.000000,2018-01-31
 557,Other Mobile Development,159,Mobile Development,Information Technology,other,9,8.500000,1.000000,2015-09-08
 2872,Prior Authorization,1731,Health Care Operations,Information Technology,,6,8.430975,1.000000,2017-10-19
 737,App Localization,736,Localization Services,Information Technology,services,10,8.415817,1.000000,2015-08-19
@@ -1828,8 +1828,8 @@ market_id,market_name,parent_id,parent_name,top_level_name,excluded_reason,n_pro
 1312,Aviation Document Distribution,1307,Aviation,Information Technology,,3,7.600000,1.000000,2018-11-19
 1014603,Call Recording,202,Call & Contact Center,Information Technology,,2,7.503910,1.000000,2012-09-20
 1014653,Call Center,8,Customer Service,Information Technology,,2,7.503910,1.000000,2012-09-20
-2313,Connected Car,387,Automotive,Information Technology,,4,7.500000,1.000000,2017-10-24
 944,Cisco Unified Communications Resellers,940,Cisco Channel Partners,Information Technology,services,4,7.500000,1.000000,2012-11-17
+2313,Connected Car,387,Automotive,Information Technology,,4,7.500000,1.000000,2017-10-24
 1503,Utilities’ Customer Information System (CIS),1501,Utilities,Information Technology,,6,7.499999,1.000000,2018-11-21
 1458,Healthcare Payer Care Management Workflow Applications,1731,Health Care Operations,Information Technology,,8,7.424243,1.000000,2016-01-29
 456,Geology and Seismic,454,Oil and Gas,Information Technology,,8,7.416666,1.000000,2015-12-19
@@ -1838,8 +1838,8 @@ market_id,market_name,parent_id,parent_name,top_level_name,excluded_reason,n_pro
 1157,Smart Irrigation Systems,300,Agriculture,Information Technology,,3,7.250000,1.000000,2018-02-21
 407,Kennel,1668,Pet Care,Information Technology,,8,7.166664,1.000000,2015-07-13
 1008666,Software Intelligence Platforms,1666,DevOps,Information Technology,,5,7.083333,1.000000,2018-08-02
-1646,Healthcare Service,1647,Health Services,Information Technology,services,6,7.000000,1.000000,2015-10-31
 678,Taxi & Limousine,677,Transportation,Information Technology,,6,7.000000,1.000000,2018-10-07
+1646,Healthcare Service,1647,Health Services,Information Technology,services,6,7.000000,1.000000,2015-10-31
 1650,Golf,2595,Sports,Information Technology,,9,6.999999,1.000000,2017-11-27
 1158,UAV,300,Agriculture,Information Technology,,3,6.999995,1.000000,2018-06-13
 1179,Google Workspace for HR,1402,Marketplace Apps,Information Technology,,4,6.958339,0.750000,2015-08-03
@@ -1859,20 +1859,20 @@ market_id,market_name,parent_id,parent_name,top_level_name,excluded_reason,n_pro
 2319,IoT Consulting Services,762,Solution Consulting,Information Technology,services,8,6.416154,1.000000,2012-11-17
 978,Autodesk Channel Partners,939,Value-Added Resellers (VARs),Information Technology,services,4,6.366673,1.000000,2012-11-18
 1009361,Beverage Distribution,435,Food,Information Technology,,6,6.285256,1.000000,2015-03-14
-1014610,Company Secretarial,107,"Governance, Risk & Compliance",Information Technology,,2,6.252680,1.000000,2017-07-11
 1014424,Online Meeting,13,Collaboration & Productivity,Information Technology,,2,6.252680,1.000000,2017-07-11
+1014610,Company Secretarial,107,"Governance, Risk & Compliance",Information Technology,,2,6.252680,1.000000,2017-07-11
 2597,Other Sports,2595,Sports,Information Technology,other,5,6.250000,0.800000,2019-09-08
 1003902,Anaplan Partners,12,Professional Services,Information Technology,services,11,6.216764,1.000000,2012-09-18
 1015032,HR Services,802,HR Services,Information Technology,services,2,6.170370,1.000000,2015-03-27
 474,Mining,186,Vertical Industry,Information Technology,,6,6.166666,1.000000,2015-12-19
 2311,Smart Buildings,1530,Asset Management,Information Technology,,3,6.055556,1.000000,2018-02-02
-1014672,Nonprofit,186,Vertical Industry,Information Technology,,1,6.052680,1.000000,2017-07-11
 1014562,Municipal,1230,Public Sector,Information Technology,,1,6.052680,1.000000,2017-07-11
+1014672,Nonprofit,186,Vertical Industry,Information Technology,,1,6.052680,1.000000,2017-07-11
 1014667,Internal Communications,13,Collaboration & Productivity,Information Technology,,1,6.052680,1.000000,2015-05-04
-2268,Book Marketing Tools,5,Marketing,Information Technology,,3,6.000000,1.000000,2018-11-07
-1611,Other Apparel,1612,Apparel,Information Technology,other,4,6.000000,0.750000,2018-12-23
-1010187,Certificate Solution Providers,1091,Security and Privacy Services,Information Technology,services,4,6.000000,0.750000,2019-01-20
 1547,Relocation Management Services,802,HR Services,Information Technology,services,3,6.000000,1.000000,2021-12-21
+1611,Other Apparel,1612,Apparel,Information Technology,other,4,6.000000,0.750000,2018-12-23
+2268,Book Marketing Tools,5,Marketing,Information Technology,,3,6.000000,1.000000,2018-11-07
+1010187,Certificate Solution Providers,1091,Security and Privacy Services,Information Technology,services,4,6.000000,0.750000,2019-01-20
 734,Multilingual Desktop Publishing,732,Translation Services,Information Technology,services,6,5.976930,1.000000,2015-08-19
 1980,Nonprofit Consulting,794,Business Services,Information Technology,services,3,5.952380,1.000000,2012-10-01
 1472,Healthcare Payers' Core Administrative Processing Solutions,1731,Health Care Operations,Information Technology,,7,5.916665,1.000000,2017-10-19
@@ -1884,8 +1884,8 @@ market_id,market_name,parent_id,parent_name,top_level_name,excluded_reason,n_pro
 2177,Other Cannabis,1906,Cannabis Industry,Information Technology,other,4,5.625000,1.000000,2021-12-30
 1912,Calibration,1530,Asset Management,Information Technology,,5,5.511110,1.000000,2017-12-07
 1876,Medication Dispensing,382,Pharmacy,Information Technology,,2,5.500000,1.000000,2016-02-01
-654,Web Client Accelerator,653,Web Accelerator,Information Technology,,2,5.500000,1.000000,2019-01-14
 1835,Drug Discovery,1871,Life Sciences,Information Technology,,4,5.500000,1.000000,2017-10-25
+654,Web Client Accelerator,653,Web Accelerator,Information Technology,,2,5.500000,1.000000,2019-01-14
 811,Intellectual Property (IP) Law,809,Legal Services,Information Technology,services,3,5.500000,1.000000,2018-05-15
 1837,Drift Consulting,749,Implementation Services,Information Technology,services,3,5.488092,1.000000,2017-05-02
 2336,Athletic Competition Management,2595,Sports,Information Technology,,4,5.428569,0.750000,2018-06-01
@@ -1913,9 +1913,9 @@ market_id,market_name,parent_id,parent_name,top_level_name,excluded_reason,n_pro
 1009130,RFID,360,Inventory Management,Information Technology,,5,4.709522,1.000000,2016-04-13
 414,Courier,186,Vertical Industry,Information Technology,,8,4.691666,1.000000,2015-08-13
 739,Marketing Localization,736,Localization Services,Information Technology,services,7,4.545967,1.000000,2015-08-19
-1004826,Church Website Builder,1004859,Church,Information Technology,,2,4.500000,1.000000,2015-12-31
 1727,Other Utilities,1501,Utilities,Information Technology,other,3,4.500000,1.000000,2018-01-24
 2748,Neurodiversity Cognitive Assessment,204,Health Care,Information Technology,,3,4.500000,1.000000,2017-10-27
+1004826,Church Website Builder,1004859,Church,Information Technology,,2,4.500000,1.000000,2015-12-31
 1014847,Anthropic Claude Consulting Services,1003048,Ecosystem Service Providers,Information Technology,services,10,4.394710,1.000000,2012-09-18
 1014520,Change Management,21,HR,Information Technology,,3,4.380943,1.000000,2014-10-24
 1404,Recruitment Marketing Agencies,697,Staffing Services,Information Technology,services,3,4.375000,1.000000,2019-08-08
@@ -1928,13 +1928,13 @@ market_id,market_name,parent_id,parent_name,top_level_name,excluded_reason,n_pro
 1669,Pet Sitting and Daycare,1668,Pet Care,Information Technology,,6,4.166664,1.000000,2015-07-13
 1743,Blog Writing Services,1045,Creative Services,Information Technology,services,6,4.036498,1.000000,2015-06-24
 2130,Lost and Found,608,Office Management Software,Information Technology,,1,4.000000,1.000000,2019-02-10
-1175,Google Workspace Teacher Resources,1402,Marketplace Apps,Information Technology,,2,4.000000,0.500000,2019-03-18
-1760,Professional Headshot Photography Services,1045,Creative Services,Information Technology,services,2,4.000000,1.000000,2020-07-10
-459,Oil and Gas Back Office,454,Oil and Gas,Information Technology,,5,4.000000,1.000000,2015-11-04
-1003671,Athlete Management,2595,Sports,Information Technology,,3,4.000000,1.000000,2019-02-22
-1314,Managed Print Services,794,Business Services,Information Technology,services,3,4.000000,1.000000,2012-11-18
-1956,Voting Management,186,Vertical Industry,Information Technology,,4,4.000000,0.750000,2018-09-24
 1263,Crop Management,300,Agriculture,Information Technology,,1,4.000000,1.000000,2016-02-25
+1956,Voting Management,186,Vertical Industry,Information Technology,,4,4.000000,0.750000,2018-09-24
+1175,Google Workspace Teacher Resources,1402,Marketplace Apps,Information Technology,,2,4.000000,0.500000,2019-03-18
+1314,Managed Print Services,794,Business Services,Information Technology,services,3,4.000000,1.000000,2012-11-18
+459,Oil and Gas Back Office,454,Oil and Gas,Information Technology,,5,4.000000,1.000000,2015-11-04
+1760,Professional Headshot Photography Services,1045,Creative Services,Information Technology,services,2,4.000000,1.000000,2020-07-10
+1003671,Athlete Management,2595,Sports,Information Technology,,3,4.000000,1.000000,2019-02-22
 1463,Interactive Patient Care Systems (IPC),1780,Patient Experience,Information Technology,,4,3.999999,0.750000,2017-10-19
 419,Florist,186,Vertical Industry,Information Technology,,2,3.999997,1.000000,2015-08-04
 1006351,UKG Consulting Services,1003048,Ecosystem Service Providers,Information Technology,services,6,3.970195,0.833333,2012-09-18
@@ -1952,8 +1952,8 @@ market_id,market_name,parent_id,parent_name,top_level_name,excluded_reason,n_pro
 1013394,Stakeholder Relationship Management Software,109,"Project, Portfolio & Program Management",Information Technology,,2,3.500000,1.000000,2019-09-04
 1877,Pharmacy POS Systems,382,Pharmacy,Information Technology,,5,3.499999,1.000000,2017-07-11
 1642,Fleet Management Consulting,145,Other Services,Information Technology,services,3,3.406898,1.000000,2012-09-18
-2317,Smart Cities,186,Vertical Industry,Information Technology,,1,3.400000,1.000000,2018-03-20
 470,Forestry,186,Vertical Industry,Information Technology,,3,3.400000,1.000000,2014-02-20
+2317,Smart Cities,186,Vertical Industry,Information Technology,,1,3.400000,1.000000,2018-03-20
 2101,Investor Relations (IR) Website Builder,2099,Investor Relations,Information Technology,services,2,3.400000,0.500000,2018-03-18
 1013097,Warehouse Automation,360,Inventory Management,Information Technology,,3,3.333334,1.000000,2018-08-17
 664,Farm Management,300,Agriculture,Information Technology,,2,3.250000,1.000000,2016-06-22
@@ -1966,20 +1966,20 @@ market_id,market_name,parent_id,parent_name,top_level_name,excluded_reason,n_pro
 768,Mobility Consulting,762,Solution Consulting,Information Technology,services,9,3.154439,1.000000,2012-09-18
 2316,Smart Utilities,1501,Utilities,Information Technology,,4,3.133332,1.000000,2015-03-19
 1335,IBM Security VARs,1332,IBM Channel Partners,Information Technology,services,7,3.054441,0.857143,2012-09-18
-1506,Online Program Management in Higher Education,145,Other Services,Information Technology,services,2,3.000000,1.000000,2018-11-11
-674,Other Child Care,186,Vertical Industry,Information Technology,other,3,3.000000,1.000000,2018-01-28
 308,Other Non-Relational Databases,302,NoSQL Databases,Information Technology,other,1,3.000000,0.000000,2016-08-23
-1010419,Graph Visualization Tools,273,Analytics Tools & Software,Information Technology,,2,3.000000,1.000000,2016-08-25
-1738,Driving School,186,Vertical Industry,Information Technology,,3,3.000000,1.000000,2017-11-14
+1506,Online Program Management in Higher Education,145,Other Services,Information Technology,services,2,3.000000,1.000000,2018-11-11
 700,Other Staffing Services,697,Staffing Services,Information Technology,other,3,3.000000,1.000000,2016-01-26
 2263,Unified Communication VARs,939,Value-Added Resellers (VARs),Information Technology,services,2,3.000000,1.000000,2018-10-12
+674,Other Child Care,186,Vertical Industry,Information Technology,other,3,3.000000,1.000000,2018-01-28
+1010419,Graph Visualization Tools,273,Analytics Tools & Software,Information Technology,,2,3.000000,1.000000,2016-08-25
+1738,Driving School,186,Vertical Industry,Information Technology,,3,3.000000,1.000000,2017-11-14
 895,Other Reservations,433,Reservation,Information Technology,other,4,3.000000,1.000000,2015-11-20
 813,Other Implementation Services,749,Implementation Services,Information Technology,other,6,2.969480,1.000000,2012-09-18
 947,Salesforce Channel Partners,939,Value-Added Resellers (VARs),Information Technology,services,6,2.940476,1.000000,2012-10-01
 455,Exploration,454,Oil and Gas,Information Technology,,4,2.916666,1.000000,2015-11-04
-1014388,Home Health Care,1730,Ambulatory,Information Technology,,1,2.875000,1.000000,2016-01-29
 1015047,Private Duty Care,1730,Ambulatory,Information Technology,,1,2.875000,1.000000,2016-01-29
 1014387,Home Care,1730,Ambulatory,Information Technology,,1,2.875000,1.000000,2016-01-29
+1014388,Home Health Care,1730,Ambulatory,Information Technology,,1,2.875000,1.000000,2016-01-29
 2596,Sports Performance Analytics,2595,Sports,Information Technology,,4,2.833333,1.000000,2018-06-13
 1385,Industrial AR Platforms,1213,Augmented Reality,Information Technology,,6,2.788889,1.000000,2018-04-19
 1010154,Atlassian Consulting Services,1003048,Ecosystem Service Providers,Information Technology,services,6,2.697904,1.000000,2012-09-18
@@ -1995,27 +1995,27 @@ market_id,market_name,parent_id,parent_name,top_level_name,excluded_reason,n_pro
 1014353,CRM for Startups,2,Sales Tools,Information Technology,,2,2.401514,1.000000,2016-08-03
 973,Sage X3 Resellers,964,Sage Channel Partners,Information Technology,services,7,2.355496,1.000000,2018-07-21
 1853,Property & Casualty Insurance Agency Management,210,Insurance,Information Technology,,3,2.333335,0.666667,2017-10-24
-1636,Crime Analytics,2255,Law Enforcement,Information Technology,,2,2.333333,0.500000,2016-06-07
 1874,Pharmaceutical Distribution,382,Pharmacy,Information Technology,,3,2.333333,1.000000,2017-10-20
+1636,Crime Analytics,2255,Law Enforcement,Information Technology,,2,2.333333,0.500000,2016-06-07
 2442,Public Financial Management (PFM) System,1230,Public Sector,Information Technology,,2,2.333331,1.000000,2016-07-11
 1006,Oracle Cloud Application Resellers,1005,Oracle Channel Partners,Information Technology,services,5,2.322965,1.000000,2012-09-18
 2314,Connected Agriculture,300,Agriculture,Information Technology,,1,2.250000,1.000000,2026-01-13
-1014626,Inventory Management,360,Inventory Management,Information Technology,,1,2.249982,1.000000,2014-10-24
 1014396,IT Project Management,109,"Project, Portfolio & Program Management",Information Technology,,1,2.249982,1.000000,2014-10-24
+1014626,Inventory Management,360,Inventory Management,Information Technology,,1,2.249982,1.000000,2014-10-24
 742,Software Localization,736,Localization Services,Information Technology,services,7,2.215810,1.000000,2015-08-19
 1009,Oracle JD Edwards EnterpriseOne Resellers,1007,Oracle ERP Resellers,Information Technology,services,5,2.184076,1.000000,2012-09-18
 2494,Terminal Operating Systems (TOS),421,Marine,Information Technology,,3,2.142857,1.000000,2019-02-19
 1014352,Corrective and Preventive Action,2238,"Environmental, Quality and Safety Management",Information Technology,,2,2.008416,1.000000,2019-04-16
-1155,Other Agriculture,300,Agriculture,Information Technology,other,3,2.000000,1.000000,2017-10-18
-665,Livestock Management,300,Agriculture,Information Technology,,2,2.000000,1.000000,2017-10-27
-422,Towing,387,Automotive,Information Technology,,2,2.000000,1.000000,2016-12-28
-1005126,Newsroom Management Systems ,186,Vertical Industry,Information Technology,,2,2.000000,1.000000,2016-06-01
+1014469,SEO,5,Marketing,Information Technology,,3,2.000000,0.666667,2026-09-22
 1305,Other Fitness,1238,Fitness,Information Technology,other,2,2.000000,1.000000,2018-08-17
 1267,Battery Storage Systems,1266,Greentech,Information Technology,services,2,2.000000,1.000000,2018-06-23
-1015319,Real Estate Rental Tax Qualification,238,Real Estate,Information Technology,,2,2.000000,1.000000,2025-06-17
-1174,Google Workspace Academic,1402,Marketplace Apps,Information Technology,,1,2.000000,1.000000,2018-01-26
+1155,Other Agriculture,300,Agriculture,Information Technology,other,3,2.000000,1.000000,2017-10-18
+665,Livestock Management,300,Agriculture,Information Technology,,2,2.000000,1.000000,2017-10-27
 2256,Evidence Management,2255,Law Enforcement,Information Technology,,2,2.000000,1.000000,2018-03-27
-1014469,SEO,5,Marketing,Information Technology,,3,2.000000,0.666667,2026-09-22
+1174,Google Workspace Academic,1402,Marketplace Apps,Information Technology,,1,2.000000,1.000000,2018-01-26
+422,Towing,387,Automotive,Information Technology,,2,2.000000,1.000000,2016-12-28
+1015319,Real Estate Rental Tax Qualification,238,Real Estate,Information Technology,,2,2.000000,1.000000,2025-06-17
+1005126,Newsroom Management Systems ,186,Vertical Industry,Information Technology,,2,2.000000,1.000000,2016-06-01
 1014221,Weather Data Software,186,Vertical Industry,Information Technology,,2,1.999999,1.000000,2025-11-20
 472,Public Works,186,Vertical Industry,Information Technology,,4,1.944444,1.000000,2015-03-19
 1638,Bundled Pay Management,1731,Health Care Operations,Information Technology,,2,1.916667,1.000000,2019-01-21
@@ -2029,10 +2029,10 @@ market_id,market_name,parent_id,parent_name,top_level_name,excluded_reason,n_pro
 1577,Planful Channel Partners,939,Value-Added Resellers (VARs),Information Technology,services,5,1.627409,1.000000,2012-09-18
 2335,Citizen Request Software,1230,Public Sector,Information Technology,,3,1.583333,1.000000,2016-07-29
 1008766,DataRobot Consulting Services,1003048,Ecosystem Service Providers,Information Technology,services,9,1.542658,1.000000,2012-09-18
-1685,Financial Aid Software,219,Education,Information Technology,,2,1.500000,1.000000,2015-09-16
-1462,Vendor-Neutral Archives (VNA),1014914,Medical Imaging,Information Technology,,1,1.500000,1.000000,2016-11-30
 1020,Vineyard Management,413,Winery,Information Technology,,1,1.500000,1.000000,2015-11-19
 935,Marina Management,421,Marine,Information Technology,,2,1.500000,0.500000,2017-12-26
+1462,Vendor-Neutral Archives (VNA),1014914,Medical Imaging,Information Technology,,1,1.500000,1.000000,2016-11-30
+1685,Financial Aid Software,219,Education,Information Technology,,2,1.500000,1.000000,2015-09-16
 1880,Other Laboratory,1872,Laboratory,Information Technology,other,2,1.500000,1.000000,2017-12-12
 972,Sage HRMS Resellers,964,Sage Channel Partners,Information Technology,services,7,1.486449,1.000000,2017-04-18
 2192,Enterprise Performance Management (EPM) Consultants,796,Business Finance,Information Technology,services,5,1.415237,1.000000,2012-10-01
@@ -2048,59 +2048,59 @@ market_id,market_name,parent_id,parent_name,top_level_name,excluded_reason,n_pro
 733,Interpretation,732,Translation Services,Information Technology,services,6,1.233333,1.000000,2018-02-03
 968,Sage 500 Resellers,964,Sage Channel Partners,Information Technology,services,5,1.231686,1.000000,2018-07-21
 1163,Google Workspace Marketplace,1402,Marketplace Apps,Information Technology,,2,1.206516,1.000000,2017-12-18
-1657,Airline Route Planning,1307,Aviation,Information Technology,,2,1.200000,1.000000,2019-07-08
 945,Other Cisco Resellers,940,Cisco Channel Partners,Information Technology,other,2,1.200000,1.000000,2012-11-18
+1657,Airline Route Planning,1307,Aviation,Information Technology,,2,1.200000,1.000000,2019-07-08
 1002880,NFT Platforms,1127,Blockchain,Information Technology,,2,1.192307,1.000000,2019-11-12
 1014508,Work Order,8,Customer Service,Information Technology,,3,1.180559,1.000000,2018-01-16
 1014411,Maintenance Management,1530,Asset Management,Information Technology,,3,1.180559,1.000000,2018-01-16
 1014332,Bill of Materials,45,ERP,Information Technology,,1,1.166669,1.000000,2014-01-22
-1015023,Consulting CRM,2,Sales Tools,Information Technology,,1,1.151514,1.000000,2016-08-03
-1014351,Contact Management,2,Sales Tools,Information Technology,,1,1.151514,1.000000,2016-08-03
-1014604,Case Management,190,Legal,Information Technology,,1,1.151514,1.000000,2016-08-03
 1014510,Account Management,8,Customer Service,Information Technology,,1,1.151514,1.000000,2016-08-03
-1014422,Online CRM,2,Sales Tools,Information Technology,,1,1.151514,1.000000,2016-08-03
 1014394,iPad CRM,2,Sales Tools,Information Technology,,1,1.151514,1.000000,2016-08-03
-1014601,Business Performance Management,109,"Project, Portfolio & Program Management",Information Technology,,1,1.151514,1.000000,2016-08-03
-1014597,Sales Tracking,607,Sales Acceleration,Information Technology,,1,1.151514,1.000000,2016-08-03
-1014474,Small Business CRM,2,Sales Tools,Information Technology,,1,1.151514,1.000000,2016-08-03
 1014465,Sales Force Automation,2,Sales Tools,Information Technology,,1,1.151514,1.000000,2016-08-03
+1014474,Small Business CRM,2,Sales Tools,Information Technology,,1,1.151514,1.000000,2016-08-03
+1014601,Business Performance Management,109,"Project, Portfolio & Program Management",Information Technology,,1,1.151514,1.000000,2016-08-03
+1015023,Consulting CRM,2,Sales Tools,Information Technology,,1,1.151514,1.000000,2016-08-03
+1014604,Case Management,190,Legal,Information Technology,,1,1.151514,1.000000,2016-08-03
+1014351,Contact Management,2,Sales Tools,Information Technology,,1,1.151514,1.000000,2016-08-03
+1014422,Online CRM,2,Sales Tools,Information Technology,,1,1.151514,1.000000,2016-08-03
+1014597,Sales Tracking,607,Sales Acceleration,Information Technology,,1,1.151514,1.000000,2016-08-03
 1014481,Social CRM Tools,2,Sales Tools,Information Technology,,1,1.151514,1.000000,2016-08-03
 542,RDF Databases,302,NoSQL Databases,Information Technology,,3,1.066667,1.000000,2015-04-08
 1334,IBM Server VARs,1332,IBM Channel Partners,Information Technology,services,6,1.054441,1.000000,2012-09-18
 738,eLearning Localization,736,Localization Services,Information Technology,services,4,1.049143,1.000000,2015-08-19
-1015220,Infrastructure Digital Twin Software,404,Artificial Intelligence,Information Technology,,1,1.000000,1.000000,2023-05-30
-1944,Trustpilot Consulting,12,Professional Services,Information Technology,services,1,1.000000,1.000000,2019-11-20
-2318,Medical IoT,204,Health Care,Information Technology,,1,1.000000,1.000000,2017-10-10
-1014448,Product Roadmap,166,Development,Information Technology,,1,1.000000,1.000000,2019-03-30
-1382,Social Discovery,190,Legal,Information Technology,,1,1.000000,1.000000,2017-04-26
-976,Qlik Channel Partners,939,Value-Added Resellers (VARs),Information Technology,services,1,1.000000,1.000000,2018-05-23
-402,Physics Engine,217,Game Development,Information Technology,,1,1.000000,1.000000,2016-01-19
-1985,Records Storage Services,12,Professional Services,Information Technology,services,1,1.000000,0.000000,2018-10-30
-1338,Converged Infrastructure,85,IT Hardware,Information Technology,,1,1.000000,1.000000,2017-11-24
-1742,Diversity & Inclusion Consulting,802,HR Services,Information Technology,services,1,1.000000,1.000000,2017-10-24
-418,Bakery,186,Vertical Industry,Information Technology,,1,1.000000,1.000000,2016-06-09
-2553,Postal Presort,186,Vertical Industry,Information Technology,,1,1.000000,1.000000,2018-12-28
-1014361,Diagram,88,Design,Information Technology,,2,1.000000,1.000000,2021-06-30
 2138,Other Patient Experience,1780,Patient Experience,Information Technology,other,1,1.000000,1.000000,2025-09-29
-1834,Currency Exchange Bureau,186,Vertical Industry,Information Technology,,1,1.000000,1.000000,2019-08-23
-1682,Document Scanning Services,12,Professional Services,Information Technology,services,1,1.000000,1.000000,2019-08-26
-1014499,User Experience (UX),5,Marketing,Information Technology,,1,1.000000,1.000000,2026-09-22
-1656,Ancillary Care,1647,Health Services,Information Technology,services,1,1.000000,1.000000,2019-07-23
 1135,Runtime,1130,Containerization,Information Technology,,1,1.000000,1.000000,2017-10-24
-1625,Robo-Advisory,209,Financial Services,Information Technology,services,1,1.000000,1.000000,2018-06-07
 2248,Other Digital Accessibility,2247,Web Accessibility,Information Technology,other,1,1.000000,1.000000,2024-11-01
+1742,Diversity & Inclusion Consulting,802,HR Services,Information Technology,services,1,1.000000,1.000000,2017-10-24
+1014499,User Experience (UX),5,Marketing,Information Technology,,1,1.000000,1.000000,2026-09-22
+1834,Currency Exchange Bureau,186,Vertical Industry,Information Technology,,1,1.000000,1.000000,2019-08-23
+2553,Postal Presort,186,Vertical Industry,Information Technology,,1,1.000000,1.000000,2018-12-28
+1015220,Infrastructure Digital Twin Software,404,Artificial Intelligence,Information Technology,,1,1.000000,1.000000,2023-05-30
+2318,Medical IoT,204,Health Care,Information Technology,,1,1.000000,1.000000,2017-10-10
+1382,Social Discovery,190,Legal,Information Technology,,1,1.000000,1.000000,2017-04-26
+1682,Document Scanning Services,12,Professional Services,Information Technology,services,1,1.000000,1.000000,2019-08-26
+1944,Trustpilot Consulting,12,Professional Services,Information Technology,services,1,1.000000,1.000000,2019-11-20
+1014361,Diagram,88,Design,Information Technology,,2,1.000000,1.000000,2021-06-30
+976,Qlik Channel Partners,939,Value-Added Resellers (VARs),Information Technology,services,1,1.000000,1.000000,2018-05-23
+1985,Records Storage Services,12,Professional Services,Information Technology,services,1,1.000000,0.000000,2018-10-30
+1625,Robo-Advisory,209,Financial Services,Information Technology,services,1,1.000000,1.000000,2018-06-07
+1014448,Product Roadmap,166,Development,Information Technology,,1,1.000000,1.000000,2019-03-30
+1338,Converged Infrastructure,85,IT Hardware,Information Technology,,1,1.000000,1.000000,2017-11-24
+1656,Ancillary Care,1647,Health Services,Information Technology,services,1,1.000000,1.000000,2019-07-23
+402,Physics Engine,217,Game Development,Information Technology,,1,1.000000,1.000000,2016-01-19
+418,Bakery,186,Vertical Industry,Information Technology,,1,1.000000,1.000000,2016-06-09
 1013660,Smart Spaces,404,Artificial Intelligence,Information Technology,,5,0.993651,1.000000,2018-09-25
 977,Sage Fixed Assets Resellers,964,Sage Channel Partners,Information Technology,services,4,0.938829,1.000000,2017-04-18
 1015,Oracle Database Resellers,1005,Oracle Channel Partners,Information Technology,services,5,0.904443,1.000000,2012-09-18
-1014362,Digital Signature,2,Sales Tools,Information Technology,,2,0.750000,1.000000,2026-09-22
 2790,Java Development Tools,611,Application Development,Information Technology,,1,0.750000,1.000000,2018-09-26
+1014362,Digital Signature,2,Sales Tools,Information Technology,,2,0.750000,1.000000,2026-09-22
 1014678,Social Media Marketing,5,Marketing,Information Technology,,1,0.733337,1.000000,2021-11-18
 1955,Rootstock Consulting,12,Professional Services,Information Technology,services,2,0.700000,1.000000,2019-06-25
 2327,Medical 3D Visualization,1014914,Medical Imaging,Information Technology,,2,0.700000,1.000000,2018-09-26
 1007541,Citrix Consulting Services,1003048,Ecosystem Service Providers,Information Technology,services,4,0.693912,1.000000,2012-09-18
 1014594,Building Maintenance,8,Customer Service,Information Technology,,2,0.680556,1.000000,2022-03-13
-1014484,Social Work Case Management,151,Nonprofit,Information Technology,,1,0.666666,1.000000,2026-09-22
 2828,Hospice,1730,Ambulatory,Information Technology,,3,0.666666,1.000000,2016-01-13
+1014484,Social Work Case Management,151,Nonprofit,Information Technology,,1,0.666666,1.000000,2026-09-22
 1014372,Environmental,186,Vertical Industry,Information Technology,,2,0.648958,1.000000,2016-07-01
 461,Oil and Gas Training,454,Oil and Gas,Information Technology,,1,0.642861,1.000000,2018-03-30
 2587,UKG Consulting,749,Implementation Services,Information Technology,services,4,0.636864,1.000000,2012-09-18
@@ -2111,79 +2111,79 @@ market_id,market_name,parent_id,parent_name,top_level_name,excluded_reason,n_pro
 1310,Aviation Authoring,1307,Aviation,Information Technology,,2,0.600000,1.000000,2018-11-19
 1014620,Fixed Asset Management,1530,Asset Management,Information Technology,,2,0.555559,1.000000,2018-01-16
 1643,HR Analytics Consulting,802,HR Services,Information Technology,services,3,0.501818,1.000000,2012-10-01
-1014358,Dental,377,Dental,Information Technology,,1,0.500000,0.000000,2026-09-27
-1002978,Loan Pricing,391,Loan,Information Technology,services,1,0.500000,1.000000,2018-01-26
-1014592,Data Collection,72,IT Management,Information Technology,,1,0.500000,1.000000,2014-07-31
-1014389,Hospital Management,204,Health Care,Information Technology,,1,0.500000,1.000000,2026-09-23
+1014500,User Testing,5,Marketing,Information Technology,,1,0.500000,1.000000,2026-09-29
 1014335,Business Management,45,ERP,Information Technology,,1,0.500000,0.000000,2026-09-25
-1014566,Nutrition Analysis,435,Food,Information Technology,,1,0.500000,1.000000,2026-09-24
-1014451,Project Tracking,109,"Project, Portfolio & Program Management",Information Technology,,1,0.500000,1.000000,2026-09-29
 449,Court Management,2255,Law Enforcement,Information Technology,,1,0.500000,1.000000,2015-07-10
 1014665,Graphic Design,88,Design,Information Technology,,1,0.500000,0.000000,2026-09-30
 995,Infor SyteLine Resellers,992,Infor ERP Resellers,Information Technology,services,1,0.500000,1.000000,2017-01-16
-1014670,Marine,186,Vertical Industry,Information Technology,,1,0.500000,0.000000,2026-09-29
-1014410,Maid Service,186,Vertical Industry,Information Technology,,1,0.500000,1.000000,2026-09-27
+1014566,Nutrition Analysis,435,Food,Information Technology,,1,0.500000,1.000000,2026-09-24
 1014466,Salon,186,Vertical Industry,Information Technology,,1,0.500000,1.000000,2016-07-06
-1014500,User Testing,5,Marketing,Information Technology,,1,0.500000,1.000000,2026-09-29
-1015015,Architecture Accounting,30,Accounting & Finance,Information Technology,,1,0.454550,1.000000,2016-05-02
+1014358,Dental,377,Dental,Information Technology,,1,0.500000,0.000000,2026-09-27
+1014451,Project Tracking,109,"Project, Portfolio & Program Management",Information Technology,,1,0.500000,1.000000,2026-09-29
+1014410,Maid Service,186,Vertical Industry,Information Technology,,1,0.500000,1.000000,2026-09-27
+1014670,Marine,186,Vertical Industry,Information Technology,,1,0.500000,0.000000,2026-09-29
+1014592,Data Collection,72,IT Management,Information Technology,,1,0.500000,1.000000,2014-07-31
+1002978,Loan Pricing,391,Loan,Information Technology,services,1,0.500000,1.000000,2018-01-26
+1014389,Hospital Management,204,Health Care,Information Technology,,1,0.500000,1.000000,2026-09-23
 1014473,Small Business Accounting,30,Accounting & Finance,Information Technology,,1,0.454550,1.000000,2016-05-02
-1014619,Engineering Accounting,385,Construction Management,Information Technology,,1,0.454550,1.000000,2016-05-02
 1015016,CPA Accounting,30,Accounting & Finance,Information Technology,,1,0.454550,1.000000,2016-05-02
-1014553,Legal Accounting,190,Legal,Information Technology,,1,0.454550,1.000000,2016-05-02
-1015027,Enterprise Accounting,30,Accounting & Finance,Information Technology,,1,0.454550,1.000000,2016-05-02
-1014428,Order Entry,30,Accounting & Finance,Information Technology,,1,0.454550,1.000000,2016-05-02
 1015035,Hotel & Hospitality Accounting,30,Accounting & Finance,Information Technology,,1,0.454550,1.000000,2016-05-02
+1015027,Enterprise Accounting,30,Accounting & Finance,Information Technology,,1,0.454550,1.000000,2016-05-02
 1014421,Online Accounting,30,Accounting & Finance,Information Technology,,1,0.454550,1.000000,2016-05-02
+1015015,Architecture Accounting,30,Accounting & Finance,Information Technology,,1,0.454550,1.000000,2016-05-02
+1014619,Engineering Accounting,385,Construction Management,Information Technology,,1,0.454550,1.000000,2016-05-02
+1014428,Order Entry,30,Accounting & Finance,Information Technology,,1,0.454550,1.000000,2016-05-02
 1015037,Insurance Accounting,210,Insurance,Information Technology,,1,0.454550,1.000000,2016-05-02
-1014350,Configuration Management Tools,1976,CI/CD Tools,Information Technology,,1,0.416665,1.000000,2018-07-23
+1014553,Legal Accounting,190,Legal,Information Technology,,1,0.454550,1.000000,2016-05-02
 1014639,Network Mapping,121,IT Infrastructure,Information Technology,,1,0.416665,1.000000,2018-07-23
+1014350,Configuration Management Tools,1976,CI/CD Tools,Information Technology,,1,0.416665,1.000000,2018-07-23
 1015052,Resort Management,1419,Hotel,Information Technology,,1,0.400000,1.000000,2018-06-16
-1014390,Hotel Channel Management,1419,Hotel,Information Technology,,1,0.400000,1.000000,2018-06-16
 1014595,Motel,1419,Hotel,Information Technology,,1,0.400000,1.000000,2018-06-16
+1014390,Hotel Channel Management,1419,Hotel,Information Technology,,1,0.400000,1.000000,2018-06-16
 1014546,Hostel Management,892,Hospitality,Information Technology,,1,0.400000,1.000000,2018-06-16
 1014545,Hospitality Property Management,892,Hospitality,Information Technology,,1,0.400000,1.000000,2018-06-16
 1014528,Digital Workplace,13,Collaboration & Productivity,Information Technology,,2,0.388889,1.000000,2014-11-04
-1014442,Podiatry,204,Health Care,Information Technology,,1,0.384620,1.000000,2019-10-11
-1014420,Occupational Therapy,204,Health Care,Information Technology,,1,0.384620,1.000000,2019-10-11
 1014506,Web-Based EMR,204,Health Care,Information Technology,,1,0.384620,1.000000,2019-10-11
-1015017,Chronic Care Management,204,Health Care,Information Technology,,1,0.384620,1.000000,2019-10-11
-1014443,Podiatry EMR,204,Health Care,Information Technology,,1,0.384620,1.000000,2019-10-11
+1014420,Occupational Therapy,204,Health Care,Information Technology,,1,0.384620,1.000000,2019-10-11
+1014442,Podiatry,204,Health Care,Information Technology,,1,0.384620,1.000000,2019-10-11
 1014415,Mental Health EHR,204,Health Care,Information Technology,,1,0.384620,1.000000,2019-10-11
-1015043,Medical,204,Health Care,Information Technology,,1,0.384620,1.000000,2019-10-11
-1014452,Psychiatry Electronic Medical Records,204,Health Care,Information Technology,,1,0.384620,1.000000,2019-10-11
-1015038,Mac EMR & Medical Billing,204,Health Care,Information Technology,,1,0.384620,1.000000,2019-10-11
-1015054,Web Based Medical Billing,1731,Health Care Operations,Information Technology,,1,0.384620,1.000000,2019-10-11
-1014489,Substance Abuse EMR,204,Health Care,Information Technology,,1,0.384620,1.000000,2019-10-11
-1014413,Massage Therapy,186,Vertical Industry,Information Technology,,1,0.384620,1.000000,2019-10-11
-1014487,Speech Therapy,204,Health Care,Information Technology,,1,0.384620,1.000000,2019-10-11
 1014493,Therapy,1730,Ambulatory,Information Technology,,1,0.384620,1.000000,2019-10-11
-1015053,Staffing Services,697,Staffing Services,Information Technology,services,1,0.370370,1.000000,2015-04-30
+1015054,Web Based Medical Billing,1731,Health Care Operations,Information Technology,,1,0.384620,1.000000,2019-10-11
+1014452,Psychiatry Electronic Medical Records,204,Health Care,Information Technology,,1,0.384620,1.000000,2019-10-11
+1014487,Speech Therapy,204,Health Care,Information Technology,,1,0.384620,1.000000,2019-10-11
+1014413,Massage Therapy,186,Vertical Industry,Information Technology,,1,0.384620,1.000000,2019-10-11
+1014489,Substance Abuse EMR,204,Health Care,Information Technology,,1,0.384620,1.000000,2019-10-11
+1015043,Medical,204,Health Care,Information Technology,,1,0.384620,1.000000,2019-10-11
+1014443,Podiatry EMR,204,Health Care,Information Technology,,1,0.384620,1.000000,2019-10-11
+1015038,Mac EMR & Medical Billing,204,Health Care,Information Technology,,1,0.384620,1.000000,2019-10-11
+1015017,Chronic Care Management,204,Health Care,Information Technology,,1,0.384620,1.000000,2019-10-11
 1014490,Tax Management,1013560,Tax Software,Information Technology,,1,0.370370,1.000000,2015-04-30
+1015053,Staffing Services,697,Staffing Services,Information Technology,services,1,0.370370,1.000000,2015-04-30
 1013,Oracle Primavera Resellers,1005,Oracle Channel Partners,Information Technology,services,2,0.365386,1.000000,2012-09-18
 1014613,Cybersecurity,154,Endpoint Protection,Information Technology,,1,0.354838,1.000000,2016-07-01
 1007310,Dayforce Consulting Services,1003048,Ecosystem Service Providers,Information Technology,services,3,0.353334,1.000000,2012-09-18
-2265,Genesys VARs,939,Value-Added Resellers (VARs),Information Technology,services,1,0.333333,1.000000,2019-11-18
-1014617,Data Entry,1255,Process Automation,Information Technology,,1,0.333333,1.000000,2016-01-27
 1014662,Fitness,186,Vertical Industry,Information Technology,,1,0.333333,0.000000,2026-09-27
+2265,Genesys VARs,939,Value-Added Resellers (VARs),Information Technology,services,1,0.333333,1.000000,2019-11-18
 429,Jail Management,2255,Law Enforcement,Information Technology,,1,0.333333,1.000000,2016-09-27
-1014342,Chemical,2238,"Environmental, Quality and Safety Management",Information Technology,,1,0.294120,1.000000,2019-04-16
+1014617,Data Entry,1255,Process Automation,Information Technology,,1,0.333333,1.000000,2016-01-27
 1014607,Permit,1230,Public Sector,Information Technology,,1,0.294120,1.000000,2019-04-16
 1014369,Emissions Management,186,Vertical Industry,Information Technology,,1,0.294120,1.000000,2019-04-16
 1014673,Oil and Gas,186,Vertical Industry,Information Technology,,1,0.294120,1.000000,2019-04-16
-1014380,Financial Management,30,Accounting & Finance,Information Technology,,1,0.277780,1.000000,2021-02-23
+1014342,Chemical,2238,"Environmental, Quality and Safety Management",Information Technology,,1,0.294120,1.000000,2019-04-16
 1014382,Financial Services,209,Financial Services,Information Technology,services,1,0.277780,1.000000,2021-02-23
 1014329,Banking Systems,209,Financial Services,Information Technology,services,1,0.277780,1.000000,2021-02-23
+1014380,Financial Management,30,Accounting & Finance,Information Technology,,1,0.277780,1.000000,2021-02-23
 2337,Tax & Revenue Collection,1230,Public Sector,Information Technology,,1,0.250000,1.000000,2016-07-29
 2322,IoT Testing Services,145,Other Services,Information Technology,services,2,0.233332,1.000000,2019-01-23
 942,Cisco Data Center Resellers,940,Cisco Channel Partners,Information Technology,services,1,0.214287,1.000000,2012-09-18
-1014,Oracle Siebel Resellers,1005,Oracle Channel Partners,Information Technology,services,2,0.206295,1.000000,2012-09-18
 1010,Oracle PeopleSoft Resellers,1007,Oracle ERP Resellers,Information Technology,services,2,0.206295,1.000000,2012-09-18
 1008,Oracle E-Business Suite Resellers,1007,Oracle ERP Resellers,Information Technology,services,2,0.206295,1.000000,2012-09-18
+1014,Oracle Siebel Resellers,1005,Oracle Channel Partners,Information Technology,services,2,0.206295,1.000000,2012-09-18
 1938,Listrak Consulting,12,Professional Services,Information Technology,services,1,0.200000,1.000000,2019-11-05
 2830,Vaccine Tracking,21,HR,Information Technology,,1,0.166667,1.000000,2020-09-04
-974,Other Sage Resellers,964,Sage Channel Partners,Information Technology,other,1,0.153846,1.000000,2019-11-05
 1000,Other Infor Resellers,991,Infor Channel Partners,Information Technology,other,1,0.153846,1.000000,2017-01-16
 1003,Infor Distribution SX.e Resellers,992,Infor ERP Resellers,Information Technology,services,1,0.153846,1.000000,2017-12-08
+974,Other Sage Resellers,964,Sage Channel Partners,Information Technology,other,1,0.153846,1.000000,2019-11-05
 1002,Infor Distribution FACTS Resellers,992,Infor ERP Resellers,Information Technology,services,1,0.153846,1.000000,2017-12-08
 1012,Oracle Hyperion Resellers,1005,Oracle Channel Partners,Information Technology,services,1,0.115386,1.000000,2012-09-18
 1014588,Telemarketing,2,Sales Tools,Information Technology,,1,0.111112,1.000000,2018-03-23
@@ -2192,204 +2192,204 @@ market_id,market_name,parent_id,parent_name,top_level_name,excluded_reason,n_pro
 1014492,Telephony,13,Collaboration & Productivity,Information Technology,,1,0.111112,1.000000,2018-03-23
 1014677,Quoting,2,Sales Tools,Information Technology,,1,0.111111,1.000000,2018-08-20
 965,Sage 50 Resellers,964,Sage Channel Partners,Information Technology,services,1,0.076923,1.000000,2019-11-22
-1014344,Cloud Storage,121,IT Infrastructure,Information Technology,,0,0.000000,0.000000,
-1014376,Event Management,53,Event Management,Information Technology,,0,0.000000,0.000000,2026-10-01
-1937,Emarsys Consulting,12,Professional Services,Information Technology,services,0,0.000000,0.000000,2015-07-15
-1015040,Manufacturing Project Management,109,"Project, Portfolio & Program Management",Information Technology,,0,0.000000,0.000000,2019-08-19
-1014505,Web Scraping,72,IT Management,Information Technology,,0,0.000000,0.000000,2026-10-05
-1566,Brewery,1565,"Wine, Beer and Spirits",Information Technology,,0,0.000000,0.000000,2017-01-04
-1014523,Commercial Real Estate,238,Real Estate,Information Technology,,0,0.000000,0.000000,
-1934,Dotdigital Consulting,12,Professional Services,Information Technology,services,0,0.000000,0.000000,2015-07-15
-1924,Shopify Photographers,1919,Shopify Consulting Partners,Information Technology,services,0,0.000000,0.000000,2022-08-31
-1935,BenchmarkONE Agency Partners,12,Professional Services,Information Technology,services,0,0.000000,0.000000,2019-07-24
-1014450,Project Planning,109,"Project, Portfolio & Program Management",Information Technology,,0,0.000000,0.000000,2026-10-01
-1014661,Email Security,201,Security,Information Technology,,0,0.000000,0.000000,
-1968,Digital Document Destruction Services,12,Professional Services,Information Technology,services,0,0.000000,0.000000,
-1014622,Franchise Management,1026,Retail,Information Technology,,0,0.000000,0.000000,
-1014509,Yoga Studio,1238,Fitness,Information Technology,,0,0.000000,0.000000,
-1014623,Fund Accounting,151,Nonprofit,Information Technology,,0,0.000000,0.000000,
-1268,Batteries,1266,Greentech,Information Technology,services,0,0.000000,0.000000,2019-06-29
-1240,Other Gym,1238,Fitness,Information Technology,other,0,0.000000,0.000000,2019-06-15
-1014440,Pilates Studio,1238,Fitness,Information Technology,,0,0.000000,0.000000,
-1014405,Laboratory Information Systems (LIS),1872,Laboratory,Information Technology,,0,0.000000,0.000000,
-1014385,General Ledger,30,Accounting & Finance,Information Technology,,0,0.000000,0.000000,
-996,Infor CRM Resellers,991,Infor Channel Partners,Information Technology,services,0,0.000000,0.000000,2017-11-11
-1014412,Manufacturing Inventory Management,360,Inventory Management,Information Technology,,0,0.000000,0.000000,2019-08-19
-1014606,Closed Captioning,13,Collaboration & Productivity,Information Technology,,0,0.000000,0.000000,
-1014532,Fashion Design,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
-1014502,Visual Search,685,Deep Learning,Information Technology,,0,0.000000,0.000000,
-1014056,EV Charging Management ,677,Transportation,Information Technology,,0,0.000000,0.000000,
-1014585,Utility Billing,1501,Utilities,Information Technology,,0,0.000000,0.000000,
-1014435,Patient Portal,1780,Patient Experience,Information Technology,,0,0.000000,0.000000,
-1014591,Delivery Management,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
-1014543,Horse,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
-1014379,Field Service Mobile Apps,8,Customer Service,Information Technology,,0,0.000000,0.000000,2026-10-14
-1014348,Computer Repair Shop,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
-1167,Google Workspace ERP,1402,Marketplace Apps,Information Technology,,0,0.000000,0.000000,2024-08-27
-1009791,Wastewater Pipeline Inspection,1501,Utilities,Information Technology,,0,0.000000,0.000000,
-1014521,Chargeback Management,33,E-Commerce,Information Technology,,0,0.000000,0.000000,
-1014570,Print Estimating,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
-1014347,Competitor Price Monitoring,2186,Account-Based Data,Information Technology,,0,0.000000,0.000000,
-1014657,Content Management,84,IT Software,Information Technology,,0,0.000000,0.000000,
+1014583,Trucking Accounting,677,Transportation,Information Technology,,0,0.000000,0.000000,
+770,Cemetery,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,2018-07-30
+1014400,Job Shop,1013527,Manufacturing,Information Technology,,0,0.000000,0.000000,2019-08-19
 1014638,Mobile Learning,24,Training eLearning,Information Technology,,0,0.000000,0.000000,
-1014476,Small Business Invoicing,30,Accounting & Finance,Information Technology,,0,0.000000,0.000000,
-1014538,Gradebook,219,Education,Information Technology,,0,0.000000,0.000000,
-1014517,Auto Dealer Accounting,387,Automotive,Information Technology,,0,0.000000,0.000000,
-1014327,Auto Body,387,Automotive,Information Technology,,0,0.000000,0.000000,
-1014578,Shipment Tracking,130,Supply Chain & Logistics,Information Technology,,0,0.000000,0.000000,
-1014408,Logbook,130,Supply Chain & Logistics,Information Technology,,0,0.000000,0.000000,
-975,Epicor Channel Partners,939,Value-Added Resellers (VARs),Information Technology,services,0,0.000000,0.000000,2013-07-31
-1949,Tableau VARS,939,Value-Added Resellers (VARs),Information Technology,services,0,0.000000,0.000000,
-1014441,Plastic Surgery,1728,Specialty Practice Management,Information Technology,,0,0.000000,0.000000,
+1014634,Membership Management,1012898,Association Management,Information Technology,,0,0.000000,0.000000,
+1014471,Service Dispatch,8,Customer Service,Information Technology,,0,0.000000,0.000000,
+1014426,Online Property Management,238,Real Estate,Information Technology,,0,0.000000,0.000000,
+1014542,Home Builder,383,Construction,Information Technology,,0,0.000000,0.000000,
+1014477,Small Business Manufacturing,1013527,Manufacturing,Information Technology,,0,0.000000,0.000000,2019-08-19
+1014572,Real Estate Accounting,238,Real Estate,Information Technology,,0,0.000000,0.000000,
+993,Infor LN Resellers,992,Infor ERP Resellers,Information Technology,services,0,0.000000,0.000000,
+1014622,Franchise Management,1026,Retail,Information Technology,,0,0.000000,0.000000,
+1014344,Cloud Storage,121,IT Infrastructure,Information Technology,,0,0.000000,0.000000,
+1014457,Registration,53,Event Management,Information Technology,,0,0.000000,0.000000,
+1936,Dynamic Yield Consulting,12,Professional Services,Information Technology,services,0,0.000000,0.000000,2019-07-10
+1968,Digital Document Destruction Services,12,Professional Services,Information Technology,services,0,0.000000,0.000000,
+1014643,Performance Testing,166,Development,Information Technology,,0,0.000000,0.000000,
+2259,Officer Field Training,2255,Law Enforcement,Information Technology,,0,0.000000,0.000000,2018-07-13
+1014514,Animal Shelter,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
+1014563,Music School,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
+1014577,Security System Installer,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
+1014381,Financial Reporting,30,Accounting & Finance,Information Technology,,0,0.000000,0.000000,2026-10-06
+1014532,Fashion Design,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
+1015040,Manufacturing Project Management,109,"Project, Portfolio & Program Management",Information Technology,,0,0.000000,0.000000,2019-08-19
+1014674,Point of Sale,2045,Commerce,Information Technology,,0,0.000000,0.000000,
+1014429,Order Fulfillment,30,Accounting & Finance,Information Technology,,0,0.000000,0.000000,2024-08-30
+1014454,Radiology,1730,Ambulatory,Information Technology,,0,0.000000,0.000000,
+1014450,Project Planning,109,"Project, Portfolio & Program Management",Information Technology,,0,0.000000,0.000000,2026-10-01
+1014505,Web Scraping,72,IT Management,Information Technology,,0,0.000000,0.000000,2026-10-05
+1016,Other Oracle Resellers,1005,Oracle Channel Partners,Information Technology,other,0,0.000000,0.000000,2012-09-18
+1014534,Fuel Management,677,Transportation,Information Technology,,0,0.000000,0.000000,
+1014379,Field Service Mobile Apps,8,Customer Service,Information Technology,,0,0.000000,0.000000,2026-10-14
+1014417,NPS,8,Customer Service,Information Technology,,0,0.000000,0.000000,
+2384,Armory Management,427,Public Safety,Information Technology,,0,0.000000,0.000000,2024-01-31
+1014330,Bar POS,1416,Restaurant,Information Technology,,0,0.000000,0.000000,
+1014509,Yoga Studio,1238,Fitness,Information Technology,,0,0.000000,0.000000,
+1014440,Pilates Studio,1238,Fitness,Information Technology,,0,0.000000,0.000000,
+1240,Other Gym,1238,Fitness,Information Technology,other,0,0.000000,0.000000,2019-06-15
+1014525,Dance Studio,1238,Fitness,Information Technology,,0,0.000000,0.000000,
 1014681,Video Management,88,Design,Information Technology,,0,0.000000,0.000000,
 1014383,Flowchart,88,Design,Information Technology,,0,0.000000,0.000000,
-1014501,Virtual Event,53,Event Management,Information Technology,,0,0.000000,0.000000,
 1014598,Event Rental,53,Event Management,Information Technology,,0,0.000000,0.000000,
-1014457,Registration,53,Event Management,Information Technology,,0,0.000000,0.000000,
+1014501,Virtual Event,53,Event Management,Information Technology,,0,0.000000,0.000000,
+1014376,Event Management,53,Event Management,Information Technology,,0,0.000000,0.000000,2026-10-01
 1014374,Event Booking,53,Event Management,Information Technology,,0,0.000000,0.000000,
-969,Sage BusinessWorks Resellers,964,Sage Channel Partners,Information Technology,services,0,0.000000,0.000000,
-970,Sage BusinessVision Resellers,964,Sage Channel Partners,Information Technology,services,0,0.000000,0.000000,
-1006021,Hire Train Deploy Services,697,Staffing Services,Information Technology,services,0,0.000000,0.000000,2016-11-15
 1014579,Social Selling,2,Sales Tools,Information Technology,,0,0.000000,0.000000,
 1014503,Waiver,2,Sales Tools,Information Technology,,0,0.000000,0.000000,
-1014552,Lead Nurturing,230,Lead Generation,Information Technology,,0,0.000000,0.000000,2018-07-17
-1014482,Social Listening Tools,60,Social Media Marketing,Information Technology,,0,0.000000,0.000000,2026-10-12
 1014483,Social Media Monitoring,60,Social Media Marketing,Information Technology,,0,0.000000,0.000000,
-1014515,Apartment Management Systems,238,Real Estate,Information Technology,,0,0.000000,0.000000,2026-10-09
-1014346,Commercial Property Management,238,Real Estate,Information Technology,,0,0.000000,0.000000,
-1014574,Real Estate Transaction Management,238,Real Estate,Information Technology,,0,0.000000,0.000000,
-1014573,Real Estate CMA,238,Real Estate,Information Technology,,0,0.000000,0.000000,
-1014571,Property Management Accounting,238,Real Estate,Information Technology,,0,0.000000,0.000000,
-1014572,Real Estate Accounting,238,Real Estate,Information Technology,,0,0.000000,0.000000,
-1154,Real Estate License School,238,Real Estate,Information Technology,,0,0.000000,0.000000,2017-12-12
-1014426,Online Property Management,238,Real Estate,Information Technology,,0,0.000000,0.000000,
-1014608,Commercial Loan,391,Loan,Information Technology,services,0,0.000000,0.000000,
-1014609,Mortgage,391,Loan,Information Technology,services,0,0.000000,0.000000,
-1014682,Vulnerability Management,201,Security,Information Technology,,0,0.000000,0.000000,
-1014386,GPS Tracking,1530,Asset Management,Information Technology,,0,0.000000,0.000000,
-1014624,Student Information System,323,Student Information Systems (SIS),Information Technology,,0,0.000000,0.000000,
-1014660,DevOps,1666,DevOps,Information Technology,,0,0.000000,0.000000,
-1014632,Log Management,1666,DevOps,Information Technology,,0,0.000000,0.000000,
-1014464,Sales Content Management,607,Sales Acceleration,Information Technology,,0,0.000000,0.000000,
-1014640,Network Troubleshooting,2109,Monitoring,Information Technology,,0,0.000000,0.000000,
-1014559,Medical Inventory,1731,Health Care Operations,Information Technology,,0,0.000000,0.000000,
-1014438,PDF,13,Collaboration & Productivity,Information Technology,,0,0.000000,0.000000,
-1014504,Web Conferencing,13,Collaboration & Productivity,Information Technology,,0,0.000000,0.000000,
-1014680,Team Communication,13,Collaboration & Productivity,Information Technology,,0,0.000000,0.000000,2015-05-04
-1936,Dynamic Yield Consulting,12,Professional Services,Information Technology,services,0,0.000000,0.000000,2019-07-10
-1967,Physical Document Destruction Services,12,Professional Services,Information Technology,services,0,0.000000,0.000000,2019-08-26
-1939,Miva Consulting,12,Professional Services,Information Technology,services,0,0.000000,0.000000,2023-07-03
-1510,Hadoop Operations,12,Professional Services,Information Technology,services,0,0.000000,0.000000,
-1931,Broadleaf Commerce Consulting,12,Professional Services,Information Technology,services,0,0.000000,0.000000,2023-01-28
-1930,Brightpearl Consulting,12,Professional Services,Information Technology,services,0,0.000000,0.000000,2019-10-24
-1793,Teamwork Consulting Partners,12,Professional Services,Information Technology,services,0,0.000000,0.000000,2019-04-01
-1933,Constant Contact Consulting,12,Professional Services,Information Technology,services,0,0.000000,0.000000,
-1940,Nextopia Consulting,12,Professional Services,Information Technology,services,0,0.000000,0.000000,2022-01-28
-1015014,Agriculture & Farm Accounting,300,Agriculture,Information Technology,,0,0.000000,0.000000,
-457,Oil and Gas Engineering,454,Oil and Gas,Information Technology,,0,0.000000,0.000000,2015-11-04
-1014549,Java CMS,167,Content Management,Information Technology,,0,0.000000,0.000000,
-1014534,Fuel Management,677,Transportation,Information Technology,,0,0.000000,0.000000,
-1014583,Trucking Accounting,677,Transportation,Information Technology,,0,0.000000,0.000000,
-1014674,Point of Sale,2045,Commerce,Information Technology,,0,0.000000,0.000000,
-1014401,K-12,219,Education,Information Technology,,0,0.000000,0.000000,
-1014377,Exam,219,Education,Information Technology,,0,0.000000,0.000000,
-1014641,Online Ordering,1344,On-Demand Delivery,Information Technology,,0,0.000000,0.000000,
-1014446,Prescription Writing,204,Health Care,Information Technology,,0,0.000000,0.000000,
-1014447,Primary Care EHR,204,Health Care,Information Technology,,0,0.000000,0.000000,
-1014427,Ophthalmology EMR,204,Health Care,Information Technology,,0,0.000000,0.000000,2026-10-05
-1014439,Pediatric,204,Health Care,Information Technology,,0,0.000000,0.000000,
-1014419,OBGYN EMR,204,Health Care,Information Technology,,0,0.000000,0.000000,
-1014368,Electronic Medical Records,204,Health Care,Information Technology,,0,0.000000,0.000000,
-1014325,Anesthesia EMR,204,Health Care,Information Technology,,0,0.000000,0.000000,
-1961,Negotiation Training,802,HR Services,Information Technology,services,0,0.000000,0.000000,2020-06-14
-1009758,AI Bias Audit Services,802,HR Services,Information Technology,services,0,0.000000,0.000000,2023-04-03
-1014525,Dance Studio,1238,Fitness,Information Technology,,0,0.000000,0.000000,
-993,Infor LN Resellers,992,Infor ERP Resellers,Information Technology,services,0,0.000000,0.000000,
-1001,Infor VISUAL Resellers,992,Infor ERP Resellers,Information Technology,services,0,0.000000,0.000000,2017-11-11
-1004,Infor XA Resellers,992,Infor ERP Resellers,Information Technology,services,0,0.000000,0.000000,2019-09-14
-994,Infor M3 Resellers,992,Infor ERP Resellers,Information Technology,services,0,0.000000,0.000000,
-1014582,Timeshare,1024,Travel Arrangement,Information Technology,,0,0.000000,0.000000,
-1014646,Healthcare CRM,1780,Patient Experience,Information Technology,,0,0.000000,0.000000,
-1014507,Website Optimization Tools,5,Marketing,Information Technology,,0,0.000000,0.000000,2026-10-12
-1014407,Link Management Tools,5,Marketing,Information Technology,,0,0.000000,0.000000,
-1014402,Kiosk,5,Marketing,Information Technology,,0,0.000000,0.000000,
-1014337,Campaign Management,5,Marketing,Information Technology,,0,0.000000,0.000000,
-1014676,Public Relations,5,Marketing,Information Technology,,0,0.000000,0.000000,
-1014658,Content Marketing,5,Marketing,Information Technology,,0,0.000000,0.000000,
-1014512,Advertising Agency,5,Marketing,Information Technology,,0,0.000000,0.000000,
-2384,Armory Management,427,Public Safety,Information Technology,,0,0.000000,0.000000,2024-01-31
-1014328,B2B eCommerce Platform,33,E-Commerce,Information Technology,,0,0.000000,0.000000,
-1014475,Small Business eCommerce,33,E-Commerce,Information Technology,,0,0.000000,0.000000,
-1014366,eCommerce,33,E-Commerce,Information Technology,,0,0.000000,0.000000,
-1014488,Stock Portfolio Management,209,Financial Services,Information Technology,services,0,0.000000,0.000000,
-1014584,Trust Accounting,209,Financial Services,Information Technology,services,0,0.000000,0.000000,
-1014542,Home Builder,383,Construction,Information Technology,,0,0.000000,0.000000,
-1014391,HVAC Estimating,383,Construction,Information Technology,,0,0.000000,0.000000,
-1014359,Dental Charting,377,Dental,Information Technology,,0,0.000000,0.000000,
-2259,Officer Field Training,2255,Law Enforcement,Information Technology,,0,0.000000,0.000000,2018-07-13
-1014544,Hospitality LMS,892,Hospitality,Information Technology,,0,0.000000,0.000000,
-1014533,Food Truck POS Systems,892,Hospitality,Information Technology,,0,0.000000,0.000000,
-1014576,Restaurant CRM,892,Hospitality,Information Technology,,0,0.000000,0.000000,
-1014643,Performance Testing,166,Development,Information Technology,,0,0.000000,0.000000,
-1014417,NPS,8,Customer Service,Information Technology,,0,0.000000,0.000000,
-1014471,Service Dispatch,8,Customer Service,Information Technology,,0,0.000000,0.000000,
-1014425,Online Project Management,109,"Project, Portfolio & Program Management",Information Technology,,0,0.000000,0.000000,
-1014479,Small Business Project Management,109,"Project, Portfolio & Program Management",Information Technology,,0,0.000000,0.000000,2019-08-19
-1014322,Agile Project Management,109,"Project, Portfolio & Program Management",Information Technology,,0,0.000000,0.000000,2026-10-07
-1014535,Gantt Chart,109,"Project, Portfolio & Program Management",Information Technology,,0,0.000000,0.000000,2019-08-09
-1014468,Scrum,109,"Project, Portfolio & Program Management",Information Technology,,0,0.000000,0.000000,2019-08-19
-1014338,Capacity Planning,109,"Project, Portfolio & Program Management",Information Technology,,0,0.000000,0.000000,2019-08-19
+1014482,Social Listening Tools,60,Social Media Marketing,Information Technology,,0,0.000000,0.000000,2026-10-12
+1006021,Hire Train Deploy Services,697,Staffing Services,Information Technology,services,0,0.000000,0.000000,2016-11-15
+1014347,Competitor Price Monitoring,2186,Account-Based Data,Information Technology,,0,0.000000,0.000000,
+970,Sage BusinessVision Resellers,964,Sage Channel Partners,Information Technology,services,0,0.000000,0.000000,
+969,Sage BusinessWorks Resellers,964,Sage Channel Partners,Information Technology,services,0,0.000000,0.000000,
+1014552,Lead Nurturing,230,Lead Generation,Information Technology,,0,0.000000,0.000000,2018-07-17
 1014518,Bankruptcy,190,Legal,Information Technology,,0,0.000000,0.000000,
 1014432,Other Legal Software,190,Legal,Information Technology,other,0,0.000000,0.000000,
-1014404,Laboratory Information Management System,1872,Laboratory,Information Technology,,0,0.000000,0.000000,
-1014429,Order Fulfillment,30,Accounting & Finance,Information Technology,,0,0.000000,0.000000,2024-08-30
-1014381,Financial Reporting,30,Accounting & Finance,Information Technology,,0,0.000000,0.000000,2026-10-06
-1014334,Bookkeeper,30,Accounting & Finance,Information Technology,,0,0.000000,0.000000,
-1014330,Bar POS,1416,Restaurant,Information Technology,,0,0.000000,0.000000,
+1014359,Dental Charting,377,Dental,Information Technology,,0,0.000000,0.000000,
+1014632,Log Management,1666,DevOps,Information Technology,,0,0.000000,0.000000,
+1014660,DevOps,1666,DevOps,Information Technology,,0,0.000000,0.000000,
+1014464,Sales Content Management,607,Sales Acceleration,Information Technology,,0,0.000000,0.000000,
+1014559,Medical Inventory,1731,Health Care Operations,Information Technology,,0,0.000000,0.000000,
+1014438,PDF,13,Collaboration & Productivity,Information Technology,,0,0.000000,0.000000,
+1014606,Closed Captioning,13,Collaboration & Productivity,Information Technology,,0,0.000000,0.000000,
+1014680,Team Communication,13,Collaboration & Productivity,Information Technology,,0,0.000000,0.000000,2015-05-04
+1014504,Web Conferencing,13,Collaboration & Productivity,Information Technology,,0,0.000000,0.000000,
+1014576,Restaurant CRM,892,Hospitality,Information Technology,,0,0.000000,0.000000,
+1014544,Hospitality LMS,892,Hospitality,Information Technology,,0,0.000000,0.000000,
+1014533,Food Truck POS Systems,892,Hospitality,Information Technology,,0,0.000000,0.000000,
+1015014,Agriculture & Farm Accounting,300,Agriculture,Information Technology,,0,0.000000,0.000000,
+1014641,Online Ordering,1344,On-Demand Delivery,Information Technology,,0,0.000000,0.000000,
+1014608,Commercial Loan,391,Loan,Information Technology,services,0,0.000000,0.000000,
+1014609,Mortgage,391,Loan,Information Technology,services,0,0.000000,0.000000,
+1014439,Pediatric,204,Health Care,Information Technology,,0,0.000000,0.000000,
+1014427,Ophthalmology EMR,204,Health Care,Information Technology,,0,0.000000,0.000000,2026-10-05
+1014447,Primary Care EHR,204,Health Care,Information Technology,,0,0.000000,0.000000,
+1014368,Electronic Medical Records,204,Health Care,Information Technology,,0,0.000000,0.000000,
+1014419,OBGYN EMR,204,Health Care,Information Technology,,0,0.000000,0.000000,
+1014325,Anesthesia EMR,204,Health Care,Information Technology,,0,0.000000,0.000000,
+1014446,Prescription Writing,204,Health Care,Information Technology,,0,0.000000,0.000000,
+1014386,GPS Tracking,1530,Asset Management,Information Technology,,0,0.000000,0.000000,
+1949,Tableau VARS,939,Value-Added Resellers (VARs),Information Technology,services,0,0.000000,0.000000,
+975,Epicor Channel Partners,939,Value-Added Resellers (VARs),Information Technology,services,0,0.000000,0.000000,2013-07-31
+1014441,Plastic Surgery,1728,Specialty Practice Management,Information Technology,,0,0.000000,0.000000,
+1014056,EV Charging Management ,677,Transportation,Information Technology,,0,0.000000,0.000000,
+1014401,K-12,219,Education,Information Technology,,0,0.000000,0.000000,
+1014377,Exam,219,Education,Information Technology,,0,0.000000,0.000000,
+1014515,Apartment Management Systems,238,Real Estate,Information Technology,,0,0.000000,0.000000,2026-10-09
+1014523,Commercial Real Estate,238,Real Estate,Information Technology,,0,0.000000,0.000000,
+1154,Real Estate License School,238,Real Estate,Information Technology,,0,0.000000,0.000000,2017-12-12
+1014573,Real Estate CMA,238,Real Estate,Information Technology,,0,0.000000,0.000000,
+1014571,Property Management Accounting,238,Real Estate,Information Technology,,0,0.000000,0.000000,
+1014346,Commercial Property Management,238,Real Estate,Information Technology,,0,0.000000,0.000000,
+1014574,Real Estate Transaction Management,238,Real Estate,Information Technology,,0,0.000000,0.000000,
+1014585,Utility Billing,1501,Utilities,Information Technology,,0,0.000000,0.000000,
+1009791,Wastewater Pipeline Inspection,1501,Utilities,Information Technology,,0,0.000000,0.000000,
+1014412,Manufacturing Inventory Management,360,Inventory Management,Information Technology,,0,0.000000,0.000000,2019-08-19
+1961,Negotiation Training,802,HR Services,Information Technology,services,0,0.000000,0.000000,2020-06-14
+1009758,AI Bias Audit Services,802,HR Services,Information Technology,services,0,0.000000,0.000000,2023-04-03
+1014582,Timeshare,1024,Travel Arrangement,Information Technology,,0,0.000000,0.000000,
+1014646,Healthcare CRM,1780,Patient Experience,Information Technology,,0,0.000000,0.000000,
+1014435,Patient Portal,1780,Patient Experience,Information Technology,,0,0.000000,0.000000,
+1686,Airline Reservations,1307,Aviation,Information Technology,,0,0.000000,0.000000,2019-03-26
+457,Oil and Gas Engineering,454,Oil and Gas,Information Technology,,0,0.000000,0.000000,2015-11-04
+1014331,Barbershop,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,2026-10-07
+2052,eSports Management,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,2018-01-30
+1014570,Print Estimating,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
+1014560,Metal Fabrication,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,2019-08-19
+1014543,Horse,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
+1014486,Spa,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
+1014575,Recycling,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
+1014591,Delivery Management,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
+1014540,Handyman,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
+1014551,Lawn Care,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
+1014567,Pawn Shop,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
+1014496,Transportation Dispatch,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
+1014541,HOA,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
+1014444,Pool Service,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
+1014348,Computer Repair Shop,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
+1014391,HVAC Estimating,383,Construction,Information Technology,,0,0.000000,0.000000,
+936,Harbor Operations,421,Marine,Information Technology,,0,0.000000,0.000000,2018-01-25
+1268,Batteries,1266,Greentech,Information Technology,services,0,0.000000,0.000000,2019-06-29
+1014433,PACS,1730,Ambulatory,Information Technology,,0,0.000000,0.000000,
+1014507,Website Optimization Tools,5,Marketing,Information Technology,,0,0.000000,0.000000,2026-10-12
+1014658,Content Marketing,5,Marketing,Information Technology,,0,0.000000,0.000000,
+1014676,Public Relations,5,Marketing,Information Technology,,0,0.000000,0.000000,
+1014337,Campaign Management,5,Marketing,Information Technology,,0,0.000000,0.000000,
+1014407,Link Management Tools,5,Marketing,Information Technology,,0,0.000000,0.000000,
+1014402,Kiosk,5,Marketing,Information Technology,,0,0.000000,0.000000,
+1014512,Advertising Agency,5,Marketing,Information Technology,,0,0.000000,0.000000,
+1014584,Trust Accounting,209,Financial Services,Information Technology,services,0,0.000000,0.000000,
+1014488,Stock Portfolio Management,209,Financial Services,Information Technology,services,0,0.000000,0.000000,
+1014624,Student Information System,323,Student Information Systems (SIS),Information Technology,,0,0.000000,0.000000,
+1014408,Logbook,130,Supply Chain & Logistics,Information Technology,,0,0.000000,0.000000,
+1014578,Shipment Tracking,130,Supply Chain & Logistics,Information Technology,,0,0.000000,0.000000,
+1014657,Content Management,84,IT Software,Information Technology,,0,0.000000,0.000000,
+1014367,eLearning Authoring Tools,24,Training eLearning,Information Technology,,0,0.000000,0.000000,
+1015616,Certification Program Management,24,Training eLearning,Information Technology,,0,0.000000,0.000000,
 1014659,Deep Learning,404,Artificial Intelligence,Information Technology,,0,0.000000,0.000000,
 1014663,Generative AI,404,Artificial Intelligence,Information Technology,,0,0.000000,0.000000,
-1686,Airline Reservations,1307,Aviation,Information Technology,,0,0.000000,0.000000,2019-03-26
 1014526,"DEI (Diversity, Equity & Inclusion)",22,Recruiting,Information Technology,,0,0.000000,0.000000,
-1014371,Enterprise Resource Planning,45,ERP,Information Technology,,0,0.000000,0.000000,2026-10-10
 1014561,MRP,45,ERP,Information Technology,,0,0.000000,0.000000,2019-08-19
+1014371,Enterprise Resource Planning,45,ERP,Information Technology,,0,0.000000,0.000000,2026-10-10
 403,Audio Engine,217,Game Development,Information Technology,,0,0.000000,0.000000,2015-10-29
-1726,UltiPro Consulting,749,Implementation Services,Information Technology,services,0,0.000000,0.000000,2020-08-24
-1724,Kronos Consulting,749,Implementation Services,Information Technology,services,0,0.000000,0.000000,2020-08-24
+1014616,Dashboard,70,Business Intelligence,Information Technology,,0,0.000000,0.000000,
+1014404,Laboratory Information Management System,1872,Laboratory,Information Technology,,0,0.000000,0.000000,
+1014405,Laboratory Information Systems (LIS),1872,Laboratory,Information Technology,,0,0.000000,0.000000,
+1004,Infor XA Resellers,992,Infor ERP Resellers,Information Technology,services,0,0.000000,0.000000,2019-09-14
+994,Infor M3 Resellers,992,Infor ERP Resellers,Information Technology,services,0,0.000000,0.000000,
+1001,Infor VISUAL Resellers,992,Infor ERP Resellers,Information Technology,services,0,0.000000,0.000000,2017-11-11
+1566,Brewery,1565,"Wine, Beer and Spirits",Information Technology,,0,0.000000,0.000000,2017-01-04
+1014640,Network Troubleshooting,2109,Monitoring,Information Technology,,0,0.000000,0.000000,
+1167,Google Workspace ERP,1402,Marketplace Apps,Information Technology,,0,0.000000,0.000000,2024-08-27
+1014328,B2B eCommerce Platform,33,E-Commerce,Information Technology,,0,0.000000,0.000000,
+1014475,Small Business eCommerce,33,E-Commerce,Information Technology,,0,0.000000,0.000000,
+1014521,Chargeback Management,33,E-Commerce,Information Technology,,0,0.000000,0.000000,
+1014366,eCommerce,33,E-Commerce,Information Technology,,0,0.000000,0.000000,
+1014549,Java CMS,167,Content Management,Information Technology,,0,0.000000,0.000000,
+1014538,Gradebook,219,Education,Information Technology,,0,0.000000,0.000000,
 1014652,Business Intelligence,273,Analytics Tools & Software,Information Technology,,0,0.000000,0.000000,
 1014403,KPI,273,Analytics Tools & Software,Information Technology,,0,0.000000,0.000000,
-1014461,Retail Inventory Management,1026,Retail,Information Technology,,0,0.000000,0.000000,
-1014637,Mobile Credit Card Processing,2046,Payment,Information Technology,,0,0.000000,0.000000,
-1014511,Accreditation Management,107,"Governance, Risk & Compliance",Information Technology,,0,0.000000,0.000000,
-943,Cisco Hardware Resellers,940,Cisco Channel Partners,Information Technology,services,0,0.000000,0.000000,2018-09-20
-1016,Other Oracle Resellers,1005,Oracle Channel Partners,Information Technology,other,0,0.000000,0.000000,2012-09-18
+1724,Kronos Consulting,749,Implementation Services,Information Technology,services,0,0.000000,0.000000,2020-08-24
+1726,UltiPro Consulting,749,Implementation Services,Information Technology,services,0,0.000000,0.000000,2020-08-24
+1014449,Production Scheduling,1013527,Manufacturing,Information Technology,,0,0.000000,0.000000,2019-03-30
 999,Infor Xi Resellers,991,Infor Channel Partners,Information Technology,services,0,0.000000,0.000000,2017-10-25
-998,Infor SunSystems Resellers,991,Infor Channel Partners,Information Technology,services,0,0.000000,0.000000,2017-10-25
 997,Infor EAM Resellers,991,Infor Channel Partners,Information Technology,services,0,0.000000,0.000000,2017-10-25
+996,Infor CRM Resellers,991,Infor Channel Partners,Information Technology,services,0,0.000000,0.000000,2017-11-11
+998,Infor SunSystems Resellers,991,Infor Channel Partners,Information Technology,services,0,0.000000,0.000000,2017-10-25
+943,Cisco Hardware Resellers,940,Cisco Channel Partners,Information Technology,services,0,0.000000,0.000000,2018-09-20
+1014637,Mobile Credit Card Processing,2046,Payment,Information Technology,,0,0.000000,0.000000,
+1014461,Retail Inventory Management,1026,Retail,Information Technology,,0,0.000000,0.000000,
+1014511,Accreditation Management,107,"Governance, Risk & Compliance",Information Technology,,0,0.000000,0.000000,
 2373,Writing Assistants,608,Office Management Software,Information Technology,,0,0.000000,0.000000,
 1014456,Recruiting Agency,21,HR,Information Technology,,0,0.000000,0.000000,
 1014431,Other HR Software,21,HR,Information Technology,other,0,0.000000,0.000000,2026-10-01
-1014477,Small Business Manufacturing,1013527,Manufacturing,Information Technology,,0,0.000000,0.000000,2019-08-19
-1014400,Job Shop,1013527,Manufacturing,Information Technology,,0,0.000000,0.000000,2019-08-19
-1014449,Production Scheduling,1013527,Manufacturing,Information Technology,,0,0.000000,0.000000,2019-03-30
-1014616,Dashboard,70,Business Intelligence,Information Technology,,0,0.000000,0.000000,
-1014563,Music School,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
-770,Cemetery,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,2018-07-30
-2052,eSports Management,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,2018-01-30
-1014514,Animal Shelter,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
-1014577,Security System Installer,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
-1014551,Lawn Care,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
-1014560,Metal Fabrication,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,2019-08-19
-1014496,Transportation Dispatch,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
-1014541,HOA,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
-1014486,Spa,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
-1014331,Barbershop,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,2026-10-07
-1014575,Recycling,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
-1014540,Handyman,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
-1014444,Pool Service,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
-1014567,Pawn Shop,186,Vertical Industry,Information Technology,,0,0.000000,0.000000,
-936,Harbor Operations,421,Marine,Information Technology,,0,0.000000,0.000000,2018-01-25
-1014634,Membership Management,1012898,Association Management,Information Technology,,0,0.000000,0.000000,
-1015616,Certification Program Management,24,Training eLearning,Information Technology,,0,0.000000,0.000000,
-1014367,eLearning Authoring Tools,24,Training eLearning,Information Technology,,0,0.000000,0.000000,
-1014433,PACS,1730,Ambulatory,Information Technology,,0,0.000000,0.000000,
-1014454,Radiology,1730,Ambulatory,Information Technology,,0,0.000000,0.000000,
+1930,Brightpearl Consulting,12,Professional Services,Information Technology,services,0,0.000000,0.000000,2019-10-24
+1931,Broadleaf Commerce Consulting,12,Professional Services,Information Technology,services,0,0.000000,0.000000,2023-01-28
+1967,Physical Document Destruction Services,12,Professional Services,Information Technology,services,0,0.000000,0.000000,2019-08-26
+1939,Miva Consulting,12,Professional Services,Information Technology,services,0,0.000000,0.000000,2023-07-03
+1510,Hadoop Operations,12,Professional Services,Information Technology,services,0,0.000000,0.000000,
+1934,Dotdigital Consulting,12,Professional Services,Information Technology,services,0,0.000000,0.000000,2015-07-15
+1937,Emarsys Consulting,12,Professional Services,Information Technology,services,0,0.000000,0.000000,2015-07-15
+1940,Nextopia Consulting,12,Professional Services,Information Technology,services,0,0.000000,0.000000,2022-01-28
+1793,Teamwork Consulting Partners,12,Professional Services,Information Technology,services,0,0.000000,0.000000,2019-04-01
+1935,BenchmarkONE Agency Partners,12,Professional Services,Information Technology,services,0,0.000000,0.000000,2019-07-24
+1933,Constant Contact Consulting,12,Professional Services,Information Technology,services,0,0.000000,0.000000,
+1014334,Bookkeeper,30,Accounting & Finance,Information Technology,,0,0.000000,0.000000,
+1014476,Small Business Invoicing,30,Accounting & Finance,Information Technology,,0,0.000000,0.000000,
+1014385,General Ledger,30,Accounting & Finance,Information Technology,,0,0.000000,0.000000,
+1014322,Agile Project Management,109,"Project, Portfolio & Program Management",Information Technology,,0,0.000000,0.000000,2026-10-07
+1014535,Gantt Chart,109,"Project, Portfolio & Program Management",Information Technology,,0,0.000000,0.000000,2019-08-09
+1014338,Capacity Planning,109,"Project, Portfolio & Program Management",Information Technology,,0,0.000000,0.000000,2019-08-19
+1014479,Small Business Project Management,109,"Project, Portfolio & Program Management",Information Technology,,0,0.000000,0.000000,2019-08-19
+1014468,Scrum,109,"Project, Portfolio & Program Management",Information Technology,,0,0.000000,0.000000,2019-08-19
+1014425,Online Project Management,109,"Project, Portfolio & Program Management",Information Technology,,0,0.000000,0.000000,
+1014623,Fund Accounting,151,Nonprofit,Information Technology,,0,0.000000,0.000000,
+1014682,Vulnerability Management,201,Security,Information Technology,,0,0.000000,0.000000,
+1014661,Email Security,201,Security,Information Technology,,0,0.000000,0.000000,
+1014327,Auto Body,387,Automotive,Information Technology,,0,0.000000,0.000000,
+1014517,Auto Dealer Accounting,387,Automotive,Information Technology,,0,0.000000,0.000000,
+1014502,Visual Search,685,Deep Learning,Information Technology,,0,0.000000,0.000000,
+1924,Shopify Photographers,1919,Shopify Consulting Partners,Information Technology,services,0,0.000000,0.000000,2022-08-31

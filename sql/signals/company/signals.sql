@@ -30,18 +30,34 @@ vendor_facts AS (
         MAX(cd.{{COMPANY_DATA.ENG_GROWTH_365D}})                  AS eng_growth,
         MAX(cd.{{COMPANY_DATA.TRAFFIC_GROWTH_365D}})              AS traffic_growth,
         MAX(CASE WHEN cd.{{COMPANY_DATA.CUSTOMER_TYPE}} = 'B2B' THEN 1 ELSE 0 END) AS is_b2b,
-        MAX(CASE WHEN cd.{{COMPANY_DATA.IS_SOFTWARE}} THEN 1 ELSE 0 END)           AS is_software
+        MAX(CASE WHEN cd.{{COMPANY_DATA.IS_SOFTWARE}} THEN 1 ELSE 0 END)           AS is_software,
+        MAX(LOWER(cd.{{COMPANY_DATA.STAGE}}))                     AS stage
     FROM {{COMPANY_DATA}} cd
     JOIN (SELECT DISTINCT harmonic_urn FROM market_vendors) mv
         ON mv.harmonic_urn = cd.{{COMPANY_DATA.URN}}
     GROUP BY cd.{{COMPANY_DATA.URN}}
 ),
+vendor_raised AS (
+    SELECT cf.{{COMPANY_FUNDING.URN}} AS harmonic_urn, MAX(cf.{{COMPANY_FUNDING.TOTAL_FUNDING_USD}}) AS raised_usd
+    FROM {{COMPANY_FUNDING}} cf
+    WHERE cf.{{COMPANY_FUNDING.URN}} IN (SELECT harmonic_urn FROM market_vendors)
+    GROUP BY 1
+),
 young_flagged AS (
     SELECT mv.market_id, vf.*,
         (vf.founded_year >= {{CONST.YOUNG_FOUNDED_FROM_YEAR}}
-         AND vf.headcount BETWEEN {{CONST.YOUNG_HEADCOUNT_MIN}} AND {{CONST.YOUNG_HEADCOUNT_MAX}}) AS is_young
+         AND vf.headcount BETWEEN {{CONST.YOUNG_HEADCOUNT_MIN}} AND {{CONST.YOUNG_HEADCOUNT_MAX}}) AS is_young,
+        -- Funded-scale-up cap (config.YOUNG_FUNDED_CAP_ON), E1 only: Legora (Series E, $1.4B) is
+        -- young but not an early-stage entrant. T1/T2/P3 keep every young vendor, because scale-up
+        -- hiring is the "category supports scaling businesses" evidence, and capping them thinned
+        -- bases below MIN_N (a null then raised totals through renormalisation).
+        ({{CONST.YOUNG_FUNDED_CAP_ON}} = 1
+         AND (COALESCE(vf.stage, '') IN ('series_c', 'series_d', 'series_e', 'series_late',
+                                         'private_equity', 'post_ipo')
+              OR COALESCE(vr.raised_usd, 0) >= {{CONST.YOUNG_MAX_FUNDING_USD}}))         AS is_funded_scaleup
     FROM market_vendors mv
     JOIN vendor_facts vf ON vf.harmonic_urn = mv.harmonic_urn
+    LEFT JOIN vendor_raised vr ON vr.harmonic_urn = mv.harmonic_urn
 ),
 market_stats AS (
     SELECT
@@ -51,6 +67,7 @@ market_stats AS (
         SUM(is_software)                                          AS n_software,
         COUNT_IF(founded_year IS NULL)                            AS n_no_founded,
         COUNT_IF(is_young)                                        AS n_young,
+        COUNT_IF(is_young AND NOT is_funded_scaleup)              AS n_early_stage,
         MEDIAN(IFF(is_young, headcount_growth, NULL))             AS med_headcount_growth,
         COUNT_IF(is_young AND headcount_growth IS NOT NULL)       AS n_headcount,
         MEDIAN(IFF(is_young, eng_growth, NULL))                   AS med_eng_growth,
@@ -63,7 +80,7 @@ market_stats AS (
 long_rows AS (
     SELECT l.market_id, s.signal_id,
         CASE s.signal_id
-            WHEN 'E1_young_vendor_share'       THEN ms.n_young / NULLIF(ms.n_matched, 0)
+            WHEN 'E1_young_vendor_share'       THEN ms.n_early_stage / NULLIF(ms.n_matched, 0)
             WHEN 'G3_b2b_vendor_share'         THEN ms.n_b2b / NULLIF(ms.n_matched, 0)
             WHEN 'G4_software_vendor_share'    THEN ms.n_software / NULLIF(ms.n_matched, 0)
             WHEN 'P3_vendor_traffic_growth'    THEN IFF(ms.n_traffic >= {{CONST.MIN_N}}, ms.med_traffic_growth, NULL)

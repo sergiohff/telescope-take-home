@@ -224,10 +224,11 @@ def rank_totals(total: pd.Series) -> pd.Series:
 
 
 def weight_variants(weights: dict[str, float]) -> dict[str, dict[str, float]]:
-    """Base, equal weights, and each pillar dropped in turn."""
+    """Base, equal weights, and each scored (weight > 0) pillar dropped in turn."""
     variants: dict[str, dict[str, float]] = {"base": dict(weights)}
-    variants["equal"] = {pillar: 1.0 for pillar in weights}
-    for dropped in weights:
+    scored = [pillar for pillar, weight in weights.items() if weight > 0]
+    variants["equal"] = {pillar: (1.0 if pillar in scored else 0.0) for pillar in weights}
+    for dropped in scored:
         variants[f"drop_{dropped}"] = {
             pillar: (0.0 if pillar == dropped else weight) for pillar, weight in weights.items()
         }
