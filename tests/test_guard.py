@@ -127,3 +127,24 @@ def test_result_size_guard() -> None:
     guard.check_result_size(config.MAX_RESULT_ROWS)
     with pytest.raises(ResultTooLargeError, match="aggregate"):
         guard.check_result_size(config.MAX_RESULT_ROWS + 1)
+
+
+SAMPLE_CASES = [
+    ("SELECT HARMONIC_URN, HEADCOUNT FROM TELESCOPE_PROD.MARTS.COMPANY_DATA LIMIT 5", True),
+    ("SELECT product_id FROM ARCHIVE_G2.STANDARD.BUYERINTENT_V5 LIMIT 5", True),
+    ("SELECT RCID, URL FROM ARCHIVE_REVELIO.TELESCOPE.COMPANY_REF_202609 LIMIT 5", False),
+    ("SELECT COUNT(*) FROM TELESCOPE_PROD.MARTS.COMPANY_DATA LIMIT 5", False),
+    ("SELECT HEADCOUNT FROM TELESCOPE_PROD.MARTS.COMPANY_DATA ORDER BY HEADCOUNT LIMIT 5", False),
+    ("SELECT * FROM TELESCOPE_PROD.MARTS.COMPANY_DATA LIMIT 5", False),
+    ("SELECT HEADCOUNT FROM TELESCOPE_PROD.MARTS.COMPANY_DATA LIMIT 5000", False),
+]
+
+
+@pytest.mark.parametrize(("sql_text", "allowed"), SAMPLE_CASES)
+def test_pure_samples_of_large_tables(sql_text: str, allowed: bool) -> None:
+    """The brief allows sampling large tables; anything that forces a full read stays blocked."""
+    if allowed:
+        guard.check_sql(sql_text)
+    else:
+        with pytest.raises(GuardError):
+            guard.check_sql(sql_text)

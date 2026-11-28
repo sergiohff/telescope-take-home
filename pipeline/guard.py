@@ -31,6 +31,12 @@ LIMIT_PATTERN = re.compile(r"\bLIMIT\s+(\d+)\b", re.IGNORECASE)
 JOIN_PATTERN = re.compile(r"\bJOIN\b", re.IGNORECASE)
 ON_PATTERN = re.compile(r"\bON\b", re.IGNORECASE)
 RCID_PATTERN = re.compile(r"(?<![\w$])\"?RCID\"?(?![\w$])", re.IGNORECASE)
+# Anything that forces the warehouse to read the whole table before returning rows.
+FULL_READ_PATTERN = re.compile(
+    r"\b(ORDER\s+BY|GROUP\s+BY|DISTINCT|OVER|JOIN|UNION|INTERSECT|EXCEPT|MINUS|"
+    r"COUNT|SUM|AVG|MIN|MAX|MEDIAN|APPROX_COUNT_DISTINCT)\b",
+    re.IGNORECASE,
+)
 
 
 @dataclass(frozen=True)
@@ -88,6 +94,7 @@ def _check_large_tables(views: _Views) -> None:
         raise GuardError(
             "cost guard: a large table is read without a WHERE clause or a JOIN ... ON filter"
         )
+    sample_only = _is_pure_sample(views)
     for scope in reading_scopes:
         if STAR_PROJECTION_PATTERN.search(scope.projection):
             raise GuardError(
@@ -96,7 +103,8 @@ def _check_large_tables(views: _Views) -> None:
         has_join_on = bool(
             JOIN_PATTERN.search(scope.from_clause) and ON_PATTERN.search(scope.from_clause)
         )
-        if not scope.where_clause and not has_join_on:
+        is_revelio = _references_revelio(scope.from_clause_identifiers)
+        if not scope.where_clause and not has_join_on and not (sample_only and not is_revelio):
             raise GuardError(
                 "cost guard: a large table is read without a WHERE clause or a JOIN ... ON filter"
             )
@@ -118,6 +126,21 @@ def _check_large_tables(views: _Views) -> None:
             f"cost guard: LIMIT {limits[-1]} exceeds MAX_SAMPLE_LIMIT={config.MAX_SAMPLE_LIMIT} "
             "on a query without GROUP BY"
         )
+
+
+def _is_pure_sample(views: _Views) -> bool:
+    """A single SELECT that reads a few rows and stops, e.g. `SELECT a, b FROM t LIMIT 5`.
+
+    The brief allows sampling the large tables; without ORDER BY, aggregates or joins the
+    warehouse returns the first rows it finds instead of reading the whole table.
+    """
+    statement = views.keywords.strip().rstrip(";")
+    if not statement.upper().startswith("SELECT"):
+        return False
+    if len(SELECT_PATTERN.findall(statement)) != 1 or FULL_READ_PATTERN.search(statement):
+        return False
+    limits = [int(value) for value in LIMIT_PATTERN.findall(statement)]
+    return len(limits) == 1 and limits[0] <= config.MAX_SAMPLE_LIMIT
 
 
 def _table_pattern(qualified_name: str, *, prefix: bool) -> re.Pattern[str]:
