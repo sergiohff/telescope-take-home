@@ -66,9 +66,10 @@ Query counts per agent are in `logs/query_log.csv`: 201 queries by 12 agents (18
 | 15:50 | G2 = 100 final run; last warehouse query 15:50:07 |
 | 16:25 | handoff to a new supervisor session (usage limit); models phase |
 | 16:28-16:31 | models A, B, C run in parallel (two sonnet agents + supervisor); last warehouse query 16:30:48 |
-| 16:3x | notebook and README updated with the model checks; final commit proposed to the developer |
-| 16:40 | final phase: learned-weights ranking built (last warehouse query 16:40 BRT, `current_features.sql`); narrative approved; notebook and README rewritten by sonnet agents |
-| 17:52 | hard stop (not reached: work ended about 1h20 early) |
+| 16:39-16:50 | learned-weights ranking built (last warehouse query 16:40:00, `current_features.sql`); one-paragraph narrative approved; notebook and README rewritten from it |
+| 16:55-17:20 | notebook rebuilt as a full walkthrough with executed code; consistency pass across the package (gates-only scoring output, forecast keyed on the model's top 15); commit `cea26e7` at 17:20 |
+| 17:24-17:36 | packaging: offline run instructions, push to the private repo, process scaffolding removed (`f149b2f`, 17:32), then this timeline corrected in the final commit |
+| 17:53 | end of the 4-hour window (first warehouse query 13:53:37) |
 
 The developer asked for the three model checks (C weights, B time series, A backtest) after reading the first notebook; the handoff to a
 second supervisor session happened because the first account reached its usage limit. Both sessions ran under the same EngineOS company profile.
