@@ -15,11 +15,25 @@ Outputs: `output/model/ranking.csv` (full ranking), `output/model/summary.md` (w
 
 ## Run it
 
+Requires Python 3.12 and [uv](https://docs.astral.sh/uv/).
+
+**Review without warehouse access.** Open `output/walkthrough.html` (the executed notebook, code visible), or re-run the
+offline part from the shipped market-level outputs:
+
 ```bash
 uv sync
+make notebook     # re-executes walkthrough.ipynb from output/ only (no warehouse)
+uv run pytest -q  # offline tests; 17 skipped: fake-warehouse tests whose column names predate discovery
+```
+
+Re-running offline reproduces every number and chart. The "who to call" names come from a company-level file that
+is not shipped (the brief asks not to retain copies of the data); `make all` regenerates it.
+
+**Full run against the warehouse:**
+
+```bash
 # .env (git-ignored): MCP_BEARER_TOKEN=<token>  PIPELINE_MCP_URL=<proxy url>
 make all          # run-all (SQL -> output/), rank (learned model), notebook (walkthrough.ipynb + html)
-uv run pytest -q  # offline; 17 skipped: fake-warehouse tests whose column names predate discovery
 ```
 
 ## Data and preparation
