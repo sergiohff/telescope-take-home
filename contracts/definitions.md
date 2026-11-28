@@ -1,5 +1,7 @@
 # Contract: shared definitions (frozen)
 
+> **Pre-clock design document, kept as history.** The scope gates and signal definitions here are still used; the pillar scoring and weights were replaced by the learned ranking (`review/model_ranking.py`, see README).
+
 Every agent uses these exactly. A change goes through the supervisor, who updates this file
 and re-briefs the affected agents. Values marked TUNE are filled in once, after profiling, by
 the supervisor only.

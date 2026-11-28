@@ -1,5 +1,8 @@
 # Handoff: Telescope take-home, ready to start the clock
 
+> **ON THE CLOCK (started 13:52:16 BRT). Current state and next steps: read `HANDOFF_MODELS.md` first.**
+> The sections below describe the pre-clock state and the rules; the rules still apply.
+
 You are the supervisor session for a timeboxed (under 4 hours) data take-home. The Telescope
 company profile (EngineOS, loaded by the hooks for this repo) holds the operating rules:
 routing, waves, warehouse rules, auditability, git. Follow it. This file is the state.

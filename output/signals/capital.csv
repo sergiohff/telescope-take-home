@@ -7835,6 +7835,7 @@ market_id,signal_id,value,n_basis,note
 128,L2_same_space_leader_share,,3,n_basis 3 < min_n
 132,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
 133,L2_same_space_leader_share,0.000000,22,0 of 22 young vendors
+134,L2_same_space_leader_share,0.000000,10,0 of 10 young vendors
 136,L2_same_space_leader_share,0.000000,11,0 of 11 young vendors
 142,L2_same_space_leader_share,0.125000,8,1 of 8 young vendors
 143,L2_same_space_leader_share,,2,n_basis 2 < min_n
@@ -7882,6 +7883,7 @@ market_id,signal_id,value,n_basis,note
 261,L2_same_space_leader_share,0.000000,18,0 of 18 young vendors
 262,L2_same_space_leader_share,0.000000,16,0 of 16 young vendors
 263,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
+267,L2_same_space_leader_share,0.166667,6,1 of 6 young vendors
 269,L2_same_space_leader_share,0.000000,9,0 of 9 young vendors
 270,L2_same_space_leader_share,0.000000,14,0 of 14 young vendors
 271,L2_same_space_leader_share,0.000000,15,0 of 15 young vendors
@@ -7922,6 +7924,7 @@ market_id,signal_id,value,n_basis,note
 345,L2_same_space_leader_share,0.071429,14,1 of 14 young vendors
 346,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
 347,L2_same_space_leader_share,,3,n_basis 3 < min_n
+348,L2_same_space_leader_share,,3,n_basis 3 < min_n
 349,L2_same_space_leader_share,,4,n_basis 4 < min_n
 350,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
 351,L2_same_space_leader_share,0.000000,12,0 of 12 young vendors
@@ -7932,28 +7935,35 @@ market_id,signal_id,value,n_basis,note
 359,L2_same_space_leader_share,0.000000,8,0 of 8 young vendors
 361,L2_same_space_leader_share,0.000000,33,0 of 33 young vendors
 362,L2_same_space_leader_share,0.000000,8,0 of 8 young vendors
+363,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
 364,L2_same_space_leader_share,,2,n_basis 2 < min_n
+365,L2_same_space_leader_share,,2,n_basis 2 < min_n
 367,L2_same_space_leader_share,0.062500,16,1 of 16 young vendors
 368,L2_same_space_leader_share,0.083333,12,1 of 12 young vendors
 369,L2_same_space_leader_share,0.000000,11,0 of 11 young vendors
 372,L2_same_space_leader_share,0.000000,12,0 of 12 young vendors
 373,L2_same_space_leader_share,0.000000,14,0 of 14 young vendors
 374,L2_same_space_leader_share,0.000000,12,0 of 12 young vendors
+376,L2_same_space_leader_share,,1,n_basis 1 < min_n
 378,L2_same_space_leader_share,0.000000,13,0 of 13 young vendors
 380,L2_same_space_leader_share,,3,n_basis 3 < min_n
 384,L2_same_space_leader_share,0.000000,13,0 of 13 young vendors
 386,L2_same_space_leader_share,,3,n_basis 3 < min_n
 388,L2_same_space_leader_share,,2,n_basis 2 < min_n
+394,L2_same_space_leader_share,,3,n_basis 3 < min_n
 398,L2_same_space_leader_share,0.000000,7,0 of 7 young vendors
 401,L2_same_space_leader_share,,1,n_basis 1 < min_n
 406,L2_same_space_leader_share,0.000000,8,0 of 8 young vendors
 411,L2_same_space_leader_share,0.200000,5,1 of 5 young vendors
 412,L2_same_space_leader_share,0.000000,8,0 of 8 young vendors
+415,L2_same_space_leader_share,,3,n_basis 3 < min_n
 424,L2_same_space_leader_share,0.000000,7,0 of 7 young vendors
 431,L2_same_space_leader_share,0.000000,15,0 of 15 young vendors
 438,L2_same_space_leader_share,0.000000,11,0 of 11 young vendors
 443,L2_same_space_leader_share,0.090909,11,1 of 11 young vendors
 444,L2_same_space_leader_share,0.125000,8,1 of 8 young vendors
+447,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
+450,L2_same_space_leader_share,,1,n_basis 1 < min_n
 451,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
 475,L2_same_space_leader_share,,3,n_basis 3 < min_n
 478,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
@@ -7961,7 +7971,9 @@ market_id,signal_id,value,n_basis,note
 480,L2_same_space_leader_share,0.000000,14,0 of 14 young vendors
 482,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
 483,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
+484,L2_same_space_leader_share,,1,n_basis 1 < min_n
 485,L2_same_space_leader_share,,1,n_basis 1 < min_n
+487,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
 491,L2_same_space_leader_share,,2,n_basis 2 < min_n
 493,L2_same_space_leader_share,0.000000,35,0 of 35 young vendors
 494,L2_same_space_leader_share,0.058824,17,1 of 17 young vendors
@@ -7974,6 +7986,7 @@ market_id,signal_id,value,n_basis,note
 536,L2_same_space_leader_share,0.000000,10,0 of 10 young vendors
 549,L2_same_space_leader_share,,4,n_basis 4 < min_n
 552,L2_same_space_leader_share,0.000000,15,0 of 15 young vendors
+553,L2_same_space_leader_share,,4,n_basis 4 < min_n
 555,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
 559,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
 560,L2_same_space_leader_share,,3,n_basis 3 < min_n
@@ -8050,14 +8063,18 @@ market_id,signal_id,value,n_basis,note
 1040,L2_same_space_leader_share,0.125000,8,1 of 8 young vendors
 1041,L2_same_space_leader_share,0.200000,5,1 of 5 young vendors
 1042,L2_same_space_leader_share,,4,n_basis 4 < min_n
+1044,L2_same_space_leader_share,,3,n_basis 3 < min_n
 1071,L2_same_space_leader_share,0.000000,11,0 of 11 young vendors
 1072,L2_same_space_leader_share,,2,n_basis 2 < min_n
 1073,L2_same_space_leader_share,,4,n_basis 4 < min_n
+1077,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
+1079,L2_same_space_leader_share,,1,n_basis 1 < min_n
 1080,L2_same_space_leader_share,0.058824,17,1 of 17 young vendors
 1081,L2_same_space_leader_share,0.000000,8,0 of 8 young vendors
 1082,L2_same_space_leader_share,0.166667,12,2 of 12 young vendors
 1083,L2_same_space_leader_share,0.090909,11,1 of 11 young vendors
 1085,L2_same_space_leader_share,,3,n_basis 3 < min_n
+1086,L2_same_space_leader_share,,1,n_basis 1 < min_n
 1090,L2_same_space_leader_share,,4,n_basis 4 < min_n
 1107,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
 1108,L2_same_space_leader_share,0.000000,19,0 of 19 young vendors
@@ -8065,7 +8082,11 @@ market_id,signal_id,value,n_basis,note
 1112,L2_same_space_leader_share,,2,n_basis 2 < min_n
 1113,L2_same_space_leader_share,0.000000,8,0 of 8 young vendors
 1114,L2_same_space_leader_share,0.000000,14,0 of 14 young vendors
+1115,L2_same_space_leader_share,,0,n_basis 0 < min_n
 1116,L2_same_space_leader_share,,0,n_basis 0 < min_n
+1117,L2_same_space_leader_share,,3,n_basis 3 < min_n
+1118,L2_same_space_leader_share,0.083333,12,1 of 12 young vendors
+1119,L2_same_space_leader_share,,4,n_basis 4 < min_n
 1120,L2_same_space_leader_share,0.100000,10,1 of 10 young vendors
 1121,L2_same_space_leader_share,0.000000,18,0 of 18 young vendors
 1122,L2_same_space_leader_share,0.052632,19,1 of 19 young vendors
@@ -8074,6 +8095,9 @@ market_id,signal_id,value,n_basis,note
 1128,L2_same_space_leader_share,0.000000,15,0 of 15 young vendors
 1129,L2_same_space_leader_share,0.000000,13,0 of 13 young vendors
 1132,L2_same_space_leader_share,0.400000,5,2 of 5 young vendors
+1134,L2_same_space_leader_share,,0,n_basis 0 < min_n
+1136,L2_same_space_leader_share,0.000000,9,0 of 9 young vendors
+1138,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
 1159,L2_same_space_leader_share,0.000000,7,0 of 7 young vendors
 1160,L2_same_space_leader_share,,2,n_basis 2 < min_n
 1161,L2_same_space_leader_share,0.125000,8,1 of 8 young vendors
@@ -8085,15 +8109,18 @@ market_id,signal_id,value,n_basis,note
 1181,L2_same_space_leader_share,0.035714,28,1 of 28 young vendors
 1182,L2_same_space_leader_share,0.031250,32,1 of 32 young vendors
 1183,L2_same_space_leader_share,0.000000,21,0 of 21 young vendors
+1184,L2_same_space_leader_share,,1,n_basis 1 < min_n
 1186,L2_same_space_leader_share,0.083333,12,1 of 12 young vendors
 1188,L2_same_space_leader_share,0.000000,14,0 of 14 young vendors
 1189,L2_same_space_leader_share,0.100000,10,1 of 10 young vendors
 1190,L2_same_space_leader_share,,3,n_basis 3 < min_n
 1191,L2_same_space_leader_share,0.000000,7,0 of 7 young vendors
 1192,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
+1193,L2_same_space_leader_share,,2,n_basis 2 < min_n
 1194,L2_same_space_leader_share,0.000000,7,0 of 7 young vendors
 1195,L2_same_space_leader_share,0.000000,28,0 of 28 young vendors
 1197,L2_same_space_leader_share,0.076923,13,1 of 13 young vendors
+1198,L2_same_space_leader_share,0.000000,9,0 of 9 young vendors
 1200,L2_same_space_leader_share,0.000000,23,0 of 23 young vendors
 1201,L2_same_space_leader_share,0.045455,22,1 of 22 young vendors
 1202,L2_same_space_leader_share,0.111111,27,3 of 27 young vendors
@@ -8104,6 +8131,8 @@ market_id,signal_id,value,n_basis,note
 1219,L2_same_space_leader_share,0.000000,7,0 of 7 young vendors
 1221,L2_same_space_leader_share,,0,n_basis 0 < min_n
 1224,L2_same_space_leader_share,0.050000,20,1 of 20 young vendors
+1225,L2_same_space_leader_share,0.000000,11,0 of 11 young vendors
+1228,L2_same_space_leader_share,0.000000,10,0 of 10 young vendors
 1229,L2_same_space_leader_share,,1,n_basis 1 < min_n
 1233,L2_same_space_leader_share,0.125000,8,1 of 8 young vendors
 1235,L2_same_space_leader_share,0.000000,9,0 of 9 young vendors
@@ -8116,6 +8145,7 @@ market_id,signal_id,value,n_basis,note
 1252,L2_same_space_leader_share,0.000000,14,0 of 14 young vendors
 1253,L2_same_space_leader_share,0.066667,15,1 of 15 young vendors
 1254,L2_same_space_leader_share,,4,n_basis 4 < min_n
+1256,L2_same_space_leader_share,,1,n_basis 1 < min_n
 1258,L2_same_space_leader_share,0.000000,7,0 of 7 young vendors
 1259,L2_same_space_leader_share,0.090909,11,1 of 11 young vendors
 1260,L2_same_space_leader_share,0.000000,11,0 of 11 young vendors
@@ -8129,11 +8159,16 @@ market_id,signal_id,value,n_basis,note
 1321,L2_same_space_leader_share,,2,n_basis 2 < min_n
 1327,L2_same_space_leader_share,,0,n_basis 0 < min_n
 1328,L2_same_space_leader_share,0.000000,7,0 of 7 young vendors
+1329,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
+1330,L2_same_space_leader_share,0.000000,16,0 of 16 young vendors
+1331,L2_same_space_leader_share,0.111111,9,1 of 9 young vendors
 1339,L2_same_space_leader_share,,0,n_basis 0 < min_n
+1345,L2_same_space_leader_share,0.000000,9,0 of 9 young vendors
 1346,L2_same_space_leader_share,0.060606,33,2 of 33 young vendors
 1348,L2_same_space_leader_share,0.000000,12,0 of 12 young vendors
 1350,L2_same_space_leader_share,,3,n_basis 3 < min_n
 1354,L2_same_space_leader_share,0.153846,13,2 of 13 young vendors
+1355,L2_same_space_leader_share,,1,n_basis 1 < min_n
 1356,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
 1357,L2_same_space_leader_share,,0,n_basis 0 < min_n
 1358,L2_same_space_leader_share,0.000000,25,0 of 25 young vendors
@@ -8144,10 +8179,12 @@ market_id,signal_id,value,n_basis,note
 1368,L2_same_space_leader_share,,3,n_basis 3 < min_n
 1371,L2_same_space_leader_share,,0,n_basis 0 < min_n
 1373,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
+1375,L2_same_space_leader_share,,4,n_basis 4 < min_n
 1376,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
 1379,L2_same_space_leader_share,0.000000,14,0 of 14 young vendors
 1380,L2_same_space_leader_share,0.142857,7,1 of 7 young vendors
 1381,L2_same_space_leader_share,0.000000,29,0 of 29 young vendors
+1383,L2_same_space_leader_share,0.000000,10,0 of 10 young vendors
 1384,L2_same_space_leader_share,0.000000,10,0 of 10 young vendors
 1386,L2_same_space_leader_share,0.000000,20,0 of 20 young vendors
 1387,L2_same_space_leader_share,0.000000,23,0 of 23 young vendors
@@ -8155,10 +8192,12 @@ market_id,signal_id,value,n_basis,note
 1389,L2_same_space_leader_share,0.084746,118,10 of 118 young vendors
 1391,L2_same_space_leader_share,0.000000,23,0 of 23 young vendors
 1392,L2_same_space_leader_share,0.000000,15,0 of 15 young vendors
+1394,L2_same_space_leader_share,0.000000,8,0 of 8 young vendors
 1398,L2_same_space_leader_share,0.000000,10,0 of 10 young vendors
 1400,L2_same_space_leader_share,0.027027,37,1 of 37 young vendors
 1403,L2_same_space_leader_share,0.000000,9,0 of 9 young vendors
 1406,L2_same_space_leader_share,0.000000,9,0 of 9 young vendors
+1407,L2_same_space_leader_share,,2,n_basis 2 < min_n
 1410,L2_same_space_leader_share,0.125000,8,1 of 8 young vendors
 1412,L2_same_space_leader_share,0.000000,9,0 of 9 young vendors
 1414,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
@@ -8175,18 +8214,26 @@ market_id,signal_id,value,n_basis,note
 1435,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
 1436,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
 1437,L2_same_space_leader_share,0.000000,26,0 of 26 young vendors
+1438,L2_same_space_leader_share,,4,n_basis 4 < min_n
 1439,L2_same_space_leader_share,0.090909,11,1 of 11 young vendors
 1440,L2_same_space_leader_share,0.000000,13,0 of 13 young vendors
 1441,L2_same_space_leader_share,0.058824,17,1 of 17 young vendors
 1442,L2_same_space_leader_share,0.200000,5,1 of 5 young vendors
+1443,L2_same_space_leader_share,,4,n_basis 4 < min_n
+1444,L2_same_space_leader_share,,4,n_basis 4 < min_n
 1445,L2_same_space_leader_share,0.125000,8,1 of 8 young vendors
+1446,L2_same_space_leader_share,,1,n_basis 1 < min_n
 1447,L2_same_space_leader_share,0.111111,9,1 of 9 young vendors
 1448,L2_same_space_leader_share,0.000000,9,0 of 9 young vendors
+1456,L2_same_space_leader_share,0.333333,6,2 of 6 young vendors
 1466,L2_same_space_leader_share,,2,n_basis 2 < min_n
 1467,L2_same_space_leader_share,,4,n_basis 4 < min_n
 1473,L2_same_space_leader_share,,3,n_basis 3 < min_n
 1482,L2_same_space_leader_share,0.090909,11,1 of 11 young vendors
 1492,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
+1493,L2_same_space_leader_share,,1,n_basis 1 < min_n
+1494,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
+1496,L2_same_space_leader_share,0.142857,7,1 of 7 young vendors
 1499,L2_same_space_leader_share,0.000000,7,0 of 7 young vendors
 1507,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
 1515,L2_same_space_leader_share,,1,n_basis 1 < min_n
@@ -8194,6 +8241,8 @@ market_id,signal_id,value,n_basis,note
 1517,L2_same_space_leader_share,,1,n_basis 1 < min_n
 1518,L2_same_space_leader_share,,0,n_basis 0 < min_n
 1519,L2_same_space_leader_share,0.000000,24,0 of 24 young vendors
+1520,L2_same_space_leader_share,0.000000,14,0 of 14 young vendors
+1521,L2_same_space_leader_share,0.000000,19,0 of 19 young vendors
 1522,L2_same_space_leader_share,,1,n_basis 1 < min_n
 1527,L2_same_space_leader_share,,1,n_basis 1 < min_n
 1528,L2_same_space_leader_share,0.000000,26,0 of 26 young vendors
@@ -8216,13 +8265,17 @@ market_id,signal_id,value,n_basis,note
 1557,L2_same_space_leader_share,0.041667,24,1 of 24 young vendors
 1558,L2_same_space_leader_share,0.000000,33,0 of 33 young vendors
 1559,L2_same_space_leader_share,0.000000,13,0 of 13 young vendors
+1560,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
 1561,L2_same_space_leader_share,0.000000,13,0 of 13 young vendors
 1562,L2_same_space_leader_share,0.000000,7,0 of 7 young vendors
 1563,L2_same_space_leader_share,0.000000,16,0 of 16 young vendors
 1567,L2_same_space_leader_share,0.062500,48,3 of 48 young vendors
 1571,L2_same_space_leader_share,0.000000,12,0 of 12 young vendors
+1576,L2_same_space_leader_share,,0,n_basis 0 < min_n
 1578,L2_same_space_leader_share,0.000000,7,0 of 7 young vendors
 1580,L2_same_space_leader_share,0.000000,20,0 of 20 young vendors
+1581,L2_same_space_leader_share,,4,n_basis 4 < min_n
+1582,L2_same_space_leader_share,,0,n_basis 0 < min_n
 1585,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
 1586,L2_same_space_leader_share,0.027027,37,1 of 37 young vendors
 1588,L2_same_space_leader_share,0.000000,10,0 of 10 young vendors
@@ -8236,14 +8289,21 @@ market_id,signal_id,value,n_basis,note
 1601,L2_same_space_leader_share,0.000000,8,0 of 8 young vendors
 1603,L2_same_space_leader_share,0.000000,7,0 of 7 young vendors
 1604,L2_same_space_leader_share,,3,n_basis 3 < min_n
+1606,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
+1610,L2_same_space_leader_share,,4,n_basis 4 < min_n
 1613,L2_same_space_leader_share,,4,n_basis 4 < min_n
 1614,L2_same_space_leader_share,0.090909,11,1 of 11 young vendors
 1616,L2_same_space_leader_share,0.000000,9,0 of 9 young vendors
 1617,L2_same_space_leader_share,0.000000,8,0 of 8 young vendors
+1620,L2_same_space_leader_share,,4,n_basis 4 < min_n
 1622,L2_same_space_leader_share,,1,n_basis 1 < min_n
+1627,L2_same_space_leader_share,,1,n_basis 1 < min_n
+1628,L2_same_space_leader_share,,1,n_basis 1 < min_n
+1630,L2_same_space_leader_share,0.111111,9,1 of 9 young vendors
 1631,L2_same_space_leader_share,0.000000,11,0 of 11 young vendors
 1632,L2_same_space_leader_share,0.040000,25,1 of 25 young vendors
 1633,L2_same_space_leader_share,0.064516,31,2 of 31 young vendors
+1634,L2_same_space_leader_share,,1,n_basis 1 < min_n
 1635,L2_same_space_leader_share,0.000000,7,0 of 7 young vendors
 1640,L2_same_space_leader_share,,3,n_basis 3 < min_n
 1641,L2_same_space_leader_share,,4,n_basis 4 < min_n
@@ -8257,11 +8317,13 @@ market_id,signal_id,value,n_basis,note
 1660,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
 1661,L2_same_space_leader_share,0.045455,22,1 of 22 young vendors
 1662,L2_same_space_leader_share,0.076923,13,1 of 13 young vendors
+1663,L2_same_space_leader_share,,4,n_basis 4 < min_n
 1664,L2_same_space_leader_share,0.000000,10,0 of 10 young vendors
 1665,L2_same_space_leader_share,,0,n_basis 0 < min_n
 1672,L2_same_space_leader_share,,1,n_basis 1 < min_n
 1673,L2_same_space_leader_share,0.000000,11,0 of 11 young vendors
 1674,L2_same_space_leader_share,0.000000,27,0 of 27 young vendors
+1677,L2_same_space_leader_share,,0,n_basis 0 < min_n
 1688,L2_same_space_leader_share,0.000000,7,0 of 7 young vendors
 1692,L2_same_space_leader_share,,0,n_basis 0 < min_n
 1694,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
@@ -8270,6 +8332,7 @@ market_id,signal_id,value,n_basis,note
 1698,L2_same_space_leader_share,0.076923,26,2 of 26 young vendors
 1705,L2_same_space_leader_share,,3,n_basis 3 < min_n
 1706,L2_same_space_leader_share,,1,n_basis 1 < min_n
+1711,L2_same_space_leader_share,0.100000,10,1 of 10 young vendors
 1712,L2_same_space_leader_share,0.000000,27,0 of 27 young vendors
 1715,L2_same_space_leader_share,0.000000,13,0 of 13 young vendors
 1717,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
@@ -8279,24 +8342,31 @@ market_id,signal_id,value,n_basis,note
 1740,L2_same_space_leader_share,0.000000,19,0 of 19 young vendors
 1741,L2_same_space_leader_share,,4,n_basis 4 < min_n
 1750,L2_same_space_leader_share,0.066667,15,1 of 15 young vendors
+1751,L2_same_space_leader_share,0.222222,9,2 of 9 young vendors
 1756,L2_same_space_leader_share,,3,n_basis 3 < min_n
 1758,L2_same_space_leader_share,0.000000,11,0 of 11 young vendors
 1768,L2_same_space_leader_share,0.000000,11,0 of 11 young vendors
 1771,L2_same_space_leader_share,,3,n_basis 3 < min_n
+1773,L2_same_space_leader_share,,3,n_basis 3 < min_n
 1781,L2_same_space_leader_share,0.000000,29,0 of 29 young vendors
 1783,L2_same_space_leader_share,,4,n_basis 4 < min_n
 1785,L2_same_space_leader_share,0.000000,11,0 of 11 young vendors
 1786,L2_same_space_leader_share,,3,n_basis 3 < min_n
+1789,L2_same_space_leader_share,,1,n_basis 1 < min_n
+1792,L2_same_space_leader_share,0.000000,15,0 of 15 young vendors
+1796,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
 1797,L2_same_space_leader_share,0.000000,9,0 of 9 young vendors
 1833,L2_same_space_leader_share,0.000000,7,0 of 7 young vendors
 1836,L2_same_space_leader_share,0.058824,17,1 of 17 young vendors
 1845,L2_same_space_leader_share,,3,n_basis 3 < min_n
+1846,L2_same_space_leader_share,,1,n_basis 1 < min_n
 1848,L2_same_space_leader_share,0.000000,11,0 of 11 young vendors
 1850,L2_same_space_leader_share,0.000000,11,0 of 11 young vendors
 1854,L2_same_space_leader_share,,3,n_basis 3 < min_n
 1857,L2_same_space_leader_share,0.000000,7,0 of 7 young vendors
 1859,L2_same_space_leader_share,0.000000,7,0 of 7 young vendors
 1861,L2_same_space_leader_share,0.176471,34,6 of 34 young vendors
+1867,L2_same_space_leader_share,0.000000,9,0 of 9 young vendors
 1868,L2_same_space_leader_share,0.000000,8,0 of 8 young vendors
 1884,L2_same_space_leader_share,,4,n_basis 4 < min_n
 1886,L2_same_space_leader_share,0.000000,19,0 of 19 young vendors
@@ -8309,10 +8379,13 @@ market_id,signal_id,value,n_basis,note
 1904,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
 1905,L2_same_space_leader_share,0.285714,7,2 of 7 young vendors
 1907,L2_same_space_leader_share,,3,n_basis 3 < min_n
+1909,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
 1910,L2_same_space_leader_share,0.090909,22,2 of 22 young vendors
 1915,L2_same_space_leader_share,0.000000,10,0 of 10 young vendors
 1946,L2_same_space_leader_share,0.000000,7,0 of 7 young vendors
 1947,L2_same_space_leader_share,0.000000,8,0 of 8 young vendors
+1951,L2_same_space_leader_share,,3,n_basis 3 < min_n
+1952,L2_same_space_leader_share,,1,n_basis 1 < min_n
 1953,L2_same_space_leader_share,0.000000,9,0 of 9 young vendors
 1958,L2_same_space_leader_share,0.000000,13,0 of 13 young vendors
 1963,L2_same_space_leader_share,,2,n_basis 2 < min_n
@@ -8323,6 +8396,7 @@ market_id,signal_id,value,n_basis,note
 1975,L2_same_space_leader_share,0.038462,26,1 of 26 young vendors
 1977,L2_same_space_leader_share,0.000000,8,0 of 8 young vendors
 1983,L2_same_space_leader_share,0.032258,31,1 of 31 young vendors
+1987,L2_same_space_leader_share,,1,n_basis 1 < min_n
 1989,L2_same_space_leader_share,0.000000,15,0 of 15 young vendors
 1990,L2_same_space_leader_share,0.000000,15,0 of 15 young vendors
 1991,L2_same_space_leader_share,0.000000,13,0 of 13 young vendors
@@ -8334,6 +8408,8 @@ market_id,signal_id,value,n_basis,note
 2036,L2_same_space_leader_share,0.000000,12,0 of 12 young vendors
 2038,L2_same_space_leader_share,0.040000,25,1 of 25 young vendors
 2039,L2_same_space_leader_share,0.000000,10,0 of 10 young vendors
+2041,L2_same_space_leader_share,0.100000,10,1 of 10 young vendors
+2047,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
 2048,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
 2050,L2_same_space_leader_share,0.000000,15,0 of 15 young vendors
 2051,L2_same_space_leader_share,,3,n_basis 3 < min_n
@@ -8344,14 +8420,18 @@ market_id,signal_id,value,n_basis,note
 2106,L2_same_space_leader_share,0.000000,14,0 of 14 young vendors
 2107,L2_same_space_leader_share,,3,n_basis 3 < min_n
 2108,L2_same_space_leader_share,0.000000,9,0 of 9 young vendors
+2111,L2_same_space_leader_share,0.000000,8,0 of 8 young vendors
+2112,L2_same_space_leader_share,,4,n_basis 4 < min_n
 2113,L2_same_space_leader_share,0.000000,10,0 of 10 young vendors
 2118,L2_same_space_leader_share,0.045455,22,1 of 22 young vendors
 2123,L2_same_space_leader_share,0.000000,9,0 of 9 young vendors
 2126,L2_same_space_leader_share,,4,n_basis 4 < min_n
 2127,L2_same_space_leader_share,0.037037,27,1 of 27 young vendors
+2128,L2_same_space_leader_share,,1,n_basis 1 < min_n
 2129,L2_same_space_leader_share,,4,n_basis 4 < min_n
 2131,L2_same_space_leader_share,0.000000,11,0 of 11 young vendors
 2171,L2_same_space_leader_share,0.125000,24,3 of 24 young vendors
+2172,L2_same_space_leader_share,0.000000,17,0 of 17 young vendors
 2173,L2_same_space_leader_share,0.000000,10,0 of 10 young vendors
 2174,L2_same_space_leader_share,0.000000,11,0 of 11 young vendors
 2178,L2_same_space_leader_share,0.222222,9,2 of 9 young vendors
@@ -8376,9 +8456,14 @@ market_id,signal_id,value,n_basis,note
 2250,L2_same_space_leader_share,,4,n_basis 4 < min_n
 2253,L2_same_space_leader_share,0.090909,11,1 of 11 young vendors
 2254,L2_same_space_leader_share,,2,n_basis 2 < min_n
+2262,L2_same_space_leader_share,0.105263,19,2 of 19 young vendors
 2267,L2_same_space_leader_share,0.142857,7,1 of 7 young vendors
 2270,L2_same_space_leader_share,,2,n_basis 2 < min_n
+2315,L2_same_space_leader_share,,4,n_basis 4 < min_n
+2325,L2_same_space_leader_share,,3,n_basis 3 < min_n
 2326,L2_same_space_leader_share,0.000000,7,0 of 7 young vendors
+2329,L2_same_space_leader_share,0.000000,7,0 of 7 young vendors
+2333,L2_same_space_leader_share,,3,n_basis 3 < min_n
 2334,L2_same_space_leader_share,,4,n_basis 4 < min_n
 2342,L2_same_space_leader_share,,2,n_basis 2 < min_n
 2343,L2_same_space_leader_share,,3,n_basis 3 < min_n
@@ -8386,10 +8471,12 @@ market_id,signal_id,value,n_basis,note
 2346,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
 2347,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
 2348,L2_same_space_leader_share,,3,n_basis 3 < min_n
+2349,L2_same_space_leader_share,,4,n_basis 4 < min_n
 2350,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
 2351,L2_same_space_leader_share,,2,n_basis 2 < min_n
 2354,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
 2355,L2_same_space_leader_share,0.000000,21,0 of 21 young vendors
+2356,L2_same_space_leader_share,,0,n_basis 0 < min_n
 2358,L2_same_space_leader_share,0.000000,29,0 of 29 young vendors
 2359,L2_same_space_leader_share,0.000000,10,0 of 10 young vendors
 2360,L2_same_space_leader_share,0.000000,17,0 of 17 young vendors
@@ -8405,11 +8492,15 @@ market_id,signal_id,value,n_basis,note
 2387,L2_same_space_leader_share,0.000000,7,0 of 7 young vendors
 2388,L2_same_space_leader_share,0.000000,8,0 of 8 young vendors
 2389,L2_same_space_leader_share,0.000000,9,0 of 9 young vendors
+2390,L2_same_space_leader_share,,1,n_basis 1 < min_n
 2391,L2_same_space_leader_share,0.000000,28,0 of 28 young vendors
 2393,L2_same_space_leader_share,,3,n_basis 3 < min_n
+2394,L2_same_space_leader_share,,3,n_basis 3 < min_n
 2428,L2_same_space_leader_share,0.000000,9,0 of 9 young vendors
 2434,L2_same_space_leader_share,0.000000,7,0 of 7 young vendors
+2435,L2_same_space_leader_share,0.000000,9,0 of 9 young vendors
 2437,L2_same_space_leader_share,0.069767,86,6 of 86 young vendors
+2440,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
 2441,L2_same_space_leader_share,0.045455,22,1 of 22 young vendors
 2445,L2_same_space_leader_share,0.000000,29,0 of 29 young vendors
 2447,L2_same_space_leader_share,0.000000,13,0 of 13 young vendors
@@ -8417,20 +8508,26 @@ market_id,signal_id,value,n_basis,note
 2449,L2_same_space_leader_share,0.000000,9,0 of 9 young vendors
 2450,L2_same_space_leader_share,,1,n_basis 1 < min_n
 2486,L2_same_space_leader_share,0.000000,8,0 of 8 young vendors
+2487,L2_same_space_leader_share,0.000000,7,0 of 7 young vendors
 2488,L2_same_space_leader_share,0.062500,16,1 of 16 young vendors
 2491,L2_same_space_leader_share,0.000000,8,0 of 8 young vendors
 2498,L2_same_space_leader_share,0.000000,12,0 of 12 young vendors
 2499,L2_same_space_leader_share,,4,n_basis 4 < min_n
 2500,L2_same_space_leader_share,,3,n_basis 3 < min_n
+2501,L2_same_space_leader_share,0.000000,10,0 of 10 young vendors
 2502,L2_same_space_leader_share,,3,n_basis 3 < min_n
 2506,L2_same_space_leader_share,0.000000,21,0 of 21 young vendors
+2507,L2_same_space_leader_share,,2,n_basis 2 < min_n
 2509,L2_same_space_leader_share,,4,n_basis 4 < min_n
 2511,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
+2545,L2_same_space_leader_share,,3,n_basis 3 < min_n
 2547,L2_same_space_leader_share,0.000000,12,0 of 12 young vendors
 2549,L2_same_space_leader_share,0.125000,8,1 of 8 young vendors
+2593,L2_same_space_leader_share,,1,n_basis 1 < min_n
 2594,L2_same_space_leader_share,0.000000,17,0 of 17 young vendors
 2598,L2_same_space_leader_share,0.111111,18,2 of 18 young vendors
 2632,L2_same_space_leader_share,,2,n_basis 2 < min_n
+2633,L2_same_space_leader_share,0.000000,8,0 of 8 young vendors
 2635,L2_same_space_leader_share,,0,n_basis 0 < min_n
 2639,L2_same_space_leader_share,0.142857,14,2 of 14 young vendors
 2641,L2_same_space_leader_share,0.074074,27,2 of 27 young vendors
@@ -8440,7 +8537,9 @@ market_id,signal_id,value,n_basis,note
 2685,L2_same_space_leader_share,,4,n_basis 4 < min_n
 2686,L2_same_space_leader_share,0.000000,24,0 of 24 young vendors
 2687,L2_same_space_leader_share,0.000000,14,0 of 14 young vendors
+2694,L2_same_space_leader_share,0.000000,7,0 of 7 young vendors
 2697,L2_same_space_leader_share,0.000000,7,0 of 7 young vendors
+2698,L2_same_space_leader_share,,2,n_basis 2 < min_n
 2699,L2_same_space_leader_share,0.000000,13,0 of 13 young vendors
 2732,L2_same_space_leader_share,0.000000,12,0 of 12 young vendors
 2738,L2_same_space_leader_share,0.000000,12,0 of 12 young vendors
@@ -8461,27 +8560,43 @@ market_id,signal_id,value,n_basis,note
 2839,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
 2873,L2_same_space_leader_share,0.000000,20,0 of 20 young vendors
 2875,L2_same_space_leader_share,0.000000,10,0 of 10 young vendors
+2879,L2_same_space_leader_share,,0,n_basis 0 < min_n
 1002912,L2_same_space_leader_share,0.000000,15,0 of 15 young vendors
+1002945,L2_same_space_leader_share,0.000000,10,0 of 10 young vendors
 1003044,L2_same_space_leader_share,,1,n_basis 1 < min_n
 1003077,L2_same_space_leader_share,,4,n_basis 4 < min_n
+1003143,L2_same_space_leader_share,,1,n_basis 1 < min_n
+1003176,L2_same_space_leader_share,0.000000,11,0 of 11 young vendors
+1003209,L2_same_space_leader_share,0.000000,13,0 of 13 young vendors
 1003308,L2_same_space_leader_share,0.000000,14,0 of 14 young vendors
+1003341,L2_same_space_leader_share,0.000000,13,0 of 13 young vendors
 1003440,L2_same_space_leader_share,0.000000,10,0 of 10 young vendors
 1003770,L2_same_space_leader_share,,1,n_basis 1 < min_n
+1003803,L2_same_space_leader_share,,3,n_basis 3 < min_n
 1003869,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
 1003935,L2_same_space_leader_share,0.000000,13,0 of 13 young vendors
 1004100,L2_same_space_leader_share,0.000000,24,0 of 24 young vendors
+1004199,L2_same_space_leader_share,0.000000,9,0 of 9 young vendors
 1004232,L2_same_space_leader_share,,3,n_basis 3 < min_n
 1004265,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
+1004364,L2_same_space_leader_share,,0,n_basis 0 < min_n
 1004463,L2_same_space_leader_share,0.062500,16,1 of 16 young vendors
 1004661,L2_same_space_leader_share,,4,n_basis 4 < min_n
+1004727,L2_same_space_leader_share,0.125000,8,1 of 8 young vendors
+1004760,L2_same_space_leader_share,0.125000,8,1 of 8 young vendors
 1004926,L2_same_space_leader_share,0.000000,13,0 of 13 young vendors
+1004960,L2_same_space_leader_share,,1,n_basis 1 < min_n
 1005093,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
 1005159,L2_same_space_leader_share,,3,n_basis 3 < min_n
 1005160,L2_same_space_leader_share,,1,n_basis 1 < min_n
+1005227,L2_same_space_leader_share,,4,n_basis 4 < min_n
 1005293,L2_same_space_leader_share,,3,n_basis 3 < min_n
 1005326,L2_same_space_leader_share,,0,n_basis 0 < min_n
+1005392,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
 1005458,L2_same_space_leader_share,0.000000,11,0 of 11 young vendors
+1005459,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
 1005525,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
+1005558,L2_same_space_leader_share,0.083333,12,1 of 12 young vendors
 1005690,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
 1005790,L2_same_space_leader_share,0.000000,15,0 of 15 young vendors
 1005823,L2_same_space_leader_share,0.035714,28,1 of 28 young vendors
@@ -8494,22 +8609,31 @@ market_id,signal_id,value,n_basis,note
 1006384,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
 1006450,L2_same_space_leader_share,0.000000,8,0 of 8 young vendors
 1006516,L2_same_space_leader_share,0.000000,8,0 of 8 young vendors
+1006549,L2_same_space_leader_share,,1,n_basis 1 < min_n
 1006582,L2_same_space_leader_share,0.000000,46,0 of 46 young vendors
 1006615,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
 1006748,L2_same_space_leader_share,0.111111,18,2 of 18 young vendors
 1006880,L2_same_space_leader_share,0.081081,37,3 of 37 young vendors
 1006913,L2_same_space_leader_share,0.000000,23,0 of 23 young vendors
 1006979,L2_same_space_leader_share,0.000000,28,0 of 28 young vendors
+1007243,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
+1007277,L2_same_space_leader_share,0.000000,9,0 of 9 young vendors
+1007376,L2_same_space_leader_share,,1,n_basis 1 < min_n
 1007475,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
+1007739,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
 1007772,L2_same_space_leader_share,,2,n_basis 2 < min_n
 1007773,L2_same_space_leader_share,,2,n_basis 2 < min_n
 1007839,L2_same_space_leader_share,0.000000,14,0 of 14 young vendors
 1007872,L2_same_space_leader_share,,2,n_basis 2 < min_n
+1007938,L2_same_space_leader_share,0.058824,17,1 of 17 young vendors
+1008103,L2_same_space_leader_share,0.000000,20,0 of 20 young vendors
 1008136,L2_same_space_leader_share,,4,n_basis 4 < min_n
 1008202,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
+1008334,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
 1008533,L2_same_space_leader_share,,3,n_basis 3 < min_n
 1008534,L2_same_space_leader_share,,1,n_basis 1 < min_n
 1008699,L2_same_space_leader_share,0.000000,15,0 of 15 young vendors
+1008700,L2_same_space_leader_share,,1,n_basis 1 < min_n
 1008799,L2_same_space_leader_share,,2,n_basis 2 < min_n
 1008899,L2_same_space_leader_share,0.000000,15,0 of 15 young vendors
 1009031,L2_same_space_leader_share,,2,n_basis 2 < min_n
@@ -8518,9 +8642,13 @@ market_id,signal_id,value,n_basis,note
 1009229,L2_same_space_leader_share,,3,n_basis 3 < min_n
 1009262,L2_same_space_leader_share,0.000000,35,0 of 35 young vendors
 1009295,L2_same_space_leader_share,,2,n_basis 2 < min_n
+1009394,L2_same_space_leader_share,,3,n_basis 3 < min_n
 1009427,L2_same_space_leader_share,0.000000,18,0 of 18 young vendors
+1009559,L2_same_space_leader_share,,1,n_basis 1 < min_n
 1009691,L2_same_space_leader_share,0.000000,18,0 of 18 young vendors
 1009692,L2_same_space_leader_share,0.074074,27,2 of 27 young vendors
+1009824,L2_same_space_leader_share,,1,n_basis 1 < min_n
+1009923,L2_same_space_leader_share,0.000000,15,0 of 15 young vendors
 1009956,L2_same_space_leader_share,0.125000,48,6 of 48 young vendors
 1010121,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
 1010188,L2_same_space_leader_share,,1,n_basis 1 < min_n
@@ -8542,16 +8670,22 @@ market_id,signal_id,value,n_basis,note
 1011248,L2_same_space_leader_share,0.000000,21,0 of 21 young vendors
 1011281,L2_same_space_leader_share,,2,n_basis 2 < min_n
 1011314,L2_same_space_leader_share,0.000000,10,0 of 10 young vendors
+1011413,L2_same_space_leader_share,0.000000,9,0 of 9 young vendors
 1011446,L2_same_space_leader_share,,4,n_basis 4 < min_n
 1011644,L2_same_space_leader_share,0.000000,18,0 of 18 young vendors
 1011710,L2_same_space_leader_share,0.000000,9,0 of 9 young vendors
+1011743,L2_same_space_leader_share,,1,n_basis 1 < min_n
 1011809,L2_same_space_leader_share,,2,n_basis 2 < min_n
+1011941,L2_same_space_leader_share,,0,n_basis 0 < min_n
 1011974,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
 1012040,L2_same_space_leader_share,,3,n_basis 3 < min_n
 1012139,L2_same_space_leader_share,0.000000,5,0 of 5 young vendors
 1012238,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors
 1012436,L2_same_space_leader_share,0.076923,13,1 of 13 young vendors
+1012469,L2_same_space_leader_share,0.000000,9,0 of 9 young vendors
+1012535,L2_same_space_leader_share,,4,n_basis 4 < min_n
 1012568,L2_same_space_leader_share,0.166667,6,1 of 6 young vendors
+1012700,L2_same_space_leader_share,,3,n_basis 3 < min_n
 1012766,L2_same_space_leader_share,0.062500,16,1 of 16 young vendors
 1012832,L2_same_space_leader_share,0.000000,8,0 of 8 young vendors
 1012865,L2_same_space_leader_share,0.000000,6,0 of 6 young vendors

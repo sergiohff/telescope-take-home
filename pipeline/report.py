@@ -116,8 +116,18 @@ def who_to_call_lines(vendors: pd.DataFrame | None, market_id: str) -> list[str]
         headcount = pd.to_numeric(vendor["headcount"], errors="coerce")
         size_text = f", now {headcount:.0f}" if pd.notna(headcount) else ""
         lines.append(f"{vendor['vendor_name']} ({vendor['domain']}): {stage}, "
-                     f"last funded {funded}, {added_text}{size_text}")
+                     f"last funded {funded}, {added_text}{size_text}"
+                     f"{match_check_note(stage, headcount)}")
     return lines
+
+
+def match_check_note(stage: str, headcount: float) -> str:
+    """Flag a vendor whose size contradicts its stage: the domain may map to another company."""
+    early = str(stage).lower() in config.MATCH_CHECK_EARLY_STAGES
+    if early and pd.notna(headcount) and headcount >= config.MATCH_CHECK_MIN_HEADCOUNT:
+        return (" [check the match: stage and headcount disagree, so this domain may belong to "
+                "a different company]")
+    return ""
 
 
 def annotation_lines(result: ScoringResult, market: pd.Series) -> list[str]:

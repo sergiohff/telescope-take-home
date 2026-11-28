@@ -1,5 +1,7 @@
 # Market design: definition, gates, signals, ranking
 
+> **Pre-clock design document, kept as history.** The scope gates and signal definitions here are still used; the pillar scoring and weights were replaced by the learned ranking (`review/model_ranking.py`, see README).
+
 Pre-clock design, 2026-11-26. Column names are hypotheses from `schema-reference.md`;
 the formulas don't depend on them. Every threshold is a tunable that the code prints in its output.
 

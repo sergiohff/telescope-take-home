@@ -1,27 +1,20 @@
 market_id,market_name,parent_name,why_listed,n_products_last24,n_reviews_last24,review_growth_rel,failed_gates
-1228,Cryptocurrency Payment Gateways,Cryptocurrency,"below the size gates, growing fast",29,148.9333,2.3286,G2
-1086,Secure Email Gateway,Email Security,"below the size gates, growing fast",26,119.6742,2.0154,G2
-1012469,AI Security Posture Management (AI-SPM) Tools,Artificial Intelligence,"below the size gates, growing fast",26,110.0682,1.9748,G2
 1013593,Ambient AI Scribe Platforms,Health Care,"below the size gates, growing fast",15,67.0003,1.9140,G2
 342,Brokerage Management,Real Estate,"below the size gates, growing fast",22,78.8333,1.9117,G2
 307,Key Value Databases,NoSQL Databases,"below the size gates, growing fast",18,77.1147,1.8976,G2
 1204,Enterprise Architecture Tools,IT Management,"below the size gates, growing fast",20,82.8611,1.7141,G2
-1003176,Identity Threat Detection and Response (ITDR),User Threat Prevention,"below the size gates, growing fast",36,139.0912,1.7139,G2
 2252,Cloud Security Monitoring and Analytics,Cloud Security,"below the size gates, growing fast",43,87.9655,1.7051,G2
 434,Hotel Management,Hotel,"below the size gates, growing fast",40,82.2333,1.6861,G2
 1615,Data Center Security Solutions,Data Security,"below the size gates, growing fast",7,58.0833,1.6830,G1;G2
 1005260,Infrastructure Asset Management,Asset Management,"below the size gates, growing fast",11,56.7746,1.6393,G2
-1644,PHP Integrated Development Environments (IDE),Integrated Development Environments (IDE),"below the size gates, growing fast",8,125.0000,1.6248,G1;G2
 675,Church Management,Church,"below the size gates, growing fast",34,64.4833,1.5909,G2
-484,Volunteer Management,Nonprofit,"below the size gates, growing fast",40,124.5536,1.5822,G2
 1011677,Data Security Posture Management (DSPM),Data Security,"below the size gates, growing fast",26,88.1075,1.5672,G2
 1203,Application Portfolio Management,IT Management,"below the size gates, growing fast",16,87.4834,1.5539,G2
 2060,Mobile Attribution,Marketing,"below the size gates, growing fast",19,64.5464,1.5458,G2
-1012535,Non-Human Identity Management (NHIM) Solutions,Artificial Intelligence,"below the size gates, growing fast",15,110.8681,1.5169,G2
 597,Underwriting & Rating,Insurance,"below the size gates, growing fast",14,95.2944,1.5166,G2
 1012998,Permit to Work (PTW),"Environmental, Quality and Safety Management","below the size gates, growing fast",10,52.9686,1.5157,G2
 2033,Procore App Marketplace Partners,Marketplace Apps,"below the size gates, growing fast",14,49.4307,1.5085,G2
-1011941,Low-Code Machine Learning Platforms,Artificial Intelligence,"below the size gates, growing fast",15,120.3534,1.5074,G2
+1011413,AI SOC Agents,System Security,"passes every gate, prior-window base too small to measure growth",23,117.3834,,
 1012040,AI Voice Dictation,Artificial Intelligence,"passes every gate, prior-window base too small to measure growth",13,170.9667,,
 1013792,AI Agent Observability,Monitoring,"passes every gate, prior-window base too small to measure growth",14,218.2597,,
 1014423,Online HR,HR,"passes every gate, prior-window base too small to measure growth",10,218.0778,,

@@ -1,5 +1,7 @@
 # Contract: signal output format (frozen)
 
+> **Pre-clock design document, kept as history.** The scope gates and signal definitions here are still used; the pillar scoring and weights were replaced by the learned ranking (`review/model_ranking.py`, see README).
+
 Every pillar agent writes exactly one file, `output/signals/<pillar>.csv`, in **long format**.
 The long format lets agents add signals without breaking anyone else's columns.
 

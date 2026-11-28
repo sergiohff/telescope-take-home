@@ -210,7 +210,9 @@ GREENFIELD_TERMS: tuple[str, ...] = (
 # Gates (TUNE values are set once by the supervisor after profiling) -------------------
 
 GATE_MIN_PRODUCTS = 10
-GATE_MIN_REVIEWS_LAST24 = 150  # TUNE: keep top ~60% of non-excluded markets, never < 100
+# Contract rule: keep the top ~60% of non-excluded markets by volume, never below 100. On the real
+# data 150 kept only 42% (817 of 1,946), so the rule lands on its floor (developer decision, 1:59).
+GATE_MIN_REVIEWS_LAST24 = 100
 GATE_MAX_SOLO_SHARE = 0.20
 GATE_MIN_B2B_VENDOR_SHARE = 0.60
 GATE_MIN_SOFTWARE_VENDOR_SHARE = 0.60
@@ -238,4 +240,8 @@ SHORTLIST_NEXT = 10
 # Shortlist markets within this many points of #15 (and challengers just below) form the
 # "bubble" band: their order flips under reasonable sensitivity variants.
 BUBBLE_POINTS = 1.0
+# "Who to call" match check: an early stage with this many staff is inconsistent (Pepper in AEO:
+# 868 people, Series A, last funded 2022), a sign the domain may map to the wrong company.
+MATCH_CHECK_MIN_HEADCOUNT = 500
+MATCH_CHECK_EARLY_STAGES: tuple[str, ...] = ("pre_seed", "angel", "seed", "series_a")
 ROBUST_TOP_N = 15

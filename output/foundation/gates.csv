@@ -1,0 +1,2395 @@
+market_id,market_name,parent_name,excluded_reason,n_products_last24,n_reviews_last24,coverage,gate_G1,gate_G2,gate_G3,gate_G4
+1009064,AI Legal Assistant,Legal,,53,215.0623,0.9811,pass,pass,pass,pass
+1009692,Large Language Model Operationalization (LLMOps),Generative AI,,69,434.4704,0.9420,pass,pass,pass,pass
+1010585,Answer Engine Optimization (AEO),Artificial Intelligence,,208,1357.8218,0.9760,pass,pass,pass,pass
+1375,Workload Automation,IT Management,,29,120.0484,1.0000,pass,pass,pass,pass
+1080,Threat Intelligence,System Security,,78,268.2692,1.0000,pass,pass,pass,pass
+1652,Insurance Analytics,Insurance,,11,172.0000,1.0000,pass,pass,pass,pass
+1012865,Agentic Analytics,Analytics Tools & Software,,26,345.7973,1.0000,pass,pass,pass,pass
+1012436,AI Security Solutions,Artificial Intelligence,,35,191.2674,0.9714,pass,pass,pass,pass
+1580,RFP,Procurement,,69,195.8879,1.0000,pass,pass,pass,pass
+2873,Contractor Payments,HR,,56,698.4712,1.0000,pass,pass,pass,pass
+1011644,AI Recruiting,Recruiting,,109,440.0505,0.9908,pass,pass,pass,pass
+1005889,AI Code Generation,Generative AI,,42,1219.4693,0.8571,pass,pass,pass,pass
+1010786,AI Coding Assistants,Generative AI,,41,922.5116,0.9024,pass,pass,pass,pass
+257,Identity and Access Management (IAM),Identity Management,,84,537.7612,0.9643,pass,pass,pass,pass
+1014089,AI Proposal Generator Tools ,Artificial Intelligence,,46,180.4394,1.0000,pass,pass,pass,pass
+90,Billing,Accounting & Finance,,205,839.1858,0.9561,pass,pass,pass,pass
+411,Master Data Management (MDM),IT Infrastructure,,45,158.9229,0.9778,pass,pass,pass,pass
+2387,Data Exchange Platforms,IT Infrastructure,,24,162.9680,0.8750,pass,pass,pass,pass
+1797,Managed Detection and Response (MDR),System Security,,58,195.7794,1.0000,pass,pass,pass,pass
+1014122,Enterprise AI Chatbots,Artificial Intelligence,,17,1338.2357,1.0000,pass,pass,pass,pass
+1082,Incident Response,System Security,,50,154.2634,1.0000,pass,pass,pass,pass
+1010619,AI IT Agents,AI Agents,,31,268.6164,1.0000,pass,pass,pass,pass
+1013461,Conversational Interface Agents,AI Agents,,31,535.0206,1.0000,pass,pass,pass,pass
+1200,Invoice Management,Accounting & Finance,,157,770.7982,0.9809,pass,pass,pass,pass
+1012469,AI Security Posture Management (AI-SPM) Tools,Artificial Intelligence,,26,110.0682,1.0000,pass,pass,pass,pass
+2437,AI Agents For Business Operations,AI Agents,,305,3512.9986,0.9770,pass,pass,pass,pass
+1011182,AI Orchestration,Artificial Intelligence,,66,459.0222,0.9545,pass,pass,pass,pass
+1563,Supply Chain Visibility,Supply Chain Management,,66,401.1543,0.9848,pass,pass,pass,pass
+1545,Subscription Billing,E-Commerce,,87,333.9729,0.9770,pass,pass,pass,pass
+1539,Revenue Management,Accounting & Finance,,37,209.3705,1.0000,pass,pass,pass,pass
+1159,Endpoint Detection & Response (EDR),Endpoint Protection,,60,202.3256,1.0000,pass,pass,pass,pass
+179,CRM,Sales Tools,,465,3484.3628,0.9527,pass,pass,pass,pass
+1252,Privileged Access Management (PAM),Identity Management,,68,352.7056,0.9706,pass,pass,pass,pass
+2355,Construction Project Management,Construction Management,,131,613.0387,0.9695,pass,pass,pass,pass
+1005856,AI Chatbots,Generative AI,,254,2246.0729,0.9488,pass,pass,pass,pass
+1005458,Document Management,Content Management,,131,586.2771,0.9618,pass,pass,pass,pass
+1012568,AI AppSec Assistants,Generative AI,,18,215.9215,0.9444,pass,pass,pass,pass
+1751,Quote-to-Cash,Quote Management,,42,148.9282,0.9762,pass,pass,pass,pass
+2118,Identity Verification,Data Privacy,,96,299.6547,0.9896,pass,pass,pass,pass
+1557,Fraud Detection,Web Security,,95,502.8339,0.9684,pass,pass,pass,pass
+1009691,AI Governance Tools,Artificial Intelligence,,55,209.2491,1.0000,pass,pass,pass,pass
+1118,Strategic Sourcing,Procurement,,56,146.6685,0.9821,pass,pass,pass,pass
+1012535,Non-Human Identity Management (NHIM) Solutions,Artificial Intelligence,,15,110.8681,1.0000,pass,pass,pass,pass
+1496,Supply Chain Planning,Supply Chain Management,,68,140.9040,0.9853,pass,pass,pass,pass
+1456,Cloud Workload Protection Platforms,Cloud Security,,45,118.8925,0.9556,pass,pass,pass,pass
+1010620,AI SDRs,AI Agents,,100,1025.0894,0.9800,pass,pass,pass,pass
+1081,Security Information and Event Management (SIEM),System Security,,59,189.9091,0.9831,pass,pass,pass,pass
+1011149,Prompt Management Tools,Artificial Intelligence,,11,196.8595,1.0000,pass,pass,pass,pass
+1004727,Cloud-Native Application Protection Platform (CNAPP),Cloud Security,,26,127.3317,1.0000,pass,pass,pass,pass
+2639,Secure Code Review,DevSecOps																											,,28,169.0875,0.9286,pass,pass,pass,pass
+1007938,Digital Risk Protection (DRP) Platforms,System Security,,43,144.6036,1.0000,pass,pass,pass,pass
+1896,Conversational Support,Customer Service,,134,846.0509,0.9776,pass,pass,pass,pass
+1123,Virtual Data Room (VDR),Content Management,,49,332.1453,0.9592,pass,pass,pass,pass
+1009956,AI Agent Builders,Agentic AI,,149,2529.6519,0.9597,pass,pass,pass,pass
+2488,Dark Web Monitoring,Web Security,,50,212.5081,1.0000,pass,pass,pass,pass
+2641,Revenue Operations & Intelligence (RO&I),Sales Tools,,82,690.6064,0.9756,pass,pass,pass,pass
+1138,Container Monitoring,Containerization,,38,139.2983,1.0000,pass,pass,pass,pass
+2173,Benefits Support,HR,,31,249.4359,1.0000,pass,pass,pass,pass
+1991,Interview Scheduling,Recruiting,,52,306.0960,1.0000,pass,pass,pass,pass
+1705,Click Fraud,Digital Advertising Tech,,30,225.2583,1.0000,pass,pass,pass,pass
+563,Peer Code Review,Source Code Management,,26,208.4313,0.9615,pass,pass,pass,pass
+162,Payroll,HR,,268,2236.4897,0.9701,pass,pass,pass,pass
+372,Transportation Management Systems (TMS),Distribution,,89,333.6809,0.9775,pass,pass,pass,pass
+1910,MLOps Platforms,Artificial Intelligence,,68,429.7106,0.9412,pass,pass,pass,pass
+1412,Data Preparation,IT Infrastructure,,45,276.8917,0.9778,pass,pass,pass,pass
+2501,Retail Intelligence,Retail,,48,132.5159,1.0000,pass,pass,pass,pass
+2178,"Security Orchestration, Automation, and Response (SOAR)",System Security,,35,243.3680,0.9429,pass,pass,pass,pass
+684,Machine Learning,Artificial Intelligence,,85,456.8599,0.8118,pass,pass,pass,pass
+1966,Legal Document Drafting,Legal,,47,178.8290,0.9574,pass,pass,pass,pass
+1661,Data Governance,IT Management,,95,270.1362,0.9789,pass,pass,pass,pass
+1520,Static Application Security Testing (SAST),DevSecOps																											,,41,119.4344,0.9512,pass,pass,pass,pass
+1423,Vulnerability Scanner,DevSecOps																											,,98,214.8172,1.0000,pass,pass,pass,pass
+1033,Sales Enablement,Sales Acceleration,,87,1132.8732,1.0000,pass,pass,pass,pass
+254,Single Sign-On (SSO),Identity Management,,62,338.0593,0.9839,pass,pass,pass,pass
+1400,Sales Engagement,Sales Acceleration,,177,2235.5474,0.9774,pass,pass,pass,pass
+1388,Cloud Cost Management,IT Management,,81,888.5048,0.9753,pass,pass,pass,pass
+1493,Unified Threat Management (UTM),Network Security,,18,111.8213,1.0000,pass,pass,pass,pass
+1013858,AI Sales Roleplay Tools,Sales Acceleration,,30,155.7900,1.0000,pass,pass,pass,pass
+789,Applicant Tracking Systems (ATS),Talent Acquisition Suites,,220,1961.4419,1.0000,pass,pass,pass,pass
+2041,Software Composition Analysis,DevSecOps																											,,34,115.3403,0.9706,pass,pass,pass,pass
+1003176,Identity Threat Detection and Response (ITDR),User Threat Prevention,,36,139.0912,1.0000,pass,pass,pass,pass
+1519,Penetration Testing,DevSecOps																											,,66,213.7406,0.9697,pass,pass,pass,pass
+1013295,AI SDK,Generative AI,,17,712.5836,0.7647,pass,pass,pass,pass
+1972,Contractor Management,HR,,58,556.4037,1.0000,pass,pass,pass,pass
+2388,Contract Analytics,Sales Tools,,37,188.5886,0.9730,pass,pass,pass,pass
+255,User Provisioning and Governance Tools,Identity Management,,70,337.5460,1.0000,pass,pass,pass,pass
+1228,Cryptocurrency Payment Gateways,Cryptocurrency,,29,148.9333,0.9655,pass,pass,pass,pass
+626,Sales Analytics,Sales Tools,,86,1434.2895,0.9651,pass,pass,pass,pass
+1712,Spend Management,Procurement,,94,780.5208,1.0000,pass,pass,pass,pass
+1662,Cloud Infrastructure Automation,CI/CD Tools,,40,227.9324,0.9500,pass,pass,pass,pass
+25,Field Service Management,Customer Service,,209,1187.2641,0.9617,pass,pass,pass,pass
+1012238,Semantic Layer Tools,Business Intelligence,,19,512.5231,1.0000,pass,pass,pass,pass
+1434,Global Payroll,HR,,54,1001.4285,1.0000,pass,pass,pass,pass
+1219,Environmental Health and Safety,"Environmental, Quality and Safety Management",,65,205.4937,0.9846,pass,pass,pass,pass
+1111,Retail POS,POS,,83,278.8293,0.9518,pass,pass,pass,pass
+1848,Zero Trust Networking,Zero Trust Architecture,,75,360.7413,1.0000,pass,pass,pass,pass
+1651,Patient Engagement,Patient Experience,,101,308.4595,0.9802,pass,pass,pass,pass
+65,Accounting,Accounting & Finance,,204,1517.0725,0.9657,pass,pass,pass,pass
+32,Enterprise Feedback Management,Customer Service,,100,492.5932,0.9600,pass,pass,pass,pass
+875,Business VPN,Network Security,,58,253.5111,0.9655,pass,pass,pass,pass
+1004760,Cloud Detection and Response (CDR),Cloud Security,,30,114.5571,1.0000,pass,pass,pass,pass
+1009923,Procurement Orchestration,Procurement,,38,130.1945,0.9737,pass,pass,pass,pass
+1594,Container Security,DevSecOps																											,,40,158.5953,0.9750,pass,pass,pass,pass
+2267,Passwordless Authentication,Identity Management,,41,171.7095,1.0000,pass,pass,pass,pass
+1328,Location Intelligence,Business Intelligence,,79,487.8933,0.9367,pass,pass,pass,pass
+2829,Inspection Management,"Environmental, Quality and Safety Management",,68,209.8149,0.9853,pass,pass,pass,pass
+1977,Biometric Authentication,Identity Management,,59,237.8437,0.9831,pass,pass,pass,pass
+1012766,Revenue AI Platforms,Sales Tools,,40,394.1044,0.9500,pass,pass,pass,pass
+1003077,Pay Equity,HR,,12,167.2930,1.0000,pass,pass,pass,pass
+2389,Contract Lifecycle Management (CLM),Sales Tools,,63,334.9887,0.9683,pass,pass,pass,pass
+499,Predictive Analytics,Analytics Tools & Software,,101,605.3753,0.9802,pass,pass,pass,pass
+791,Onboarding,Talent Acquisition Suites,,185,1505.2264,1.0000,pass,pass,pass,pass
+1406,Route Planning,Distribution,,65,212.3666,0.9385,pass,pass,pass,pass
+1360,AP Automation,Accounting & Finance,,138,902.4467,0.9928,pass,pass,pass,pass
+1007839,Financial Reconciliation,Accounting & Finance,,45,276.0995,1.0000,pass,pass,pass,pass
+29,Contact Center,Call & Contact Center,,156,1116.9462,0.9808,pass,pass,pass,pass
+303,Database Management Systems (DBMS),Database Software,,72,297.1063,0.9722,pass,pass,pass,pass
+593,Password Managers,Identity Management,,45,435.1445,1.0000,pass,pass,pass,pass
+2598,AWS Marketplace,Marketplace Apps,,229,981.3552,0.9782,pass,pass,pass,pass
+373,Fleet Management,Supply Chain & Logistics,,117,436.2065,0.9658,pass,pass,pass,pass
+536,Continuous Delivery,CI/CD Tools,,69,232.8803,0.9565,pass,pass,pass,pass
+1588,Data Loss Prevention (DLP),Data Security,,63,254.8137,1.0000,pass,pass,pass,pass
+634,ERP Systems,ERP,,180,786.8195,0.9722,pass,pass,pass,pass
+660,No-Code Development Platforms,Rapid Application Development (RAD),,131,823.6306,0.9924,pass,pass,pass,pass
+1383,Machine Learning Data Catalog,IT Infrastructure,,32,113.2719,0.9688,pass,pass,pass,pass
+269,Online Appointment Scheduling,Collaboration & Productivity,,134,842.0593,0.9552,pass,pass,pass,pass
+1186,Big Data Integration Platforms,Cloud Data Integration,,70,228.5911,0.9714,pass,pass,pass,pass
+1595,Absence Management,HR,,96,818.4487,0.9792,pass,pass,pass,pass
+245,Sales Performance Management,Sales Acceleration,,117,1586.8550,0.9829,pass,pass,pass,pass
+1391,IT Asset Management,IT Management,,110,942.1688,0.9909,pass,pass,pass,pass
+1655,File Reader,Collaboration & Productivity,,20,162.1667,0.9000,pass,pass,pass,pass
+1259,Career Management,Talent Management,,50,375.0121,1.0000,pass,pass,pass,pass
+2739,Software Design Platforms,Software Design,,15,190.8983,1.0000,pass,pass,pass,pass
+28,Survey,Collaboration & Productivity,,385,4286.7102,0.9610,pass,pass,pass,pass
+1004265,Sales Planning,Sales Acceleration,,31,296.3278,1.0000,pass,pass,pass,pass
+2593,Paid Search Intelligence,Digital Advertising Tech,,15,116.1081,1.0000,pass,pass,pass,pass
+2491,Lead-to-Account Matching and Routing,Sales Acceleration,,35,189.6721,1.0000,pass,pass,pass,pass
+1740,Candidate Relationship Management,Recruiting,,91,523.1791,0.9890,pass,pass,pass,pass
+1499,HR Service Delivery,HR,,32,322.4973,1.0000,pass,pass,pass,pass
+100,Enterprise Search Software,Analytics Tools & Software,,85,1155.7359,0.9765,pass,pass,pass,pass
+241,Core HR,HR,,297,2580.4755,0.9966,pass,pass,pass,pass
+1013627,AI Presentation Tools,Collaboration & Productivity,,26,624.4702,0.8846,pass,pass,pass,pass
+1005823,Customer Service Automation,Customer Service,,124,670.7390,0.9597,pass,pass,pass,pass
+1381,Time & Attendance,HR,,235,1863.5631,0.9872,pass,pass,pass,pass
+1597,Speech Analytics,Call & Contact Center,,81,420.7810,0.9753,pass,pass,pass,pass
+35,Call Center Infrastructure (CCI),Call & Contact Center,,130,690.2345,0.9923,pass,pass,pass,pass
+1011248,AI Note-Taking Software,Artificial Intelligence,,51,2978.5918,1.0000,pass,pass,pass,pass
+1003209,Active Metadata Management,IT Infrastructure,,35,113.5481,0.9429,pass,pass,pass,pass
+1189,Field Sales,Sales Tools,,50,389.2290,0.9800,pass,pass,pass,pass
+1005955,Employer of Record (EOR),HR,,52,948.9653,1.0000,pass,pass,pass,pass
+2127,Data Privacy Management,Data Privacy,,61,214.7395,0.9836,pass,pass,pass,pass
+363,Retail Management Software,Retail,,52,136.9461,0.9615,pass,pass,pass,pass
+2685,Earned Wage Access,HR,,25,237.8018,0.9600,pass,pass,pass,pass
+2738,Observability Software,Monitoring,,60,182.4687,0.9833,pass,pass,pass,pass
+136,Order Management,Accounting & Finance,,109,381.2222,0.9817,pass,pass,pass,pass
+311,Continuous Integration,CI/CD Tools,,54,160.9064,0.9630,pass,pass,pass,pass
+1083,Multi-Factor Authentication (MFA),Identity Management,,87,398.5186,0.9655,pass,pass,pass,pass
+569,Prototyping,Software Design,,23,280.3861,1.0000,pass,pass,pass,pass
+1909,Financial Audit,Accounting & Finance,,25,133.3538,1.0000,pass,pass,pass,pass
+1861,Cloud Compliance,Cloud Security,,80,681.2891,1.0000,pass,pass,pass,pass
+246,Expense Management,Travel & Expense,,192,2735.1227,0.9844,pass,pass,pass,pass
+1975,Payment Processing,Payment,,173,960.5275,0.9711,pass,pass,pass,pass
+369,Warehouse Management,Inventory Management,,117,330.0218,0.9744,pass,pass,pass,pass
+1010618,AI Customer Support Agents,AI Agents,,206,1795.2472,0.9806,pass,pass,pass,pass
+1120,Document Generation,Collaboration & Productivity,,112,860.2457,0.9554,pass,pass,pass,pass
+2827,Returns Management,Supply Chain & Logistics,,43,254.7464,1.0000,pass,pass,pass,pass
+1300,Manufacturing Execution System,Manufacturing,,62,255.9898,0.9839,pass,pass,pass,pass
+247,Time Tracking,HR,,278,1957.3467,0.9820,pass,pass,pass,pass
+487,Grant Management,Vertical Industry,,38,116.2488,1.0000,pass,pass,pass,pass
+378,Travel Management,Travel & Expense,,44,959.4100,1.0000,pass,pass,pass,pass
+58,Help Desk,Customer Service,,221,1321.8221,0.9729,pass,pass,pass,pass
+1407,Relocation Management,Talent Management,,10,117.8500,1.0000,pass,pass,pass,pass
+1634,Mobile E-Commerce,E-Commerce,,18,102.9619,0.9444,pass,pass,pass,pass
+263,Shopping Cart,E-Commerce,,42,173.9536,1.0000,pass,pass,pass,pass
+553,Mobile App Testing,Mobile Development,,28,132.1480,0.9286,pass,pass,pass,pass
+599,Insurance Agency Management Systems,Insurance,,27,1079.5667,0.9630,pass,pass,pass,pass
+1339,Hyperconverged Infrastructure (HCI) Solutions,IT Infrastructure,,13,290.8999,1.0000,pass,pass,pass,pass
+579,Photo Management,Photography,,39,257.8721,0.9744,pass,pass,pass,pass
+1009559,Zero Trust Platforms,Zero Trust,,19,118.4273,0.9474,pass,pass,pass,pass
+1833,Cloud Email Security,Email Security,,43,192.9796,1.0000,pass,pass,pass,pass
+1188,Loyalty Management,Demand Generation,,110,859.4486,0.9636,pass,pass,pass,pass
+1007772,Frontline Worker Communication Platforms,Internal Communications,,39,165.5907,1.0000,pass,pass,pass,pass
+63,Employee Monitoring,HR,,59,701.2129,0.9831,pass,pass,pass,pass
+2232,Client Portal,Content Management,,81,492.1043,0.9506,pass,pass,pass,pass
+2448,Extended Detection and Response (XDR) Platforms,Cloud Security,,53,229.8390,1.0000,pass,pass,pass,pass
+1857,HR Compliance,HR,,52,619.4765,1.0000,pass,pass,pass,pass
+549,Mobile Development Platforms,Mobile Development,,41,486.1739,0.9268,pass,pass,pass,pass
+1430,Cloud File Storage,IT Infrastructure,,44,154.9157,1.0000,pass,pass,pass,pass
+1013924,AI SRE Tools,DevOps,,19,180.7465,1.0000,pass,pass,pass,pass
+324,Course Authoring,Training eLearning,,104,563.4075,0.9519,pass,pass,pass,pass
+698,Job Search Sites,Recruiting,,91,985.0051,0.9780,pass,pass,pass,pass
+1251,Customer Identity and Access Management (CIAM),Identity Management,,31,201.3310,0.9677,pass,pass,pass,pass
+267,On-Premise Data Integration,Data Integration Tools,,50,146.1493,0.9800,pass,pass,pass,pass
+1246,Physical Security,Vertical Industry,,37,280.7944,1.0000,pass,pass,pass,pass
+47,HCM Software,HR,,104,868.9288,0.9712,pass,pass,pass,pass
+656,Inventory Control,Inventory Management,,161,518.1949,0.9689,pass,pass,pass,pass
+589,Compensation Management,Talent Management,,39,442.8832,1.0000,pass,pass,pass,pass
+1603,Cloud Infrastructure Monitoring,Monitoring,,65,242.8454,0.9538,pass,pass,pass,pass
+1533,Org Chart,HR,,45,462.0355,0.9778,pass,pass,pass,pass
+2056,Healthcare HR,Health Care Operations,,32,362.4050,1.0000,pass,pass,pass,pass
+2107,AIOps Platforms,IT Management,,45,232.9992,0.9778,pass,pass,pass,pass
+36,Marketing Automation,Marketing,,309,1669.7883,0.9709,pass,pass,pass,pass
+1253,Online Form Builder,Content Management,,182,1846.3607,0.9725,pass,pass,pass,pass
+19,Video Conferencing,Collaboration & Productivity,,184,5889.6034,0.9511,pass,pass,pass,pass
+590,Benefits Administration,HR,,88,976.5249,1.0000,pass,pass,pass,pass
+1171,Google Workspace Office Tools,Marketplace Apps,,32,188.3905,0.8125,pass,pass,pass,pass
+2699,Digital Sales Room,Sales Acceleration,,49,388.7684,0.9592,pass,pass,pass,pass
+1012832,AI Interview Agent,Recruiting,,41,311.9830,0.9756,pass,pass,pass,pass
+2347,Construction Data Analytics,Construction Management,,35,157.4781,0.9714,pass,pass,pass,pass
+1318,Learning Experience Platforms (LXP),Training eLearning,,73,247.4035,0.9589,pass,pass,pass,pass
+1771,UCaaS Platforms,Collaboration & Productivity,,87,829.1282,0.9655,pass,pass,pass,pass
+566,E-Merchandising,E-Commerce,,49,223.5588,1.0000,pass,pass,pass,pass
+39,Email Marketing,Marketing,,264,2559.5320,0.9735,pass,pass,pass,pass
+2875,Business Scheduling,Collaboration & Productivity,,74,1332.2182,0.9730,pass,pass,pass,pass
+1622,Java Integrated Development Environments (IDE),Integrated Development Environments (IDE),,27,586.8834,0.9630,pass,pass,pass,pass
+565,Corporate Learning Management Systems,Training eLearning,,189,1096.6804,0.9841,pass,pass,pass,pass
+1386,Auto Dialer,Sales Tools,,97,763.2293,0.9897,pass,pass,pass,pass
+622,Embedded Business Intelligence,Business Intelligence,,74,605.5745,0.9595,pass,pass,pass,pass
+95,Payment Gateways,Payment,,80,353.7928,0.9625,pass,pass,pass,pass
+1006516,Workforce Planning,HR,,26,412.4036,1.0000,pass,pass,pass,pass
+2050,Customer Revenue Optimization,Sales Tools,,42,221.3253,0.9762,pass,pass,pass,pass
+1161,Endpoint Management,Endpoint Protection,,63,576.5812,1.0000,pass,pass,pass,pass
+161,Mobile Device Management (MDM),IT Management,,62,733.7311,0.9839,pass,pass,pass,pass
+679,Trucking,Transportation,,31,185.3833,0.9677,pass,pass,pass,pass
+1010753,AI Voice Assistants,Artificial Intelligence,,142,1550.5842,0.9366,pass,pass,pass,pass
+1009163,Merchant of Record,E-Commerce,,17,342.0447,1.0000,pass,pass,pass,pass
+1107,Spa and Salon Management,Vertical Industry,,41,226.3870,0.9268,pass,pass,pass,pass
+271,Email Tracking,Sales Acceleration,,106,1957.1500,0.9717,pass,pass,pass,pass
+2350,Jobsite Management,Construction Management,,68,272.8928,0.9853,pass,pass,pass,pass
+362,GIS,CAD & PLM,,81,357.3125,0.9012,pass,pass,pass,pass
+1989,Contact Center Quality Assurance,Call & Contact Center,,93,736.1411,1.0000,pass,pass,pass,pass
+2249,Harassment Prevention Training,Training eLearning,,14,303.7539,1.0000,pass,pass,pass,pass
+348,PR Analytics,Public Relations (PR),,32,106.2405,1.0000,pass,pass,pass,pass
+1356,HR Case Management,HR,,17,168.9000,1.0000,pass,pass,pass,pass
+1117,Risk-Based Authentication (RBA),Identity Management,,37,118.9758,1.0000,pass,pass,pass,pass
+1886,Customer Communications Management,Customer Service,,118,992.4106,0.9407,pass,pass,pass,pass
+1129,Employee Scheduling,HR,,110,849.4760,0.9818,pass,pass,pass,pass
+618,Content Analytics,Content Marketing,,64,348.7482,0.9688,pass,pass,pass,pass
+2394,Data Fabric,IT Infrastructure,,26,120.7804,1.0000,pass,pass,pass,pass
+312,Configuration Management,CI/CD Tools,,48,408.9121,0.9375,pass,pass,pass,pass
+368,E-commerce Fraud Protection,E-Commerce,,72,369.2340,0.9861,pass,pass,pass,pass
+1160,Antivirus,Endpoint Protection,,51,199.3670,1.0000,pass,pass,pass,pass
+1010121,Secure Enterprise Browser,Web Security,,22,162.4667,0.9091,pass,pass,pass,pass
+50,Performance Management,Talent Management,,206,1991.2075,1.0000,pass,pass,pass,pass
+2047,Breach and Attack Simulation (BAS),System Security,,20,111.8282,0.9500,pass,pass,pass,pass
+1697,Product Data Management (PDM),CAD & PLM,,35,408.7104,1.0000,pass,pass,pass,pass
+1537,Credit and Collections,Accounting & Finance,,50,204.2849,0.9600,pass,pass,pass,pass
+1044,Mobile Forms Automation,Content Management,,40,120.4734,1.0000,pass,pass,pass,pass
+901,Simulation & CAE,CAD & PLM,,63,567.7292,0.9841,pass,pass,pass,pass
+234,Social Media Management,Social Media Marketing,,254,2021.3408,0.9331,pass,pass,pass,pass
+358,Visitor Management,Office Management Software,,67,443.5669,0.9851,pass,pass,pass,pass
+1596,Job Description Management,Recruiting,,24,296.1931,1.0000,pass,pass,pass,pass
+534,Mobile App Analytics,Mobile Analytics,,52,460.5198,0.9615,pass,pass,pass,pass
+1128,HR Analytics,HR,,100,1507.5749,1.0000,pass,pass,pass,pass
+1313,Training Management Systems,Training eLearning,,87,421.9789,0.9885,pass,pass,pass,pass
+1522,Web Application Firewall (WAF),DevSecOps																											,,29,229.8184,0.9310,pass,pass,pass,pass
+1008799,Cloud PBX Platforms,Collaboration & Productivity,,60,586.6088,1.0000,pass,pass,pass,pass
+1086,Secure Email Gateway,Email Security,,26,119.6742,1.0000,pass,pass,pass,pass
+1717,Remote Monitoring & Management (RMM),IT Management,,37,384.0892,0.9730,pass,pass,pass,pass
+628,Outbound Call Tracking,Sales Acceleration,,112,2487.3498,0.9821,pass,pass,pass,pass
+1003935,Desk Booking,Office Management Software,,54,351.4094,0.9630,pass,pass,pass,pass
+77,Data Warehouse,IT Infrastructure,,38,200.4445,0.9474,pass,pass,pass,pass
+96,Review Management,E-Commerce,,85,527.5851,0.9647,pass,pass,pass,pass
+1467,Endpoint Protection Platforms,Endpoint Protection,,42,287.6320,0.9762,pass,pass,pass,pass
+1951,Microsoft 365 Management Tools,IT Management,,26,134.2563,0.9615,pass,pass,pass,pass
+1706,File Converter,Collaboration & Productivity,,153,866.4709,0.9608,pass,pass,pass,pass
+1631,Asset Tracking,Asset Management,,80,698.2463,0.9500,pass,pass,pass,pass
+213,Social Media Listening Tools,Social Media Marketing,,89,623.1998,0.9888,pass,pass,pass,pass
+1482,IT Service Management (ITSM) Tools,IT Management,,81,827.0664,0.9630,pass,pass,pass,pass
+2382,Proofreading,Artificial Intelligence,,24,810.5170,0.9583,pass,pass,pass,pass
+2498,Predictive Maintenance,Asset Management,,49,197.0690,0.9592,pass,pass,pass,pass
+1741,Succession Planning,Talent Management,,23,253.0163,1.0000,pass,pass,pass,pass
+1371,Computer-Aided Manufacturing (CAM),CAD & PLM,,12,171.9958,1.0000,pass,pass,pass,pass
+480,Low-Code Development Platforms,Rapid Application Development (RAD),,62,824.0259,0.9839,pass,pass,pass,pass
+152,E-Signature,Sales Tools,,175,2004.4199,0.9486,pass,pass,pass,pass
+82,Service Desk,IT Management,,65,599.8647,1.0000,pass,pass,pass,pass
+406,Voice Recognition,Deep Learning,,45,432.5932,0.9333,pass,pass,pass,pass
+34,E-Commerce Platforms,E-Commerce,,200,1263.3436,0.9650,pass,pass,pass,pass
+330,School Management,Education,,63,178.4000,0.9841,pass,pass,pass,pass
+237,Document Creation,Collaboration & Productivity,,136,1653.0239,0.9632,pass,pass,pass,pass
+1071,Product Management,Development,,72,1235.9107,0.9861,pass,pass,pass,pass
+147,Calendar,Collaboration & Productivity,,57,1251.3937,0.9825,pass,pass,pass,pass
+1007376,Embedded Payments,Payment,,29,116.0087,0.9655,pass,pass,pass,pass
+1011743,Secure Service Edge (SSE) Solutions,Cloud Security,,22,105.6797,1.0000,pass,pass,pass,pass
+2449,DevOps Platforms,DevOps,,43,337.8504,0.9535,pass,pass,pass,pass
+2645,Client Onboarding,Customer Service,,48,254.8171,0.9792,pass,pass,pass,pass
+1660,PDF Editor,Collaboration & Productivity,,99,1092.9043,0.9899,pass,pass,pass,pass
+1121,Sustainability Management,Vertical Industry,,56,354.8618,1.0000,pass,pass,pass,pass
+1040,Incident Management,IT Management,,67,777.0656,1.0000,pass,pass,pass,pass
+301,Relational Databases,Database Software,,52,511.0262,0.9231,pass,pass,pass,pass
+225,Transactional Email,Marketing,,74,356.8860,0.9595,pass,pass,pass,pass
+1617,HIPAA Compliant Messaging,Health Care,,57,219.9305,1.0000,pass,pass,pass,pass
+2507,401(k),HR,,12,143.5000,1.0000,pass,pass,pass,pass
+1953,Unified Endpoint Management (UEM),IT Management,,44,535.4161,1.0000,pass,pass,pass,pass
+335,Real Estate Activities Management,Real Estate,,45,239.5666,0.9556,pass,pass,pass,pass
+2254,Visual Collaboration Platforms,Team Collaboration,,28,259.8028,1.0000,pass,pass,pass,pass
+1589,Project Cost Management,"Project, Portfolio & Program Management",,47,336.5616,1.0000,pass,pass,pass,pass
+663,Enterprise Asset Management (EAM),Asset Management,,63,346.6239,1.0000,pass,pass,pass,pass
+1329,Tag Management Systems,Marketing,,21,103.0884,0.9524,pass,pass,pass,pass
+1947,Test Management,Development,,65,481.1123,1.0000,pass,pass,pass,pass
+1085,Secure Web Gateways,Web Security,,36,169.1346,1.0000,pass,pass,pass,pass
+485,Nonprofit Accounting,Nonprofit,,28,323.2281,1.0000,pass,pass,pass,pass
+2450,Genesys AppFoundry Marketplace,Marketplace Apps,,34,188.5929,0.9412,pass,pass,pass,pass
+1601,Virtual Workspaces,Team Collaboration,,31,626.0917,1.0000,pass,pass,pass,pass
+2374,Plagiarism Checker,Collaboration & Productivity,,40,853.9993,0.9500,pass,pass,pass,pass
+1592,Accounting Practice Management,Accounting & Finance,,51,445.8284,0.9804,pass,pass,pass,pass
+2509,Roofing,Construction,,25,261.7083,1.0000,pass,pass,pass,pass
+236,Cloud Content Collaboration,Content Management,,171,3466.8532,0.9532,pass,pass,pass,pass
+555,Communication Platform as a Service (CPaaS),Development,,70,653.5348,0.9857,pass,pass,pass,pass
+1415,Virtual Classroom,Education,,39,358.1131,0.9487,pass,pass,pass,pass
+1003770,Engineering Document Management,CAD & PLM,,18,342.0969,1.0000,pass,pass,pass,pass
+1011710,AI Agents for HR,AI Agents,,37,661.9027,1.0000,pass,pass,pass,pass
+2061,Objectives and Key Results (OKR),Collaboration & Productivity,,80,681.2937,1.0000,pass,pass,pass,pass
+2174,Business Instant Messaging,Internal Communications,,105,3371.2645,0.9619,pass,pass,pass,pass
+1698,Workflow Management,Process Automation,,165,1619.0486,0.9818,pass,pass,pass,pass
+1859,Cloud Data Security,Cloud Security,,50,242.2517,0.9800,pass,pass,pass,pass
+2129,Fleet Maintenance,Distribution,,43,271.7904,0.9767,pass,pass,pass,pass
+352,Legal Case Management,Legal,,56,247.8364,0.9821,pass,pass,pass,pass
+415,Travel Agency,Travel Arrangement,,34,121.0000,0.9118,pass,pass,pass,pass
+1529,Contact Center Knowledge Base,Call & Contact Center,,53,599.1243,0.9811,pass,pass,pass,pass
+1665,C/C++ Integrated Development Environments (IDE),Integrated Development Environments (IDE),,16,229.4985,0.9375,pass,pass,pass,pass
+1249,Corporate Wellness,HR,,65,1960.9567,1.0000,pass,pass,pass,pass
+2732,Application Development Platforms,Application Development,,74,728.6197,0.9459,pass,pass,pass,pass
+54,Contact Center Workforce,Call & Contact Center,,55,404.1840,1.0000,pass,pass,pass,pass
+1256,Enterprise Legal Management (ELM),Legal,,18,140.5084,1.0000,pass,pass,pass,pass
+2740,Recruitment Platforms,Talent Acquisition Suites,,92,821.2534,1.0000,pass,pass,pass,pass
+1543,Creative Management Platforms,Digital Advertising Tech,,57,534.6426,0.9474,pass,pass,pass,pass
+1345,Food Delivery,On-Demand Delivery,,43,123.6167,0.9302,pass,pass,pass,pass
+2189,Consent Management Platform (CMP),Data Privacy,,60,578.4496,1.0000,pass,pass,pass,pass
+1005558,Vector Database,Database Software,,24,108.7555,1.0000,pass,pass,pass,pass
+690,Image Recognition,Deep Learning,,48,299.5595,0.8542,pass,pass,pass,pass
+2364,File Transfer Protocol (FTP),Data Integration Tools,,39,160.9083,1.0000,pass,pass,pass,pass
+292,Building Design and Building Information Modeling (BIM),CAD,,41,282.7511,1.0000,pass,pass,pass,pass
+1191,Local SEO,Local Marketing,,75,447.0728,0.9600,pass,pass,pass,pass
+1392,Email Deliverability,Marketing,,117,2309.2948,0.9744,pass,pass,pass,pass
+2234,Fleet Tracking,Distribution,,69,416.4831,0.9855,pass,pass,pass,pass
+2250,Unified Workspaces,Collaboration & Productivity,,29,730.3096,1.0000,pass,pass,pass,pass
+2113,Omnichannel Commerce,Commerce,,67,296.9288,1.0000,pass,pass,pass,pass
+14,Project Management,"Project, Portfolio & Program Management",,292,2323.2685,0.9760,pass,pass,pass,pass
+184,Product Lifecycle Management (PLM),CAD & PLM,,27,476.6315,1.0000,pass,pass,pass,pass
+646,Task Management,"Project, Portfolio & Program Management",,165,1458.4992,0.9879,pass,pass,pass,pass
+1585,Bot Detection and Mitigation,Web Security,,36,448.5993,0.9444,pass,pass,pass,pass
+1013361,AI Gateways,Artificial Intelligence,,19,151.9453,1.0000,pass,pass,pass,pass
+1613,Requirements Management,Development,,24,264.2000,1.0000,pass,pass,pass,pass
+889,API Marketplace,Development,,23,317.2305,0.9565,pass,pass,pass,pass
+1013130,Restaurant Marketing Tools,Restaurant,,17,212.0333,0.9412,pass,pass,pass,pass
+1473,Community Association Management,Real Estate,,40,445.8095,0.9750,pass,pass,pass,pass
+2393,Healthcare Learning Management Systems (LMS),Health Care,,47,183.2268,0.9787,pass,pass,pass,pass
+1376,DMARC,Confidentiality,,28,991.4341,1.0000,pass,pass,pass,pass
+2751,Design Systems,Content Management,,16,216.6959,1.0000,pass,pass,pass,pass
+483,Donor Management,Nonprofit,,72,916.1942,0.9722,pass,pass,pass,pass
+1987,Technology Review Platforms,Marketing,,17,100.2652,0.9412,pass,pass,pass,pass
+310,Build Automation,CI/CD Tools,,36,188.2946,0.8056,pass,pass,pass,pass
+2231,Marketing Calendar,Marketing,,30,309.1348,1.0000,pass,pass,pass,pass
+1658,Collaborative Whiteboard,Team Collaboration,,48,670.1805,0.9583,pass,pass,pass,pass
+1011974,RCS Business Messaging,Marketing,,36,332.9832,1.0000,pass,pass,pass,pass
+2833,360 Feedback Software,Talent Management,,44,922.1493,1.0000,pass,pass,pass,pass
+1008699,Compensation Planning,HR,,46,405.6591,1.0000,pass,pass,pass,pass
+291,General-Purpose CAD,CAD,,47,315.3903,1.0000,pass,pass,pass,pass
+495,Lead Scoring,Lead Generation,,55,550.3479,1.0000,pass,pass,pass,pass
+7,Marketing Resource Management,Marketing,,39,241.9827,1.0000,pass,pass,pass,pass
+1610,Workplace Innovation Platforms,Rapid Application Development (RAD),,24,106.7289,1.0000,pass,pass,pass,pass
+1003803,Data Clean Room,Data Privacy,,13,139.5500,0.8462,pass,pass,pass,pass
+171,Workforce Management,HR,,174,1883.9163,0.9713,pass,pass,pass,pass
+2270,Natural Language Understanding (NLU),Natural Language Processing (NLP),,18,226.7890,0.7778,pass,pass,pass,pass
+568,Wireframing,Software Design,,26,322.4123,0.9615,pass,pass,pass,pass
+1005392,Hybrid Enablement,Office Management Software,,28,106.7282,1.0000,pass,pass,pass,pass
+1431,Project and Portfolio Management,"Project, Portfolio & Program Management",,70,520.8902,0.9857,pass,pass,pass,pass
+2226,Appointment Reminder,Customer Service,,40,206.4938,1.0000,pass,pass,pass,pass
+1207,Remote Support,IT Infrastructure,,66,757.9684,1.0000,pass,pass,pass,pass
+2360,Work Management,"Project, Portfolio & Program Management",,124,1286.0164,0.9758,pass,pass,pass,pass
+1008334,Legal Document Management,Legal,,27,118.9409,1.0000,pass,pass,pass,pass
+338,Lease Administration,Real Estate,,47,334.7881,1.0000,pass,pass,pass,pass
+1560,Content Distribution,Content Marketing,,46,143.5090,1.0000,pass,pass,pass,pass
+2181,Employee Communications,Internal Communications,,54,1814.6451,1.0000,pass,pass,pass,pass
+574,Desktop Publishing,Graphic Design,,37,509.9228,1.0000,pass,pass,pass,pass
+573,Vector Graphics,Graphic Design,,52,917.6167,0.9423,pass,pass,pass,pass
+1593,Microlearning Platforms,Training eLearning,,62,737.5206,0.9516,pass,pass,pass,pass
+2741,Digital Customer Service Platforms,Customer Service,,89,688.9299,0.9326,pass,pass,pass,pass
+1559,Content Experience Platforms,Content Marketing,,58,860.7883,0.9828,pass,pass,pass,pass
+1348,eLearning Content,Training eLearning,,101,744.9011,0.9505,pass,pass,pass,pass
+1005326,Channel Incentives Management (CIM) ,Partnerships Management,,17,253.0337,1.0000,pass,pass,pass,pass
+1627,Email Encryption,Email Security,,28,113.8912,1.0000,pass,pass,pass,pass
+482,Nonprofit CRM,Nonprofit,,64,903.0544,1.0000,pass,pass,pass,pass
+1368,Display Ad Design,Design,,43,468.8700,0.9302,pass,pass,pass,pass
+315,Bug Tracking,DevOps,,78,1079.6119,0.9615,pass,pass,pass,pass
+1011941,Low-Code Machine Learning Platforms,Artificial Intelligence,,15,120.3534,0.8667,pass,pass,pass,pass
+316,Text Editor,Editor,,20,688.0000,0.9500,pass,pass,pass,pass
+1424,Patch Management,Vulnerability Management,,55,545.0800,1.0000,pass,pass,pass,pass
+2059,Digital Forensics,System Security,,20,230.8748,0.9500,pass,pass,pass,pass
+899,Background Check,Pre-Employment Screening,,59,525.9744,0.9831,pass,pass,pass,pass
+1733,Electronic Data Capture (EDC),Clinical Research,,22,324.2500,0.9545,pass,pass,pass,pass
+1854,Screen Sharing,Team Collaboration,,43,986.1022,0.9767,pass,pass,pass,pass
+1261,Digital Governance,IT Management,,25,179.7149,1.0000,pass,pass,pass,pass
+648,Enterprise IT Management,IT Management,,62,590.5642,1.0000,pass,pass,pass,pass
+1009824,Strategic Portfolio Management,"Project, Portfolio & Program Management",,31,139.9436,1.0000,pass,pass,pass,pass
+1604,Telemedicine,Health Care,,51,203.8918,1.0000,pass,pass,pass,pass
+1008534,Cloud Application Hosting,Hosting,,22,280.2428,0.9545,pass,pass,pass,pass
+1116,Audio Conferencing,Collaboration & Productivity,,19,516.0268,1.0000,pass,pass,pass,pass
+1892,Complaint Management,Customer Service,,30,545.7281,0.9667,pass,pass,pass,pass
+1902,Resource Management,"Project, Portfolio & Program Management",,68,548.5476,0.9706,pass,pass,pass,pass
+2694,Digital Accessibility Tools,Web Accessibility,,28,117.0867,1.0000,pass,pass,pass,pass
+890,Remote Desktop,IT Infrastructure,,60,485.0150,0.9667,pass,pass,pass,pass
+364,Professional Association Management,Association Management,,51,163.2562,1.0000,pass,pass,pass,pass
+398,Fundraising,Nonprofit,,106,1069.6528,0.9906,pass,pass,pass,pass
+128,Network Monitoring,Monitoring,,61,449.6558,0.9836,pass,pass,pass,pass
+1023,API Management,Development,,64,483.4412,0.9219,pass,pass,pass,pass
+1010551,IT Documentation,Knowledge Management,,16,356.1571,0.9375,pass,pass,pass,pass
+1008700,Markup Software,Content Management,,16,103.7698,1.0000,pass,pass,pass,pass
+1963,Mind Mapping,Collaboration & Productivity,,45,430.7964,0.9778,pass,pass,pass,pass
+1008136,Employee Experience,Talent Management,,51,2841.2030,0.9804,pass,pass,pass,pass
+1672,Email Archiving,Data Recovery,,19,259.9476,1.0000,pass,pass,pass,pass
+484,Volunteer Management,Nonprofit,,40,124.5536,0.9750,pass,pass,pass,pass
+1015385,Commercial Real Estate Property Management ,Property Management ,,16,176.4048,1.0000,pass,pass,pass,pass
+1126,Email Signature,Marketing,,43,1379.2252,0.9535,pass,pass,pass,pass
+1005922,Brand Asset Management,Content Management,,39,307.9836,0.9744,pass,pass,pass,pass
+1180,Google Workspace for Sales,Marketplace Apps,,19,355.8308,1.0000,pass,pass,pass,pass
+353,Legal Billing,Legal,,37,184.6539,1.0000,pass,pass,pass,pass
+1011281,Autonomous Endpoint Management (AEM),Endpoint Protection,,13,329.4925,1.0000,pass,pass,pass,pass
+2635,PC Backup,Backup,,18,243.7603,1.0000,pass,pass,pass,pass
+1515,SaaS Backup,Backup,,54,613.4460,0.9815,pass,pass,pass,pass
+1518,Online Backup,Backup,,60,562.3303,0.9833,pass,pass,pass,pass
+1005159,Shared Hosting,Web Hosting,,67,221.8028,0.9701,pass,pass,pass,pass
+1005160,Dedicated Hosting,Web Hosting,,74,182.4930,0.9865,pass,pass,pass,pass
+10,Customer Self-Service,Customer Service,,238,1319.1358,0.9664,pass,pass,pass,pass
+1000,Other Infor Resellers,Infor Channel Partners,other,1,0.1538,1.0000,,,,
+1001,Infor VISUAL Resellers,Infor ERP Resellers,services,0,0.0000,0.0000,,,,
+1002,Infor Distribution FACTS Resellers,Infor ERP Resellers,services,1,0.1538,1.0000,,,,
+1002879,Legal Transaction Management,Legal,,8,22.8810,1.0000,fail,fail,pass,pass
+1002880,NFT Platforms,Blockchain,,2,1.1923,1.0000,fail,fail,pass,fail
+1002912,Video Communications,Collaboration & Productivity,,53,560.5149,0.9811,pass,pass,fail,pass
+1002945,Social Commerce Platforms,E-Commerce,,45,129.9435,0.9778,pass,pass,pass,pass
+1002978,Loan Pricing,Loan,services,1,0.5000,1.0000,,,,
+1003,Infor Distribution SX.e Resellers,Infor ERP Resellers,services,1,0.1538,1.0000,,,,
+1003011,Wide Column Database,NoSQL Databases,,6,12.9167,0.6667,fail,fail,pass,pass
+1003044,Medical Spa,Specialty Practice Management,,23,166.8918,0.9565,pass,pass,pass,pass
+1003047,Salesforce Consulting Services,Ecosystem Service Providers,services,93,374.7025,1.0000,,,,
+1003110,Patent Research,Legal,,12,50.5833,1.0000,pass,fail,pass,fail
+1003143,Box Office,Event Management,,22,114.8256,0.8636,pass,pass,pass,pass
+1003210,IP Address Intelligence,Development,,19,96.5833,0.9474,pass,fail,pass,pass
+1003275,SAP Consulting Services,Ecosystem Service Providers,services,35,57.4572,0.9714,,,,
+1003308,Brand Intelligence,Marketing,,60,344.9604,1.0000,pass,pass,pass,fail
+1003341,Reverse ETL,Cloud Data Integration,,31,114.1199,1.0000,pass,pass,pass,fail
+1003374,Penetration Testing Services,Security and Privacy Services,services,43,207.4520,0.9767,,,,
+1003407,Data Labeling Services,Solution Consulting,services,9,21.7167,1.0000,,,,
+1003440,Web Data Providers,IT Infrastructure,,30,437.0499,1.0000,pass,pass,fail,pass
+1003473,Secure Access Service Edge (SASE) Platforms,Cloud Security,,18,85.9797,1.0000,pass,fail,pass,pass
+1003506,WordPress Site Management Service,Creative Services,services,9,17.8000,1.0000,,,,
+1003539,Proactive Customer Retention,Customer Service,,34,74.2848,1.0000,pass,fail,pass,fail
+1003572,HubSpot Consulting Services,Ecosystem Service Providers,services,91,282.4525,0.9890,,,,
+1003605,Database DevOps Software,DevOps,,13,38.5091,0.9231,pass,fail,pass,pass
+1003671,Athlete Management,Sports,,3,4.0000,1.0000,fail,fail,pass,fail
+1003704,Java Development Kit (JDK) Distributions,Application Development,,4,41.5000,1.0000,fail,fail,pass,pass
+1003836,Heavy-Duty Repair,Transportation,,11,43.5833,1.0000,pass,fail,fail,pass
+1003869,Studio Management,Fitness,,54,211.1453,0.9444,pass,pass,fail,pass
+1003902,Anaplan Partners,Professional Services,services,11,6.2168,1.0000,,,,
+1003968,Data Observability,IT Management,,38,64.9848,1.0000,pass,fail,pass,pass
+1004,Infor XA Resellers,Infor ERP Resellers,services,0,0.0000,0.0000,,,,
+1004001,Blockchain Developers,Development Services,services,27,34.0640,0.8889,,,,
+1004034,Medical Lab,Health Care,,10,17.7500,1.0000,pass,fail,pass,pass
+1004100,Unified APIs,Development,,45,357.6230,0.9778,pass,pass,pass,pass
+1004133,Google Consulting Services,Ecosystem Service Providers,services,42,35.0382,0.9524,,,,
+1004166,Multilingual Customer Support,Customer Service,,24,53.6989,0.9583,pass,fail,pass,pass
+1004199,Live Commerce,E-Commerce,,54,121.4873,0.9630,pass,pass,pass,pass
+1004232,API Platforms,Development,,22,188.0119,0.9545,pass,pass,pass,pass
+1004298,DDI Management Platform,IT Infrastructure,,4,10.5385,1.0000,fail,fail,pass,pass
+1004331,Repair Shop,Vertical Industry,,12,38.0667,0.7500,pass,fail,pass,pass
+1004364,Service Virtualization,Development,,10,100.1917,1.0000,pass,pass,pass,pass
+1004397,Location Platform,Development,,5,13.1833,0.8000,fail,fail,fail,pass
+1004430,Shipping Insurance,Inventory Management,,12,87.4917,1.0000,pass,fail,pass,pass
+1004463,"Environmental, Social, and Governance (ESG) Reporting","Governance, Risk & Compliance",,75,307.2363,0.9867,pass,pass,pass,pass
+1004496,Adobe Consulting Services,Ecosystem Service Providers,services,30,30.8999,0.9667,,,,
+1004529,Recurring Revenue Finance,Accounting & Finance,,5,15.9000,1.0000,fail,fail,pass,pass
+1004562,Load Board,Distribution,,7,33.6667,1.0000,fail,fail,pass,fail
+1004595,Workday Consulting Services,Ecosystem Service Providers,services,8,4.3678,1.0000,,,,
+1004661,Multi-Location Marketing Platforms,Marketing,,30,200.6266,1.0000,pass,pass,pass,pass
+1004694,Title Production,Real Estate,,2,69.5000,1.0000,fail,fail,pass,pass
+1004793,Other Religious Institutions,Church,other,3,2.5000,1.0000,,,,
+1004826,Church Website Builder,Church,,2,4.5000,1.0000,fail,fail,pass,pass
+1004860,Data as a Service (DaaS),IT Management,,22,67.6881,0.9091,pass,fail,pass,pass
+1004893,Pet Grooming,Pet Care,,7,7.6667,1.0000,fail,fail,fail,pass
+1004926,Demo Automation,PreSales,,39,952.5910,1.0000,pass,pass,pass,pass
+1004927,PreSales Management,PreSales,,5,33.0000,1.0000,fail,fail,pass,pass
+1004960,Online Newsroom,Public Relations (PR),,13,128.2643,1.0000,pass,pass,fail,pass
+1004993,Auto Scaling,IT Management,,9,86.2500,0.7778,fail,fail,pass,pass
+1005026,Email Backup,Backup,,9,21.7381,1.0000,fail,fail,pass,pass
+1005059,Logistics Intelligence,Supply Chain & Logistics,,19,59.6881,1.0000,pass,fail,pass,fail
+1005092,Tax Credit Providers,Business Finance,services,12,87.1367,1.0000,,,,
+1005093,Digital Business Card,Office Management Software,,43,508.7838,0.9302,pass,pass,fail,fail
+1005126,Newsroom Management Systems ,Vertical Industry,,2,2.0000,1.0000,fail,fail,pass,pass
+1005193,Electronic Trial Master File (eTMF),Clinical Research,,14,84.6417,0.9286,pass,fail,pass,pass
+1005226,Colocation Hosting,Web Hosting,,11,20.9278,1.0000,pass,fail,fail,pass
+1005227,Reseller Hosting,Web Hosting,,56,116.2750,0.9464,pass,pass,pass,pass
+1005260,Infrastructure Asset Management,Asset Management,,11,56.7746,1.0000,pass,fail,pass,pass
+1005293,E-Signature APIs,Development,,26,395.2131,1.0000,pass,pass,pass,pass
+1005359,Regulatory Information Management (RIM) Systems,Life Sciences,,12,87.8143,0.9167,pass,fail,pass,pass
+1005425,Wireless Expense Management (WEM),IT Management,,6,16.4149,1.0000,fail,fail,pass,pass
+1005459,API Documentation Management,Development,,23,118.3756,1.0000,pass,pass,pass,pass
+1005525,WordPress Hosting,Web Hosting,,103,681.1824,0.9515,pass,pass,pass,pass
+1005624,SaaS Security Posture Management (SSPM) Solutions,Cloud Security,,19,50.8595,1.0000,pass,fail,pass,pass
+1005690,Employee Perks,HR,,26,1231.1977,1.0000,pass,pass,pass,pass
+1005691,Brand Advocacy Services,Marketing Services,services,3,9.2857,1.0000,,,,
+1005724,API Generation,Development,,8,21.0673,1.0000,fail,fail,pass,pass
+1005757,IBM Consulting Services,Ecosystem Service Providers,services,19,13.2054,1.0000,,,,
+1005790,Global Employment Platforms (GEP),HR,,33,507.8603,1.0000,pass,pass,pass,pass
+1005988,ServiceNow Consulting Services,Ecosystem Service Providers,services,26,18.3776,1.0000,,,,
+1006,Oracle Cloud Application Resellers,Oracle Channel Partners,services,5,2.3230,1.0000,,,,
+1006021,Hire Train Deploy Services,Staffing Services,services,0,0.0000,0.0000,,,,
+1006054,Real-time Analytic Database,Database Software,,9,9.3064,1.0000,fail,fail,pass,pass
+1006087,Emergency Management,Public Safety,,14,26.4000,1.0000,pass,fail,pass,pass
+1006153,Banking as a Service (BaaS),Financial Services,services,12,8.5873,1.0000,,,,
+1006186,Software Supply Chain Security Tools,Development,,22,47.9791,1.0000,pass,fail,pass,pass
+1006219,AI Image Generators,Generative AI,,87,1686.0696,0.9080,pass,pass,fail,pass
+1006252,Team Building,Talent Management,,29,385.8068,0.9655,pass,pass,pass,pass
+1006285,Smart Contract Audit Services,Security and Privacy Services,services,3,22.0000,1.0000,,,,
+1006318,Large Language Models (LLMs),Generative AI,,9,903.4335,0.8889,fail,pass,fail,pass
+1006351,UKG Consulting Services,Ecosystem Service Providers,services,6,3.9702,0.8333,,,,
+1006384,Solar Design,CAD,,27,291.0000,1.0000,pass,pass,pass,pass
+1006450,Exposure Management Platforms,Vulnerability Management,,39,151.3163,1.0000,pass,pass,pass,pass
+1006483,Other Content,Content Management,other,39,67.9333,0.9487,,,,
+1006549,SQL Integrated Development Environments (IDE),Integrated Development Environments (IDE),,20,106.5833,0.9500,pass,pass,fail,pass
+1006582,AI Video Generators,Synthetic Media,,170,1952.1215,0.9824,pass,pass,fail,pass
+1006615,Cybersecurity Professional Development,Vulnerability Management,,23,274.6750,1.0000,pass,pass,fail,pass
+1006648,PDF SDKs,Development,,14,47.6488,1.0000,pass,fail,pass,pass
+1006681,Remote Video Support,Customer Service,,5,58.2479,1.0000,fail,fail,pass,pass
+1006714,Other Synthetic Media,Synthetic Media,other,38,433.5833,0.9474,,,,
+1006748,Intelligent Document Processing (IDP),Process Automation,,111,671.9320,0.9640,pass,pass,pass,pass
+1006781,Infor Consulting Services,Ecosystem Service Providers,services,14,11.8281,0.9286,,,,
+1006814,Cloud Infrastructure Entitlement Management (CIEM),Cloud Security,,17,55.0895,1.0000,pass,fail,pass,pass
+1006847,Owned Media,Content Marketing,,17,30.3000,0.9412,pass,fail,fail,pass
+1006880,Generative AI Infrastructure,Generative AI,,108,466.0810,0.9444,pass,pass,fail,pass
+1006913,Video Content Creation,Video,,77,1077.8226,0.9610,pass,pass,fail,pass
+1006946,Notification Infrastructure,Development,,11,31.1833,1.0000,pass,fail,pass,pass
+1006979,AI Meeting Assistants,Collaboration & Productivity,,73,2336.7318,0.9863,pass,pass,pass,pass
+1007012,NetSuite Consulting Services,NetSuite Ecosystem Services,services,24,52.9246,1.0000,,,,
+1007045,Genesys Consulting Services,Ecosystem Service Providers,services,6,3.6811,1.0000,,,,
+1007078,Rebate Management,Retail,,17,22.5369,1.0000,pass,fail,pass,pass
+1007111,Business Entertainment,Video,,4,7.6667,1.0000,fail,fail,pass,pass
+1007144,Medical Billing Companies,Health Services,services,8,18.0000,1.0000,,,,
+1007177,Enterprise Social Networking (ESN),Internal Communications,,26,95.7922,1.0000,pass,fail,pass,pass
+1007210,Immigration,Legal,,10,18.3607,0.9000,pass,fail,pass,pass
+1007243,Lifestyle Spending Account (LSA),HR,,16,143.3810,1.0000,pass,pass,pass,pass
+1007276,Freelance Tax,Tax Software,,7,6.8833,1.0000,fail,fail,fail,pass
+1007277,Active Learning Tools,Artificial Intelligence,,19,147.8333,1.0000,pass,pass,fail,pass
+1007310,Dayforce Consulting Services,Ecosystem Service Providers,services,3,0.3533,1.0000,,,,
+1007409,Braze Consulting Services,Ecosystem Service Providers,services,15,52.4268,1.0000,,,,
+1007442,Crypto Accounting,Cryptocurrency,,7,22.5000,0.8571,fail,fail,pass,fail
+1007475,AI Content Detectors,Synthetic Media,,21,322.2424,0.9524,pass,pass,fail,pass
+1007508,Content Moderation Tools,Content Management,,11,29.1238,1.0000,pass,fail,pass,pass
+1007541,Citrix Consulting Services,Ecosystem Service Providers,services,4,0.6939,1.0000,,,,
+1007574,Runbook Automation,IT Management,,9,42.2611,1.0000,fail,fail,pass,pass
+1007640,Medical Coding,Health Care Operations,,11,22.9213,1.0000,pass,fail,pass,pass
+1007673,Process Orchestration,Process Automation,,28,78.7810,1.0000,pass,fail,pass,pass
+1007739,Cloud GTM Platforms,Partnerships Management,,12,140.9167,1.0000,pass,pass,pass,pass
+1007773,Internal Newsletter Software,Collaboration & Productivity,,16,362.9334,1.0000,pass,pass,pass,pass
+1007806,Health Savings Account (HSA),HR,,9,18.4167,1.0000,fail,fail,pass,fail
+1007872,Logo Design Tools,Design,,15,232.6243,0.9333,pass,pass,pass,pass
+1007905,Observability Pipeline,Monitoring,,7,12.2789,1.0000,fail,fail,pass,pass
+1007971,Debt Management,Financial Services,services,7,11.8143,1.0000,,,,
+1008,Oracle E-Business Suite Resellers,Oracle ERP Resellers,services,2,0.2063,1.0000,,,,
+1008004,Snowflake Consulting Services,Ecosystem Service Providers,services,28,14.0212,1.0000,,,,
+1008037,Digital Communications Governance,"Governance, Risk & Compliance",,17,20.1732,1.0000,pass,fail,pass,pass
+1008070,Application Security Posture Management (ASPM),Cloud Security,,20,48.2227,1.0000,pass,fail,pass,pass
+1008103,Carbon Accounting,"Governance, Risk & Compliance",,39,128.6328,0.9744,pass,pass,pass,pass
+1008169,Software Bill of Materials (SBOM),DevSecOps																											,,17,36.0374,1.0000,pass,fail,pass,pass
+1008202,Value Selling Tools,PreSales,,14,172.7283,1.0000,pass,pass,pass,pass
+1008235,Client-Side Protection,Web Security,,6,28.2642,1.0000,fail,fail,pass,pass
+1008367,Student Health Records,Education,,2,1.3333,1.0000,fail,fail,pass,fail
+1008466,Professional Tax,Tax Software,,25,48.0606,1.0000,pass,fail,pass,pass
+1008533,Cloud Web Hosting,Web Hosting,,63,191.8486,0.9841,pass,pass,pass,pass
+1008567,Internal Developer Platforms,Development,,14,25.4305,1.0000,pass,fail,pass,pass
+1008600,Moving Company,Vertical Industry,,5,8.0000,0.8000,fail,fail,fail,pass
+1008633,Salary Benchmarking,Talent Management,,24,67.6393,1.0000,pass,fail,pass,fail
+1008666,Software Intelligence Platforms,DevOps,,5,7.0833,1.0000,fail,fail,fail,pass
+1008733,Contact Center Payments,Customer Service,,4,1.8500,1.0000,fail,fail,pass,pass
+1008766,DataRobot Consulting Services,Ecosystem Service Providers,services,9,1.5427,1.0000,,,,
+1008800,Deduction Management,Accounting & Finance,,16,54.6123,1.0000,pass,fail,pass,pass
+1008833,Court Reporting Services,Legal Services,services,3,46.0000,1.0000,,,,
+1008899,Video Translation,Artificial Intelligence,,47,670.1078,1.0000,pass,pass,fail,pass
+1008932,Label and Artwork Management,Content Management,,8,9.4833,1.0000,fail,fail,pass,pass
+1008965,Sage Resellers,Ecosystem Service Providers,services,20,72.5141,1.0000,,,,
+1008998,Oracle Resellers,Ecosystem Service Providers,services,7,9.5711,1.0000,,,,
+1009,Oracle JD Edwards EnterpriseOne Resellers,Oracle ERP Resellers,services,5,2.1841,1.0000,,,,
+1009031,Business Automation Platforms (BAPs),Process Automation,,37,434.0941,0.9730,pass,pass,pass,pass
+1009097,Phone Verification,Office Management Software,,22,96.7457,1.0000,pass,fail,pass,pass
+1009130,RFID,Inventory Management,,5,4.7095,1.0000,fail,fail,pass,pass
+1009196,Global Hiring Services,Business Services,services,25,206.9345,1.0000,,,,
+1009229,Construction Scheduling,Construction Management,,26,220.3672,1.0000,pass,pass,pass,pass
+1009262,AI Content Creation Platforms,Generative AI,,187,1181.7279,0.9358,pass,pass,fail,pass
+1009295,Auto Shop Management,Automotive,,30,188.8333,0.9667,pass,pass,pass,pass
+1009328,Software Monetization Platform,IT Management,,6,50.2500,1.0000,fail,fail,pass,pass
+1009361,Beverage Distribution,Food,,6,6.2853,1.0000,fail,fail,pass,pass
+1009394,Connected TV (CTV) Advertising Platforms,Digital Advertising Tech,,24,101.0127,1.0000,pass,pass,pass,pass
+1009427,WhatsApp Marketing,Marketing,,112,849.6268,0.9732,pass,pass,pass,pass
+1009460,Usage-based billing software,E-Commerce,,30,84.4526,1.0000,pass,fail,pass,pass
+1009493,Text Expanders,Collaboration & Productivity,,9,62.6667,1.0000,fail,fail,fail,pass
+1009526,Executive Recruiting Firms,Staffing Services,services,9,95.3833,1.0000,,,,
+1009592,Mobile Device Testing,Vertical Industry,,3,10.7500,1.0000,fail,fail,pass,pass
+1009625,Fatigue Risk Management,"Environmental, Quality and Safety Management",,3,10.2500,1.0000,fail,fail,pass,pass
+1009658,API Mocking,Development,,5,58.8167,1.0000,fail,fail,pass,pass
+1009725,Digital Experience Orchestration (DXO) Platforms,Content Management,,6,37.7643,1.0000,fail,fail,pass,pass
+1009758,AI Bias Audit Services,HR Services,services,0,0.0000,0.0000,,,,
+1009791,Wastewater Pipeline Inspection,Utilities,,0,0.0000,0.0000,fail,fail,skip,skip
+1009890,Flexible Workspace Management ,Collaboration & Productivity,,10,45.4250,1.0000,pass,fail,pass,pass
+1009989,Farm Accounting,Agriculture,,2,5.0000,1.0000,fail,fail,pass,pass
+1010,Oracle PeopleSoft Resellers,Oracle ERP Resellers,services,2,0.2063,1.0000,,,,
+1010022,Edge AI Platforms,IoT Management,,8,31.3333,0.8750,fail,fail,fail,pass
+1010055,Legal CRM,Legal,,16,85.8790,1.0000,pass,fail,pass,pass
+1010088,Remote Patient Monitoring (RPM),Patient Experience,,10,18.8333,1.0000,pass,fail,pass,fail
+1010154,Atlassian Consulting Services,Ecosystem Service Providers,services,6,2.6979,1.0000,,,,
+1010187,Certificate Solution Providers,Security and Privacy Services,services,4,6.0000,0.7500,,,,
+1010188,Natural Language Processing (NLP) Platforms,Natural Language Processing (NLP),,17,216.4583,0.8235,pass,pass,fail,fail
+1010221,Datadog Consulting Services,Ecosystem Service Providers,services,24,269.1000,0.8750,,,,
+1010254,Contractor Risk Management,Procurement,,23,86.4945,1.0000,pass,fail,pass,pass
+1010287,Failed Payment Recovery,Payment,,13,19.4821,1.0000,pass,fail,pass,pass
+1010320,Emotion AI,Artificial Intelligence,,13,74.8174,1.0000,pass,fail,pass,fail
+1010353,Digital Product Sampling,Marketing,,3,17.4167,1.0000,fail,fail,pass,pass
+1010386,Plant Design Management Systems,CAD & PLM,,4,50.5000,1.0000,fail,fail,pass,pass
+1010419,Graph Visualization Tools,Analytics Tools & Software,,2,3.0000,1.0000,fail,fail,pass,pass
+1010452,Presentation Management,Collaboration & Productivity,,16,52.7000,1.0000,pass,fail,pass,pass
+1010485,Emerging AI Software,Artificial Intelligence,,287,2294.9465,0.9652,pass,pass,fail,pass
+1010518,SAP Security Software,Application Security,,4,47.7667,1.0000,fail,fail,pass,pass
+1010584,Risk Intelligence,"Governance, Risk & Compliance",,8,17.1667,1.0000,fail,fail,pass,pass
+1010653,Network as a Service (NaaS) Platforms,IT Infrastructure,,9,82.7340,0.8889,fail,fail,pass,pass
+1010719,AI Storyboard Generators,Artificial Intelligence,,22,223.0952,1.0000,pass,pass,fail,pass
+1010819,OT Security Tools,System Security,,12,46.2212,1.0000,pass,fail,pass,pass
+1010852,Stock Plan Administration,Accounting & Finance,,6,73.6667,1.0000,fail,fail,pass,pass
+1010885,AI App Builder,Generative AI,,77,1394.1625,0.9870,pass,pass,fail,pass
+1010918,Managed Mobility Services (MMS),Professional Services,services,9,7.8815,1.0000,,,,
+1010951,AI Avatar Generators,Artificial Intelligence,,34,552.6561,0.9412,pass,pass,fail,pass
+1010984,Conversational AI Survey Platforms,Artificial Intelligence,,33,241.6936,1.0000,pass,pass,fail,pass
+1011,Oracle Fusion Applications Resellers,Oracle Channel Partners,services,3,1.8730,1.0000,,,,
+1011017,Conversational Commerce Platforms,E-Commerce,,31,201.6878,0.9355,pass,pass,pass,fail
+1011050,Non-Emergency Medical Transportation (NEMT),Transportation,,7,33.1429,1.0000,fail,fail,pass,pass
+1011083,Hackathon Software,Collaboration & Productivity,,9,20.2738,1.0000,fail,fail,pass,pass
+1011116,Deal Sourcing,Financial Services,services,18,24.8179,1.0000,,,,
+1011215,Text-to-Music,Artificial Intelligence,,8,318.5000,1.0000,fail,pass,fail,pass
+1011314,AI Software Testing Tools,Generative AI,,47,327.4155,0.9574,pass,pass,pass,pass
+1011347,Ergonomics,"Environmental, Quality and Safety Management",,8,9.8274,1.0000,fail,fail,pass,pass
+1011413,AI SOC Agents,System Security,,23,117.3834,0.9565,pass,pass,pass,pass
+1011446,Site Search Software,Analytics Tools & Software,,24,345.3786,0.8750,pass,pass,pass,fail
+1011479,Applied Behavior Analysis (ABA),Ambulatory,,7,13.1667,1.0000,fail,fail,pass,pass
+1011512,Transfer Pricing,Tax Software,,5,36.0714,1.0000,fail,fail,pass,pass
+1011545,eMAR,Health Care,,6,11.9500,1.0000,fail,fail,pass,pass
+1011578,Contact Center AI Observability,Call & Contact Center,,11,28.9762,1.0000,pass,fail,fail,pass
+1011611,Trade Compliance,Supply Chain & Logistics,,10,10.0833,1.0000,pass,fail,pass,pass
+1011677,Data Security Posture Management (DSPM),Data Security,,26,88.1075,1.0000,pass,fail,pass,pass
+1011809,Small Language Models (SLMs) ,Generative AI,,10,282.0000,0.9000,pass,pass,fail,pass
+1011842,Low-Code Mobile App Builder,Mobile Development,,14,20.9128,1.0000,pass,fail,pass,pass
+1011875,Website Privacy Auditing Tools,Data Privacy,,13,32.5512,0.9231,pass,fail,pass,pass
+1011908,Financial Fraud Prevention,Accounting & Finance,,19,82.9190,0.9474,pass,fail,pass,pass
+1012,Oracle Hyperion Resellers,Oracle Channel Partners,services,1,0.1154,1.0000,,,,
+1012007,Property Access Management,Real Estate,,7,96.3333,1.0000,fail,fail,pass,pass
+1012040,AI Voice Dictation,Artificial Intelligence,,13,170.9667,0.9231,pass,pass,pass,pass
+1012073,Chemical Management,"Environmental, Quality and Safety Management",,10,19.0620,1.0000,pass,fail,pass,pass
+1012106,Long Term Post Acute Care,Ambulatory,,6,7.3250,1.0000,fail,fail,pass,pass
+1012139,Consumer Insights Platforms,Marketing,,42,462.2651,1.0000,pass,pass,pass,fail
+1012172,Robotic Simulation Software,CAD & PLM,,1,26.6666,1.0000,fail,fail,pass,pass
+1012205,Tattoo Business Management,Vertical Industry,,5,40.5286,1.0000,fail,fail,pass,pass
+1012271,Virtual Recording Studio,Design,,10,30.6724,1.0000,pass,fail,fail,pass
+1012304,Data Modeling,Artificial Intelligence,,9,83.0000,1.0000,fail,fail,pass,pass
+1012337,Government ERP,ERP,,7,120.2501,1.0000,fail,pass,pass,pass
+1012370,ACA Compliance,HR,,4,14.0000,1.0000,fail,fail,pass,pass
+1012403,AI Code Documentation Tools,Development,,9,544.6317,1.0000,fail,pass,pass,fail
+1012502,Insurance CRM,Insurance,,9,207.5130,1.0000,fail,pass,pass,pass
+1012601,Stablecoin Infrastructure,Cryptocurrency,,8,12.9889,1.0000,fail,fail,pass,pass
+1012634,AI Medical Diagnostic Platforms,Health Care,,6,22.6667,1.0000,fail,fail,pass,fail
+1012667,Loan Management,Loan,services,10,60.0166,1.0000,,,,
+1012700,AI Grading Tools,Education,,39,120.5000,0.8974,pass,pass,pass,fail
+1012733,Media & Document Accessibility,Web Accessibility,,8,14.0500,1.0000,fail,fail,pass,pass
+1012799,IT Financial Management (ITFM),IT Management,,2,63.3333,1.0000,fail,fail,pass,pass
+1012899,Club Management,Association Management,,24,33.7726,0.9583,pass,fail,pass,pass
+1012932,Energy Site Selection Tools,Utilities,,2,9.0000,1.0000,fail,fail,pass,pass
+1012965,I-9 Compliance,HR,,7,72.6666,1.0000,fail,fail,pass,fail
+1012998,Permit to Work (PTW),"Environmental, Quality and Safety Management",,10,52.9686,1.0000,pass,fail,pass,pass
+1013,Oracle Primavera Resellers,Oracle Channel Partners,services,2,0.3654,1.0000,,,,
+1013031,AI Search & Retrieval Infrastructure Platforms,Generative AI,,18,98.9059,1.0000,pass,fail,pass,pass
+1013064,Enterprise Kubernetes Management,Containerization,,8,23.5833,1.0000,fail,fail,pass,pass
+1013097,Warehouse Automation,Inventory Management,,3,3.3333,1.0000,fail,fail,pass,pass
+1013163,AI Virtual Staging,Real Estate,,8,12.0000,1.0000,fail,fail,fail,pass
+1013196,Higher Education Student Information Systems,Student Information Systems (SIS),,16,42.4694,1.0000,pass,fail,pass,pass
+1013229,Dealer Management Systems,ERP,,11,14.0333,1.0000,pass,fail,pass,pass
+1013262,AI Search  and Discovery Platforms,Analytics Tools & Software,,11,97.3750,0.9091,pass,fail,pass,pass
+1013328,AI Patient Engagement & Operations,Health Care,,22,49.2682,1.0000,pass,fail,pass,fail
+1013394,Stakeholder Relationship Management Software,"Project, Portfolio & Program Management",,2,3.5000,1.0000,fail,fail,pass,fail
+1013395,AI Search Visibility Optimization Tools,Artificial Intelligence,,133,933.8029,0.9549,pass,pass,pass,fail
+1013428,Collaborative Research Writing Tools,Collaboration & Productivity,,5,39.0000,1.0000,fail,fail,fail,pass
+1013494,AI Assistants for Financial Services,Financial Services,services,12,507.5000,1.0000,,,,
+1013593,Ambient AI Scribe Platforms,Health Care,,15,67.0003,1.0000,pass,fail,pass,pass
+1013594,Legal Workflow Automation,Legal,,17,46.0075,1.0000,pass,fail,pass,pass
+1013660,Smart Spaces,Artificial Intelligence,,5,0.9937,1.0000,fail,fail,pass,pass
+1013693,Autonomous Sourcing,Procurement,,11,32.5275,1.0000,pass,fail,pass,pass
+1013726,Trade Show and Exhibition Solutions,Event Management,,3,14.0750,1.0000,fail,fail,pass,pass
+1013759,Media Sales Software,Digital Advertising Tech,,6,6.5667,1.0000,fail,fail,pass,pass
+1013792,AI Agent Observability,Monitoring,,14,218.2597,1.0000,pass,pass,pass,pass
+1013825,Contractor of Record,HR,,11,183.7260,1.0000,pass,pass,pass,fail
+1013891,Audience Data Providers,Digital Advertising Tech,,12,17.7500,1.0000,pass,fail,pass,fail
+1013957,AI Accessibility Tools,Web Accessibility,,28,73.9820,1.0000,pass,fail,pass,pass
+1013990,Dock Scheduling,Distribution,,6,49.6667,1.0000,fail,fail,pass,pass
+1014,Oracle Siebel Resellers,Oracle Channel Partners,services,2,0.2063,1.0000,,,,
+1014023,AI Marketing Agents,AI Agents,,44,505.4419,0.9773,pass,pass,pass,pass
+1014056,EV Charging Management ,Transportation,,0,0.0000,0.0000,fail,fail,skip,skip
+1014155,Agentic AI Browser,Collaboration & Productivity,,9,190.1333,0.7778,fail,pass,pass,pass
+1014188,Analyst Relations (AR) Agencies,Marketing Services,services,6,79.8000,1.0000,,,,
+1014221,Weather Data Software,Vertical Industry,,2,2.0000,1.0000,fail,fail,pass,pass
+1014222,Product Engineering Services,Professional Services,services,5,3.1683,1.0000,,,,
+1014255,Databricks Consulting Services,Ecosystem Service Providers,services,40,61.5911,0.9750,,,,
+1014288,AI Engineering Accelerators,Professional Services,services,4,5.1429,1.0000,,,,
+1014321,3D Architecture,Architecture,,3,49.9374,1.0000,fail,fail,pass,pass
+1014322,Agile Project Management,"Project, Portfolio & Program Management",,0,0.0000,0.0000,fail,fail,skip,skip
+1014323,All-in-One Marketing Platform,Marketing,,2,1.2333,1.0000,fail,fail,fail,fail
+1014325,Anesthesia EMR,Health Care,,0,0.0000,0.0000,fail,fail,skip,skip
+1014326,Architectural CAD,Architecture,,3,50.9195,1.0000,fail,fail,pass,pass
+1014327,Auto Body,Automotive,,0,0.0000,0.0000,fail,fail,skip,skip
+1014328,B2B eCommerce Platform,E-Commerce,,0,0.0000,0.0000,fail,fail,skip,skip
+1014329,Banking Systems,Financial Services,services,1,0.2778,1.0000,,,,
+1014330,Bar POS,Restaurant,,0,0.0000,0.0000,fail,fail,skip,skip
+1014331,Barbershop,Vertical Industry,,0,0.0000,0.0000,fail,fail,skip,skip
+1014332,Bill of Materials,ERP,,1,1.1667,1.0000,fail,fail,fail,pass
+1014333,Billing and Invoicing,Accounting & Finance,,3,9.8593,1.0000,fail,fail,pass,pass
+1014334,Bookkeeper,Accounting & Finance,,0,0.0000,0.0000,fail,fail,skip,skip
+1014335,Business Management,ERP,,1,0.5000,0.0000,fail,fail,pass,skip
+1014336,Business Phone Systems,Collaboration & Productivity,,1,0.1111,1.0000,fail,fail,pass,pass
+1014337,Campaign Management,Marketing,,0,0.0000,0.0000,fail,fail,skip,skip
+1014338,Capacity Planning,"Project, Portfolio & Program Management",,0,0.0000,0.0000,fail,fail,skip,skip
+1014342,Chemical,"Environmental, Quality and Safety Management",,1,0.2941,1.0000,fail,fail,pass,pass
+1014344,Cloud Storage,IT Infrastructure,,0,0.0000,0.0000,fail,fail,skip,skip
+1014345,CMDB,CI/CD Tools,,2,2.6666,1.0000,fail,fail,pass,fail
+1014346,Commercial Property Management,Real Estate,,0,0.0000,0.0000,fail,fail,skip,skip
+1014347,Competitor Price Monitoring,Account-Based Data,,0,0.0000,0.0000,fail,fail,skip,skip
+1014348,Computer Repair Shop,Vertical Industry,,0,0.0000,0.0000,fail,fail,skip,skip
+1014350,Configuration Management Tools,CI/CD Tools,,1,0.4167,1.0000,fail,fail,pass,fail
+1014351,Contact Management,Sales Tools,,1,1.1515,1.0000,fail,fail,pass,pass
+1014352,Corrective and Preventive Action,"Environmental, Quality and Safety Management",,2,2.0084,1.0000,fail,fail,pass,pass
+1014353,CRM for Startups,Sales Tools,,2,2.4015,1.0000,fail,fail,pass,pass
+1014354,Customer Engagement,Marketing,,3,10.2966,1.0000,fail,fail,pass,pass
+1014356,Customer Satisfaction,Customer Service,,2,9.6428,1.0000,fail,fail,pass,pass
+1014357,Data Analysis,Analytics Tools & Software,,1,4.3333,1.0000,fail,fail,pass,pass
+1014358,Dental,Dental,,1,0.5000,0.0000,fail,fail,pass,skip
+1014359,Dental Charting,Dental,,0,0.0000,0.0000,fail,fail,skip,skip
+1014361,Diagram,Design,,2,1.0000,1.0000,fail,fail,fail,fail
+1014362,Digital Signature,Sales Tools,,2,0.7500,1.0000,fail,fail,fail,fail
+1014363,Direct Deposit Payroll,HR,,5,213.3156,1.0000,fail,pass,pass,pass
+1014366,eCommerce,E-Commerce,,0,0.0000,0.0000,fail,fail,skip,skip
+1014367,eLearning Authoring Tools,Training eLearning,,0,0.0000,0.0000,fail,fail,skip,skip
+1014368,Electronic Medical Records,Health Care,,0,0.0000,0.0000,fail,fail,skip,skip
+1014369,Emissions Management,Vertical Industry,,1,0.2941,1.0000,fail,fail,pass,pass
+1014370,Engineering CAD,CAD,,8,57.9821,1.0000,fail,fail,pass,pass
+1014371,Enterprise Resource Planning,ERP,,0,0.0000,0.0000,fail,fail,skip,skip
+1014372,Environmental,Vertical Industry,,2,0.6490,1.0000,fail,fail,pass,pass
+1014373,Equipment Maintenance,Asset Management,,1,0.6250,1.0000,fail,fail,pass,pass
+1014374,Event Booking,Event Management,,0,0.0000,0.0000,fail,fail,skip,skip
+1014376,Event Management,Event Management,,0,0.0000,0.0000,fail,fail,skip,skip
+1014377,Exam,Education,,0,0.0000,0.0000,fail,fail,skip,skip
+1014379,Field Service Mobile Apps,Customer Service,,0,0.0000,0.0000,fail,fail,skip,skip
+1014380,Financial Management,Accounting & Finance,,1,0.2778,1.0000,fail,fail,pass,pass
+1014381,Financial Reporting,Accounting & Finance,,0,0.0000,0.0000,fail,fail,skip,skip
+1014382,Financial Services,Financial Services,services,1,0.2778,1.0000,,,,
+1014383,Flowchart,Design,,0,0.0000,0.0000,fail,fail,skip,skip
+1014384,GDPR Compliance,"Governance, Risk & Compliance",,2,3.9173,1.0000,fail,fail,pass,pass
+1014385,General Ledger,Accounting & Finance,,0,0.0000,0.0000,fail,fail,skip,skip
+1014386,GPS Tracking,Asset Management,,0,0.0000,0.0000,fail,fail,skip,skip
+1014387,Home Care,Ambulatory,,1,2.8750,1.0000,fail,fail,pass,pass
+1014388,Home Health Care,Ambulatory,,1,2.8750,1.0000,fail,fail,pass,pass
+1014389,Hospital Management,Health Care,,1,0.5000,1.0000,fail,fail,pass,pass
+1014390,Hotel Channel Management,Hotel,,1,0.4000,1.0000,fail,fail,pass,pass
+1014391,HVAC Estimating,Construction,,0,0.0000,0.0000,fail,fail,skip,skip
+1014392,Integrated Risk Management,"Governance, Risk & Compliance",,6,19.3448,1.0000,fail,fail,pass,pass
+1014393,Investment Management,Financial Services,services,1,1.6667,1.0000,,,,
+1014394,iPad CRM,Sales Tools,,1,1.1515,1.0000,fail,fail,pass,pass
+1014396,IT Project Management,"Project, Portfolio & Program Management",,1,2.2500,1.0000,fail,fail,pass,pass
+1014397,IT Service,IT Management,,2,14.0228,1.0000,fail,fail,pass,pass
+1014398,IT Ticketing Systems,IT Management,,3,10.8928,1.0000,fail,fail,pass,pass
+1014399,ITSM,IT Management,,4,21.8323,1.0000,fail,fail,pass,pass
+1014400,Job Shop,Manufacturing,,0,0.0000,0.0000,fail,fail,skip,skip
+1014401,K-12,Education,,0,0.0000,0.0000,fail,fail,skip,skip
+1014402,Kiosk,Marketing,,0,0.0000,0.0000,fail,fail,skip,skip
+1014403,KPI,Analytics Tools & Software,,0,0.0000,0.0000,fail,fail,skip,skip
+1014404,Laboratory Information Management System,Laboratory,,0,0.0000,0.0000,fail,fail,skip,skip
+1014405,Laboratory Information Systems (LIS),Laboratory,,0,0.0000,0.0000,fail,fail,skip,skip
+1014406,Leave Management System,HR,,4,207.3760,1.0000,fail,pass,pass,pass
+1014407,Link Management Tools,Marketing,,0,0.0000,0.0000,fail,fail,skip,skip
+1014408,Logbook,Supply Chain & Logistics,,0,0.0000,0.0000,fail,fail,skip,skip
+1014410,Maid Service,Vertical Industry,,1,0.5000,1.0000,fail,fail,fail,fail
+1014411,Maintenance Management,Asset Management,,3,1.1806,1.0000,fail,fail,pass,pass
+1014412,Manufacturing Inventory Management,Inventory Management,,0,0.0000,0.0000,fail,fail,skip,skip
+1014413,Massage Therapy,Vertical Industry,,1,0.3846,1.0000,fail,fail,fail,pass
+1014415,Mental Health EHR,Health Care,,1,0.3846,1.0000,fail,fail,fail,pass
+1014417,NPS,Customer Service,,0,0.0000,0.0000,fail,fail,skip,skip
+1014419,OBGYN EMR,Health Care,,0,0.0000,0.0000,fail,fail,skip,skip
+1014420,Occupational Therapy,Health Care,,1,0.3846,1.0000,fail,fail,fail,pass
+1014421,Online Accounting,Accounting & Finance,,1,0.4546,1.0000,fail,fail,pass,pass
+1014422,Online CRM,Sales Tools,,1,1.1515,1.0000,fail,fail,pass,pass
+1014423,Online HR,HR,,10,218.0778,1.0000,pass,pass,pass,pass
+1014424,Online Meeting,Collaboration & Productivity,,2,6.2527,1.0000,fail,fail,pass,pass
+1014425,Online Project Management,"Project, Portfolio & Program Management",,0,0.0000,0.0000,fail,fail,skip,skip
+1014426,Online Property Management,Real Estate,,0,0.0000,0.0000,fail,fail,skip,skip
+1014427,Ophthalmology EMR,Health Care,,0,0.0000,0.0000,fail,fail,skip,skip
+1014428,Order Entry,Accounting & Finance,,1,0.4546,1.0000,fail,fail,pass,pass
+1014429,Order Fulfillment,Accounting & Finance,,0,0.0000,0.0000,fail,fail,skip,skip
+1014431,Other HR Software,HR,other,0,0.0000,0.0000,,,,
+1014432,Other Legal Software,Legal,other,0,0.0000,0.0000,,,,
+1014433,PACS,Ambulatory,,0,0.0000,0.0000,fail,fail,skip,skip
+1014435,Patient Portal,Patient Experience,,0,0.0000,0.0000,fail,fail,skip,skip
+1014436,Payroll Software for Accountants,HR,,4,29.7517,0.7500,fail,fail,pass,pass
+1014437,PCI Compliance,"Governance, Risk & Compliance",,2,3.9173,1.0000,fail,fail,pass,pass
+1014438,PDF,Collaboration & Productivity,,0,0.0000,0.0000,fail,fail,skip,skip
+1014439,Pediatric,Health Care,,0,0.0000,0.0000,fail,fail,skip,skip
+1014440,Pilates Studio,Fitness,,0,0.0000,0.0000,fail,fail,skip,skip
+1014441,Plastic Surgery,Specialty Practice Management,,0,0.0000,0.0000,fail,fail,skip,skip
+1014442,Podiatry,Health Care,,1,0.3846,1.0000,fail,fail,fail,pass
+1014443,Podiatry EMR,Health Care,,1,0.3846,1.0000,fail,fail,fail,pass
+1014444,Pool Service,Vertical Industry,,0,0.0000,0.0000,fail,fail,skip,skip
+1014446,Prescription Writing,Health Care,,0,0.0000,0.0000,fail,fail,skip,skip
+1014447,Primary Care EHR,Health Care,,0,0.0000,0.0000,fail,fail,skip,skip
+1014448,Product Roadmap,Development,,1,1.0000,1.0000,fail,fail,pass,pass
+1014449,Production Scheduling,Manufacturing,,0,0.0000,0.0000,fail,fail,skip,skip
+1014450,Project Planning,"Project, Portfolio & Program Management",,0,0.0000,0.0000,fail,fail,skip,skip
+1014451,Project Tracking,"Project, Portfolio & Program Management",,1,0.5000,1.0000,fail,fail,pass,pass
+1014452,Psychiatry Electronic Medical Records,Health Care,,1,0.3846,1.0000,fail,fail,fail,pass
+1014453,Quality Management,"Environmental, Quality and Safety Management",,4,38.7734,1.0000,fail,fail,pass,pass
+1014454,Radiology,Ambulatory,,0,0.0000,0.0000,fail,fail,skip,skip
+1014455,Real Estate Property Management,Real Estate,,5,52.2830,1.0000,fail,fail,pass,pass
+1014456,Recruiting Agency,HR,,0,0.0000,0.0000,fail,fail,skip,skip
+1014457,Registration,Event Management,,0,0.0000,0.0000,fail,fail,skip,skip
+1014458,Remodeling Estimating,Construction Management,,2,0.6111,0.5000,fail,fail,pass,pass
+1014459,Reporting,Analytics Tools & Software,,1,178.2639,1.0000,fail,pass,pass,pass
+1014460,Residential Construction Estimating,Construction Management,,1,35.7650,1.0000,fail,fail,pass,pass
+1014461,Retail Inventory Management,Retail,,0,0.0000,0.0000,fail,fail,skip,skip
+1014463,Safety Management,"Environmental, Quality and Safety Management",,2,36.0591,1.0000,fail,fail,pass,pass
+1014464,Sales Content Management,Sales Acceleration,,0,0.0000,0.0000,fail,fail,skip,skip
+1014465,Sales Force Automation,Sales Tools,,1,1.1515,1.0000,fail,fail,pass,pass
+1014466,Salon,Vertical Industry,,1,0.5000,1.0000,fail,fail,fail,fail
+1014467,School Facilities Management,Education,,1,0.6250,1.0000,fail,fail,pass,pass
+1014468,Scrum,"Project, Portfolio & Program Management",,0,0.0000,0.0000,fail,fail,skip,skip
+1014469,SEO,Marketing,,3,2.0000,0.6667,fail,fail,fail,fail
+1014470,Server Management,IT Infrastructure,,1,11.7728,1.0000,fail,fail,pass,pass
+1014471,Service Dispatch,Customer Service,,0,0.0000,0.0000,fail,fail,skip,skip
+1014472,Simulation,CAD & PLM,,12,62.5625,1.0000,pass,fail,pass,pass
+1014473,Small Business Accounting,Accounting & Finance,,1,0.4546,1.0000,fail,fail,pass,pass
+1014474,Small Business CRM,Sales Tools,,1,1.1515,1.0000,fail,fail,pass,pass
+1014475,Small Business eCommerce,E-Commerce,,0,0.0000,0.0000,fail,fail,skip,skip
+1014476,Small Business Invoicing,Accounting & Finance,,0,0.0000,0.0000,fail,fail,skip,skip
+1014477,Small Business Manufacturing,Manufacturing,,0,0.0000,0.0000,fail,fail,skip,skip
+1014478,Small Business Payroll,HR,,2,8.9519,1.0000,fail,fail,pass,fail
+1014479,Small Business Project Management,"Project, Portfolio & Program Management",,0,0.0000,0.0000,fail,fail,skip,skip
+1014481,Social CRM Tools,Sales Tools,,1,1.1515,1.0000,fail,fail,pass,pass
+1014482,Social Listening Tools,Social Media Marketing,,0,0.0000,0.0000,fail,fail,skip,skip
+1014483,Social Media Monitoring,Social Media Marketing,,0,0.0000,0.0000,fail,fail,skip,skip
+1014484,Social Work Case Management,Nonprofit,,1,0.6667,1.0000,fail,fail,pass,fail
+1014485,Softphone,Collaboration & Productivity,,1,0.1111,1.0000,fail,fail,pass,pass
+1014486,Spa,Vertical Industry,,0,0.0000,0.0000,fail,fail,skip,skip
+1014487,Speech Therapy,Health Care,,1,0.3846,1.0000,fail,fail,fail,pass
+1014488,Stock Portfolio Management,Financial Services,services,0,0.0000,0.0000,,,,
+1014489,Substance Abuse EMR,Health Care,,1,0.3846,1.0000,fail,fail,fail,pass
+1014490,Tax Management,Tax Software,,1,0.3704,1.0000,fail,fail,pass,fail
+1014491,Team Management,"Project, Portfolio & Program Management",,1,8.5816,1.0000,fail,fail,pass,pass
+1014492,Telephony,Collaboration & Productivity,,1,0.1111,1.0000,fail,fail,pass,pass
+1014493,Therapy,Ambulatory,,1,0.3846,1.0000,fail,fail,fail,pass
+1014494,Time and Expense,HR,,3,192.6455,1.0000,fail,pass,pass,pass
+1014495,Time Clock,HR,,6,209.2656,1.0000,fail,pass,pass,pass
+1014496,Transportation Dispatch,Vertical Industry,,0,0.0000,0.0000,fail,fail,skip,skip
+1014499,User Experience (UX),Marketing,,1,1.0000,1.0000,fail,fail,pass,fail
+1014500,User Testing,Marketing,,1,0.5000,1.0000,fail,fail,fail,pass
+1014501,Virtual Event,Event Management,,0,0.0000,0.0000,fail,fail,skip,skip
+1014502,Visual Search,Deep Learning,,0,0.0000,0.0000,fail,fail,skip,skip
+1014503,Waiver,Sales Tools,,0,0.0000,0.0000,fail,fail,skip,skip
+1014504,Web Conferencing,Collaboration & Productivity,,0,0.0000,0.0000,fail,fail,skip,skip
+1014505,Web Scraping,IT Management,,0,0.0000,0.0000,fail,fail,skip,skip
+1014506,Web-Based EMR,Health Care,,1,0.3846,1.0000,fail,fail,fail,pass
+1014507,Website Optimization Tools,Marketing,,0,0.0000,0.0000,fail,fail,skip,skip
+1014508,Work Order,Customer Service,,3,1.1806,1.0000,fail,fail,pass,pass
+1014509,Yoga Studio,Fitness,,0,0.0000,0.0000,fail,fail,skip,skip
+1014510,Account Management,Customer Service,,1,1.1515,1.0000,fail,fail,pass,pass
+1014511,Accreditation Management,"Governance, Risk & Compliance",,0,0.0000,0.0000,fail,fail,skip,skip
+1014512,Advertising Agency,Marketing,,0,0.0000,0.0000,fail,fail,skip,skip
+1014514,Animal Shelter,Vertical Industry,,0,0.0000,0.0000,fail,fail,skip,skip
+1014515,Apartment Management Systems,Real Estate,,0,0.0000,0.0000,fail,fail,skip,skip
+1014517,Auto Dealer Accounting,Automotive,,0,0.0000,0.0000,fail,fail,skip,skip
+1014518,Bankruptcy,Legal,,0,0.0000,0.0000,fail,fail,skip,skip
+1014520,Change Management,HR,,3,4.3809,1.0000,fail,fail,pass,pass
+1014521,Chargeback Management,E-Commerce,,0,0.0000,0.0000,fail,fail,skip,skip
+1014523,Commercial Real Estate,Real Estate,,0,0.0000,0.0000,fail,fail,skip,skip
+1014525,Dance Studio,Fitness,,0,0.0000,0.0000,fail,fail,skip,skip
+1014526,"DEI (Diversity, Equity & Inclusion)",Recruiting,,0,0.0000,0.0000,fail,fail,skip,skip
+1014528,Digital Workplace,Collaboration & Productivity,,2,0.3889,1.0000,fail,fail,fail,fail
+1014529,Electrical Contractor,Construction,,1,35.7650,1.0000,fail,fail,pass,pass
+1014530,Electrical Estimating,Construction Management,,1,35.7650,1.0000,fail,fail,pass,pass
+1014532,Fashion Design,Vertical Industry,,0,0.0000,0.0000,fail,fail,skip,skip
+1014533,Food Truck POS Systems,Hospitality,,0,0.0000,0.0000,fail,fail,skip,skip
+1014534,Fuel Management,Transportation,,0,0.0000,0.0000,fail,fail,skip,skip
+1014535,Gantt Chart,"Project, Portfolio & Program Management",,0,0.0000,0.0000,fail,fail,skip,skip
+1014538,Gradebook,Education,,0,0.0000,0.0000,fail,fail,skip,skip
+1014540,Handyman,Vertical Industry,,0,0.0000,0.0000,fail,fail,skip,skip
+1014541,HOA,Vertical Industry,,0,0.0000,0.0000,fail,fail,skip,skip
+1014542,Home Builder,Construction,,0,0.0000,0.0000,fail,fail,skip,skip
+1014543,Horse,Vertical Industry,,0,0.0000,0.0000,fail,fail,skip,skip
+1014544,Hospitality LMS,Hospitality,,0,0.0000,0.0000,fail,fail,skip,skip
+1014545,Hospitality Property Management,Hospitality,,1,0.4000,1.0000,fail,fail,pass,pass
+1014546,Hostel Management,Hospitality,,1,0.4000,1.0000,fail,fail,pass,pass
+1014547,Issue Tracking,IT Infrastructure,,2,9.6428,1.0000,fail,fail,pass,pass
+1014549,Java CMS,Content Management,,0,0.0000,0.0000,fail,fail,skip,skip
+1014551,Lawn Care,Vertical Industry,,0,0.0000,0.0000,fail,fail,skip,skip
+1014552,Lead Nurturing,Lead Generation,,0,0.0000,0.0000,fail,fail,skip,skip
+1014553,Legal Accounting,Legal,,1,0.4546,1.0000,fail,fail,pass,pass
+1014559,Medical Inventory,Health Care Operations,,0,0.0000,0.0000,fail,fail,skip,skip
+1014560,Metal Fabrication,Vertical Industry,,0,0.0000,0.0000,fail,fail,skip,skip
+1014561,MRP,ERP,,0,0.0000,0.0000,fail,fail,skip,skip
+1014562,Municipal,Public Sector,,1,6.0527,1.0000,fail,fail,pass,pass
+1014563,Music School,Vertical Industry,,0,0.0000,0.0000,fail,fail,skip,skip
+1014564,Nonprofit Project Management,Nonprofit,,1,178.2639,1.0000,fail,pass,pass,pass
+1014566,Nutrition Analysis,Food,,1,0.5000,1.0000,fail,fail,pass,pass
+1014567,Pawn Shop,Vertical Industry,,0,0.0000,0.0000,fail,fail,skip,skip
+1014570,Print Estimating,Vertical Industry,,0,0.0000,0.0000,fail,fail,skip,skip
+1014571,Property Management Accounting,Real Estate,,0,0.0000,0.0000,fail,fail,skip,skip
+1014572,Real Estate Accounting,Real Estate,,0,0.0000,0.0000,fail,fail,skip,skip
+1014573,Real Estate CMA,Real Estate,,0,0.0000,0.0000,fail,fail,skip,skip
+1014574,Real Estate Transaction Management,Real Estate,,0,0.0000,0.0000,fail,fail,skip,skip
+1014575,Recycling,Vertical Industry,,0,0.0000,0.0000,fail,fail,skip,skip
+1014576,Restaurant CRM,Hospitality,,0,0.0000,0.0000,fail,fail,skip,skip
+1014577,Security System Installer,Vertical Industry,,0,0.0000,0.0000,fail,fail,skip,skip
+1014578,Shipment Tracking,Supply Chain & Logistics,,0,0.0000,0.0000,fail,fail,skip,skip
+1014579,Social Selling,Sales Tools,,0,0.0000,0.0000,fail,fail,skip,skip
+1014582,Timeshare,Travel Arrangement,,0,0.0000,0.0000,fail,fail,skip,skip
+1014583,Trucking Accounting,Transportation,,0,0.0000,0.0000,fail,fail,skip,skip
+1014584,Trust Accounting,Financial Services,services,0,0.0000,0.0000,,,,
+1014585,Utility Billing,Utilities,,0,0.0000,0.0000,fail,fail,skip,skip
+1014588,Telemarketing,Sales Tools,,1,0.1111,1.0000,fail,fail,pass,pass
+1014590,Subcontractor,HR,,4,36.2761,1.0000,fail,fail,pass,pass
+1014591,Delivery Management,Vertical Industry,,0,0.0000,0.0000,fail,fail,skip,skip
+1014592,Data Collection,IT Management,,1,0.5000,1.0000,fail,fail,fail,fail
+1014593,Document Control,Content Management,,1,1.7143,1.0000,fail,fail,pass,pass
+1014594,Building Maintenance,Customer Service,,2,0.6806,1.0000,fail,fail,pass,pass
+1014595,Motel,Hotel,,1,0.4000,1.0000,fail,fail,pass,pass
+1014596,Online Payroll,HR,,4,187.7158,1.0000,fail,pass,pass,pass
+1014597,Sales Tracking,Sales Acceleration,,1,1.1515,1.0000,fail,fail,pass,pass
+1014598,Event Rental,Event Management,,0,0.0000,0.0000,fail,fail,skip,skip
+1014599,Agentic AI,AI Agents,,3,198.6183,1.0000,fail,pass,pass,pass
+1014601,Business Performance Management,"Project, Portfolio & Program Management",,1,1.1515,1.0000,fail,fail,pass,pass
+1014603,Call Recording,Call & Contact Center,,2,7.5039,1.0000,fail,fail,pass,pass
+1014604,Case Management,Legal,,1,1.1515,1.0000,fail,fail,pass,pass
+1014606,Closed Captioning,Collaboration & Productivity,,0,0.0000,0.0000,fail,fail,skip,skip
+1014607,Permit,Public Sector,,1,0.2941,1.0000,fail,fail,pass,pass
+1014608,Commercial Loan,Loan,services,0,0.0000,0.0000,,,,
+1014609,Mortgage,Loan,services,0,0.0000,0.0000,,,,
+1014610,Company Secretarial,"Governance, Risk & Compliance",,2,6.2527,1.0000,fail,fail,pass,pass
+1014611,Compliance,"Governance, Risk & Compliance",,8,213.4414,1.0000,fail,pass,pass,pass
+1014613,Cybersecurity,Endpoint Protection,,1,0.3548,1.0000,fail,fail,pass,pass
+1014615,Customer Service,Customer Service,,4,15.6966,1.0000,fail,fail,pass,fail
+1014616,Dashboard,Business Intelligence,,0,0.0000,0.0000,fail,fail,skip,skip
+1014617,Data Entry,Process Automation,,1,0.3333,1.0000,fail,fail,fail,fail
+1014618,Electrical Design,Construction,,3,20.6250,1.0000,fail,fail,pass,pass
+1014619,Engineering Accounting,Construction Management,,1,0.4546,1.0000,fail,fail,pass,pass
+1014620,Fixed Asset Management,Asset Management,,2,0.5556,1.0000,fail,fail,pass,pass
+1014622,Franchise Management,Retail,,0,0.0000,0.0000,fail,fail,skip,skip
+1014623,Fund Accounting,Nonprofit,,0,0.0000,0.0000,fail,fail,skip,skip
+1014624,Student Information System,Student Information Systems (SIS),,0,0.0000,0.0000,fail,fail,skip,skip
+1014625,Integration,Cloud Data Integration,,4,3.7000,1.0000,fail,fail,pass,pass
+1014626,Inventory Management,Inventory Management,,1,2.2500,1.0000,fail,fail,pass,pass
+1014630,Lead Generation,Lead Generation,,2,26.4723,1.0000,fail,fail,pass,pass
+1014631,Lead Management,Lead Generation,,17,32.5405,0.8235,pass,fail,pass,fail
+1014632,Log Management,DevOps,,0,0.0000,0.0000,fail,fail,skip,skip
+1014633,Managed Service Providers (MSP),IT Management,,2,14.0228,1.0000,fail,fail,pass,pass
+1014634,Membership Management,Association Management,,0,0.0000,0.0000,fail,fail,skip,skip
+1014637,Mobile Credit Card Processing,Payment,,0,0.0000,0.0000,fail,fail,skip,skip
+1014638,Mobile Learning,Training eLearning,,0,0.0000,0.0000,fail,fail,skip,skip
+1014639,Network Mapping,IT Infrastructure,,1,0.4167,1.0000,fail,fail,pass,fail
+1014640,Network Troubleshooting,Monitoring,,0,0.0000,0.0000,fail,fail,skip,skip
+1014641,Online Ordering,On-Demand Delivery,,0,0.0000,0.0000,fail,fail,skip,skip
+1014643,Performance Testing,Development,,0,0.0000,0.0000,fail,fail,skip,skip
+1014645,Risk Management,"Governance, Risk & Compliance",,3,4.2115,1.0000,fail,fail,pass,pass
+1014646,Healthcare CRM,Patient Experience,,0,0.0000,0.0000,fail,fail,skip,skip
+1014647,Floor Plan,Real Estate,,2,48.0624,1.0000,fail,fail,pass,pass
+1014649,Account Based Marketing,Marketing,,3,91.2375,1.0000,fail,fail,pass,pass
+1014650,Architecture,Vertical Industry,,2,48.0624,1.0000,fail,fail,pass,pass
+1014651,Artificial Intelligence,IT Software,,5,28.9842,1.0000,fail,fail,pass,pass
+1014652,Business Intelligence,Analytics Tools & Software,,0,0.0000,0.0000,fail,fail,skip,skip
+1014653,Call Center,Customer Service,,2,7.5039,1.0000,fail,fail,pass,pass
+1014654,Cloud Security,Security,,1,8.5816,1.0000,fail,fail,pass,pass
+1014655,Collaboration,IT Software,,4,45.8802,1.0000,fail,fail,pass,pass
+1014656,Construction Management,Construction,,4,86.0774,1.0000,fail,fail,pass,pass
+1014657,Content Management,IT Software,,0,0.0000,0.0000,fail,fail,skip,skip
+1014658,Content Marketing,Marketing,,0,0.0000,0.0000,fail,fail,skip,skip
+1014659,Deep Learning,Artificial Intelligence,,0,0.0000,0.0000,fail,fail,skip,skip
+1014660,DevOps,DevOps,,0,0.0000,0.0000,fail,fail,skip,skip
+1014661,Email Security,Security,,0,0.0000,0.0000,fail,fail,skip,skip
+1014662,Fitness,Vertical Industry,,1,0.3333,0.0000,fail,fail,pass,skip
+1014663,Generative AI,Artificial Intelligence,,0,0.0000,0.0000,fail,fail,skip,skip
+1014664,"Governance, Risk and Compliance (GRC)",IT Software,,6,20.5600,1.0000,fail,fail,pass,pass
+1014665,Graphic Design,Design,,1,0.5000,0.0000,fail,fail,pass,skip
+1014666,Identity Management,Security,,1,8.5816,1.0000,fail,fail,pass,pass
+1014667,Internal Communications,Collaboration & Productivity,,1,6.0527,1.0000,fail,fail,pass,pass
+1014668,Knowledge Management,Content Management,,3,10.3928,1.0000,fail,fail,pass,pass
+1014670,Marine,Vertical Industry,,1,0.5000,0.0000,fail,fail,pass,skip
+1014672,Nonprofit,Vertical Industry,,1,6.0527,1.0000,fail,fail,pass,pass
+1014673,Oil and Gas,Vertical Industry,,1,0.2941,1.0000,fail,fail,pass,pass
+1014674,Point of Sale,Commerce,,0,0.0000,0.0000,fail,fail,skip,skip
+1014675,Procurement,ERP,,2,9.0361,1.0000,fail,fail,pass,pass
+1014676,Public Relations,Marketing,,0,0.0000,0.0000,fail,fail,skip,skip
+1014677,Quoting,Sales Tools,,1,0.1111,1.0000,fail,fail,pass,pass
+1014678,Social Media Marketing,Marketing,,1,0.7333,1.0000,fail,fail,pass,pass
+1014679,Talent Management,HR,,8,210.8612,1.0000,fail,pass,pass,pass
+1014680,Team Communication,Collaboration & Productivity,,0,0.0000,0.0000,fail,fail,skip,skip
+1014681,Video Management,Design,,0,0.0000,0.0000,fail,fail,skip,skip
+1014682,Vulnerability Management,Security,,0,0.0000,0.0000,fail,fail,skip,skip
+1014715,Backend as a Service (BaaS),Development,,5,45.1250,0.8000,fail,fail,fail,pass
+1014748,Red Teaming Tools,System Security,,13,26.6389,1.0000,pass,fail,pass,pass
+1014781,AI Agent Integration Tools Platforms,AI Agents,,16,78.4708,0.9375,pass,fail,pass,pass
+1014814,Player Support Platforms,Game Development,,6,16.3579,1.0000,fail,fail,pass,fail
+1014847,Anthropic Claude Consulting Services,Ecosystem Service Providers,services,10,4.3947,1.0000,,,,
+1014880,Manufacturing,Manufacturing,,3,4.8566,1.0000,fail,fail,pass,pass
+1014915,PACS,Medical Imaging,,2,21.0000,1.0000,fail,fail,pass,pass
+1014948,Event Lead Capture,Event Management,,21,328.0894,1.0000,pass,pass,fail,pass
+1014981,Agentic Financial Crime Platforms,,,5,5.3333,1.0000,fail,fail,pass,pass
+1015,Oracle Database Resellers,Oracle Channel Partners,services,5,0.9044,1.0000,,,,
+1015014,Agriculture & Farm Accounting,Agriculture,,0,0.0000,0.0000,fail,fail,skip,skip
+1015015,Architecture Accounting,Accounting & Finance,,1,0.4546,1.0000,fail,fail,pass,pass
+1015016,CPA Accounting,Accounting & Finance,,1,0.4546,1.0000,fail,fail,pass,pass
+1015017,Chronic Care Management,Health Care,,1,0.3846,1.0000,fail,fail,fail,pass
+1015019,Concrete Cost Estimating,Construction Management,,2,35.8761,1.0000,fail,fail,pass,pass
+1015020,Construction,Construction,,7,87.1956,1.0000,fail,fail,pass,pass
+1015021,Construction Management Apps,Construction Management,,6,87.0845,1.0000,fail,fail,pass,pass
+1015022,Construction Payroll,HR,,1,20.2998,1.0000,fail,fail,pass,pass
+1015023,Consulting CRM,Sales Tools,,1,1.1515,1.0000,fail,fail,pass,pass
+1015026,Employee Vacation & PTO Tracking,HR,,5,204.9648,1.0000,fail,pass,pass,pass
+1015027,Enterprise Accounting,Accounting & Finance,,1,0.4546,1.0000,fail,fail,pass,pass
+1015032,HR Services,HR Services,services,2,6.1704,1.0000,,,,
+1015033,HR Software for Nonprofits,Nonprofit,,9,494.6713,1.0000,fail,pass,pass,pass
+1015035,Hotel & Hospitality Accounting,Accounting & Finance,,1,0.4546,1.0000,fail,fail,pass,pass
+1015036,Human Capital Management,HR,,8,209.1259,1.0000,fail,pass,pass,pass
+1015037,Insurance Accounting,Insurance,,1,0.4546,1.0000,fail,fail,pass,pass
+1015038,Mac EMR & Medical Billing,Health Care,,1,0.3846,1.0000,fail,fail,fail,pass
+1015040,Manufacturing Project Management,"Project, Portfolio & Program Management",,0,0.0000,0.0000,fail,fail,skip,skip
+1015041,Marketing,Marketing,,2,11.9833,1.0000,fail,fail,pass,pass
+1015043,Medical,Health Care,,1,0.3846,1.0000,fail,fail,fail,pass
+1015046,Payroll Software for Mac,HR,,4,204.7341,1.0000,fail,pass,pass,pass
+1015047,Private Duty Care,Ambulatory,,1,2.8750,1.0000,fail,fail,pass,pass
+1015052,Resort Management,Hotel,,1,0.4000,1.0000,fail,fail,pass,pass
+1015053,Staffing Services,Staffing Services,services,1,0.3704,1.0000,,,,
+1015054,Web Based Medical Billing,Health Care Operations,,1,0.3846,1.0000,fail,fail,fail,pass
+1015087,MCP Server Infrastructure Platforms,Artificial Intelligence,,6,12.0833,1.0000,fail,fail,pass,pass
+1015120,Agentic GTM Platforms,AI Agents,,22,250.1496,0.8636,pass,pass,pass,pass
+1015153,Cyber Risk Quantification (CRQ) Tools,"Governance, Risk & Compliance",,6,11.2500,1.0000,fail,fail,pass,pass
+1015186,AI Legal Operating System,AI Agents,,9,73.9361,1.0000,fail,fail,pass,pass
+1015187,OpenAI Consulting Services,Ecosystem Service Providers,services,43,43.6269,0.9302,,,,
+1015220,Infrastructure Digital Twin Software,Artificial Intelligence,,1,1.0000,1.0000,fail,fail,pass,pass
+1015286,Bare Metal as a Service (BMaaS),IT Infrastructure,,8,69.2404,0.8750,fail,fail,pass,fail
+1015319,Real Estate Rental Tax Qualification,Real Estate,,2,2.0000,1.0000,fail,fail,fail,fail
+1015418,Chargeback Management,Payment,,10,72.0190,1.0000,pass,fail,pass,pass
+1015451,Physical Key Management,Vertical Industry,,5,94.3333,1.0000,fail,fail,pass,pass
+1015484,AI Insurance Assistant Tools,,,5,22.1667,0.8000,fail,fail,pass,fail
+1015517,AI Voice Agent Platform,Artificial Intelligence,,8,478.3080,1.0000,fail,pass,pass,pass
+1015550,Compliance Management,"Governance, Risk & Compliance",,58,485.1725,1.0000,pass,pass,pass,pass
+1015583,Identity Governance and Administration (IGA),Identity Management,,17,41.2705,1.0000,pass,fail,pass,pass
+1015616,Certification Program Management,Training eLearning,,0,0.0000,0.0000,fail,fail,skip,skip
+1016,Other Oracle Resellers,Oracle Channel Partners,other,0,0.0000,0.0000,,,,
+1017,Other Travel Arrangement,Travel Arrangement,other,14,35.5000,0.8571,,,,
+1018,Veterinary Practice Management,Veterinary,,18,52.9000,1.0000,pass,fail,pass,pass
+1019,Other Veterinary,Veterinary,other,13,35.0000,1.0000,,,,
+1020,Vineyard Management,Winery,,1,1.5000,1.0000,fail,fail,pass,pass
+1021,Winery Management,Winery,,3,3.5000,1.0000,fail,fail,pass,pass
+1022,Other VARs,Value-Added Resellers (VARs),other,5,19.5824,1.0000,,,,
+1025,Personal Training,Fitness,,36,396.6501,0.9722,pass,pass,fail,pass
+1028,Other Retail,Retail,other,15,24.5667,1.0000,,,,
+1029,Automotive Digital Retailing,Automotive,,8,23.5333,1.0000,fail,fail,pass,fail
+1032,K-12 Student Information Systems,Student Information Systems (SIS),,40,84.2833,1.0000,pass,fail,pass,pass
+1034,Sales Coaching,Sales Acceleration,,134,1760.2167,0.9776,pass,pass,pass,pass
+1035,Bot Platforms,Conversational Intelligence,,83,369.7855,0.9639,pass,pass,pass,pass
+1036,Account Data Management,Account-Based Marketing,,54,583.7562,0.9815,pass,pass,pass,pass
+1037,Marketing Account Intelligence,Account-Based Data,,82,891.0334,0.9634,pass,pass,pass,fail
+1038,Account-Based Analytics,Account-Based Marketing,,43,333.8219,1.0000,pass,pass,pass,pass
+104,Electronic Data Interchange (EDI),Data Integration Tools,,37,329.4523,1.0000,pass,pass,pass,pass
+1041,Big Data Analytics,Big Data,,41,235.2215,0.9756,pass,pass,pass,pass
+1042,Big Data Processing and Distribution,Big Data,,44,211.9883,0.8636,pass,pass,pass,pass
+1046,Content Writing Services,Creative Services,services,34,93.8331,1.0000,,,,
+1047,Graphic Design Services,Creative Services,services,53,159.0799,1.0000,,,,
+1048,User Experience (UX) Design Services,Creative Services,services,74,77.2202,0.9865,,,,
+1049,Website Design,Creative Services,services,142,360.7702,0.9507,,,,
+105,Portals,Development,,15,188.4717,1.0000,pass,pass,pass,pass
+1052,Android Developers,Mobile App Development,services,102,77.0428,0.9902,,,,
+1053,Cross-Platform Developers,Mobile App Development,services,63,52.5779,1.0000,,,,
+1054,Internet of Things (IoT) Developers,Mobile App Development,services,25,28.2111,1.0000,,,,
+1055,iOS Developers,Mobile App Development,services,109,85.1517,0.9817,,,,
+1056,Wearable App Development,Mobile App Development,services,17,8.8917,1.0000,,,,
+1057,Testing and QA,Development Services,services,55,245.5347,1.0000,,,,
+1059,Drupal Development,Web Developers,services,18,15.7557,1.0000,,,,
+1060,E-Commerce Development,Web Developers,services,90,115.9981,0.9889,,,,
+1061,Java Development,Web Developers,services,19,7.9068,1.0000,,,,
+1062,.NET Developers,Web Developers,services,34,36.2088,1.0000,,,,
+1063,PHP Developers,Web Developers,services,34,17.8582,1.0000,,,,
+1064,Python and Django Developers,Web Developers,services,16,9.3500,1.0000,,,,
+1065,Ruby on Rails Developers,Web Developers,services,13,6.6014,1.0000,,,,
+1066,Sitecore Developers,Web Developers,services,5,11.2976,1.0000,,,,
+1067,WordPress Developers,Web Developers,services,46,183.9394,1.0000,,,,
+1068,Other Creative Services,Creative Services,other,12,122.0833,1.0000,,,,
+1069,Other Development Services,Development Services,other,57,148.1551,1.0000,,,,
+1070,Windows Developers,Mobile App Development,services,5,1.3174,1.0000,,,,
+1072,Mobile Application Management,IT Management,,25,211.8488,1.0000,pass,pass,pass,pass
+1073,Enterprise Mobility Management,IT Management,,25,253.9182,1.0000,pass,pass,pass,pass
+1074,Sales Consulting,Business Services,services,42,141.0774,1.0000,,,,
+1075,Video Production Companies,Creative Services,services,31,138.7753,0.9677,,,,
+1076,Marketing Automation Consulting,Marketing Services,services,32,32.7986,1.0000,,,,
+1077,Natural Language Generation (NLG),Natural Language Processing (NLP),,20,129.8073,0.8500,pass,pass,pass,fail
+1079,Encryption,Confidentiality,,46,114.6167,1.0000,pass,pass,pass,pass
+108,Automation Testing,DevOps,,107,530.4145,0.9813,pass,pass,pass,pass
+1087,IoT Security Solutions,System Security,,18,55.5692,1.0000,pass,fail,pass,pass
+1090,Board Management,Collaboration & Productivity,,32,382.9193,0.9688,pass,pass,pass,pass
+1092,Application Security Services,Security and Privacy Services,services,19,32.7307,1.0000,,,,
+1093,Data Security Services,Security and Privacy Services,services,12,26.9548,1.0000,,,,
+1094,Email Security Services,Security and Privacy Services,services,11,14.4340,0.9091,,,,
+1095,Endpoint Security Services,Security and Privacy Services,services,14,11.8479,1.0000,,,,
+1096,Incident Response Services,Security and Privacy Services,services,18,13.4923,1.0000,,,,
+1097,IT Compliance Services,Security and Privacy Services,services,40,101.8999,1.0000,,,,
+1098,Managed Security Services (MSSP),Security and Privacy Services,services,48,118.7329,0.9792,,,,
+1099,Network Security Services,Security and Privacy Services,services,19,31.1574,1.0000,,,,
+11,Digital Analytics,Marketing,,164,880.8971,0.9512,pass,pass,pass,pass
+1100,Threat Intelligence Services,Security and Privacy Services,services,12,9.5333,1.0000,,,,
+1101,Vulnerability Assessment Services,Security and Privacy Services,services,29,70.1070,1.0000,,,,
+1102,Other Security Services,Security and Privacy Services,other,6,5.6722,1.0000,,,,
+1103,Coworking Spaces,Other Services,services,8,21.0000,1.0000,,,,
+1108,Financial Close,Accounting & Finance,,64,473.0286,0.9844,pass,pass,pass,pass
+1109,Disaster Recovery as a Service (DRaaS),Data Recovery,,24,90.6587,0.9583,pass,fail,pass,pass
+1110,Quote-to-Cash Consulting,Solution Consulting,services,10,3.5134,1.0000,,,,
+1112,Restaurant POS,Restaurant,,58,311.6293,0.9310,pass,pass,pass,pass
+1113,Webinar,Marketing,,70,1150.1384,0.9857,pass,pass,fail,pass
+1114,Rewards and Incentives,Marketing,,87,5187.6562,1.0000,pass,pass,pass,pass
+1115,SD-WAN,IT Management,,28,138.8249,0.9643,pass,pass,pass,pass
+1119,Salesforce CRM Document Generation,Sales Acceleration,,26,134.3727,1.0000,pass,pass,pass,pass
+112,Browser,Collaboration & Productivity,,25,526.8000,0.9600,pass,pass,fail,pass
+1122,Productivity Bots,Collaboration & Productivity,,96,819.1877,0.9792,pass,pass,pass,pass
+1131,Container Engine,Containerization,,8,150.8168,1.0000,fail,pass,pass,pass
+1132,Container Orchestration,Containerization,,28,261.3802,0.7857,pass,pass,pass,pass
+1133,Container Registry,Containerization,,9,34.2377,0.8889,fail,fail,pass,pass
+1134,Container Networking,Containerization,,12,108.7071,0.8333,pass,pass,pass,pass
+1135,Runtime,Containerization,,1,1.0000,1.0000,fail,fail,pass,pass
+1136,Log Analysis,DevSecOps																											,,49,131.8826,1.0000,pass,pass,pass,pass
+1137,Service Discovery,Containerization,,8,29.7500,0.7500,fail,fail,pass,pass
+1146,Amazon Web Services Channel Partners,Value-Added Resellers (VARs),services,33,68.2043,0.9091,,,,
+1149,Enterprise Information Archiving,IT Management,,17,32.7510,1.0000,pass,fail,pass,pass
+1154,Real Estate License School,Real Estate,,0,0.0000,0.0000,fail,fail,skip,skip
+1155,Other Agriculture,Agriculture,other,3,2.0000,1.0000,,,,
+1156,Precision Agriculture,Agriculture,,2,3.2500,1.0000,fail,fail,pass,fail
+1157,Smart Irrigation Systems,Agriculture,,3,7.2500,1.0000,fail,fail,fail,fail
+1158,UAV,Agriculture,,3,7.0000,1.0000,fail,fail,pass,pass
+1162,File Migration,Content Management,,31,337.5914,1.0000,pass,pass,pass,pass
+1163,Google Workspace Marketplace,Marketplace Apps,,2,1.2065,1.0000,fail,fail,pass,fail
+1164,Google Workspace Business Tools,Marketplace Apps,,2,5.2500,1.0000,fail,fail,pass,pass
+1165,Google Workspace for Finance,Marketplace Apps,,5,19.8000,1.0000,fail,fail,pass,pass
+1166,Google Workspace Administration,Marketplace Apps,,18,38.4414,0.8333,pass,fail,pass,pass
+1167,Google Workspace ERP,Marketplace Apps,,0,0.0000,0.0000,fail,fail,skip,skip
+1168,Google Workspace Productivity Tools,Marketplace Apps,,6,17.7071,1.0000,fail,fail,pass,pass
+1169,Google Workspace Creative Tools,Marketplace Apps,,4,35.2500,1.0000,fail,fail,pass,pass
+1170,Google Workspace Development Tools,Marketplace Apps,,4,17.0000,0.0000,fail,fail,pass,skip
+1172,Google Workspace Project Management,Marketplace Apps,,12,29.9818,1.0000,pass,fail,pass,pass
+1174,Google Workspace Academic,Marketplace Apps,,1,2.0000,1.0000,fail,fail,fail,pass
+1175,Google Workspace Teacher Resources,Marketplace Apps,,2,4.0000,0.5000,fail,fail,fail,fail
+1176,Google Workspace Utilities,Marketplace Apps,,7,10.5833,1.0000,fail,fail,pass,pass
+1177,Google Workspace Communication Tools,Marketplace Apps,,15,723.6042,0.9333,pass,pass,pass,pass
+1178,Google Workspace for Marketing,Marketplace Apps,,12,252.8344,0.9167,pass,pass,pass,fail
+1179,Google Workspace for HR,Marketplace Apps,,4,6.9583,0.7500,fail,fail,pass,pass
+118,VoIP Providers,Collaboration & Productivity,,150,1918.8741,0.9933,pass,pass,pass,pass
+1181,ETL Tools,Cloud Data Integration,,132,601.9302,0.9773,pass,pass,pass,pass
+1182,iPaaS,Cloud Data Integration,,136,1002.4051,1.0000,pass,pass,pass,pass
+1183,E-Commerce Data Integration,Data Integration Tools,,76,305.1932,0.9868,pass,pass,pass,pass
+1184,Stream Analytics,Cloud Data Integration,,30,121.0826,0.9000,pass,pass,pass,pass
+1185,Enterprise Service Bus (ESB),Cloud Data Integration,,22,73.9090,0.9545,pass,fail,pass,pass
+1187,Other Cloud Integration,IT Infrastructure,other,14,17.9833,0.9286,,,,
+1190,Cloud Migration,Cloud Data Integration,,58,439.4679,0.9483,pass,pass,pass,pass
+1192,Employee Intranet,Team Collaboration,,84,1882.5249,0.9762,pass,pass,pass,pass
+1193,Browser Isolation,Web Security,,16,132.5536,1.0000,pass,pass,fail,pass
+1194,Quality Management (QMS),"Environmental, Quality and Safety Management",,81,233.1741,1.0000,pass,pass,pass,pass
+1195,Security Awareness Training,Vulnerability Management,,89,1118.5321,0.9888,pass,pass,pass,pass
+1196,Closed Captioning Services,Translation Services,services,10,8.1000,1.0000,,,,
+1197,Online Learning Platform,Education,,109,750.3711,0.9541,pass,pass,fail,pass
+1198,Software Asset Management Tools,IT Management,,32,102.9008,1.0000,pass,pass,pass,pass
+1199,Managed Services,Professional Services,services,34,30.2075,1.0000,,,,
+1201,Employee Recognition,Talent Management,,137,6821.4521,1.0000,pass,pass,pass,pass
+1202,Customer Data Platform (CDP),Marketing,,123,492.9677,0.9837,pass,pass,pass,pass
+1203,Application Portfolio Management,IT Management,,16,87.4834,1.0000,pass,fail,pass,pass
+1204,Enterprise Architecture Tools,IT Management,,20,82.8611,0.9500,pass,fail,pass,pass
+1205,Headless CMS,Content Management,,47,371.6292,1.0000,pass,pass,pass,pass
+1206,Robotic Process Automation (RPA),Process Automation,,50,695.1681,0.9600,pass,pass,pass,pass
+1208,Admission-Based Nonprofit,Nonprofit,,31,71.7940,1.0000,pass,fail,pass,pass
+1209,Nonprofit Payment Gateway,Nonprofit,,13,63.0500,1.0000,pass,fail,pass,pass
+1210,Strategic Planning and Execution,"Project, Portfolio & Program Management",,58,233.0436,1.0000,pass,pass,pass,pass
+1215,AR SDK,AR Development,,15,22.9917,1.0000,pass,fail,pass,pass
+1218,VR SDK,VR Development,,14,26.0972,0.9286,pass,fail,pass,pass
+122,Application Server,IT Infrastructure,,14,40.4524,0.7857,pass,fail,pass,pass
+1220,Emergency Medical Services,Public Safety,services,12,19.6417,1.0000,,,,
+1221,Load Balancing,Hosting,,31,192.7625,0.9032,pass,pass,pass,pass
+1222,E-Notary,Legal,,5,33.1363,1.0000,fail,fail,pass,pass
+1224,Customer Journey Analytics,Marketing,,116,751.5995,1.0000,pass,pass,pass,pass
+1225,Cryptocurrency Exchanges,Cryptocurrency,,63,144.8333,1.0000,pass,pass,fail,fail
+1226,Cryptocurrency Wallets,Cryptocurrency,,27,45.2889,1.0000,pass,fail,fail,pass
+1227,Cryptocurrency Mining,Cryptocurrency,,6,45.0000,0.8333,fail,fail,fail,fail
+1229,DDoS Protection,Web Security,,29,231.1069,0.9655,pass,pass,pass,pass
+1232,Other Government,Public Sector,other,10,16.0000,1.0000,,,,
+1233,Video CMS,Content Management,,59,730.6466,0.9831,pass,pass,pass,pass
+1234,Blockchain Platforms,Blockchain,,15,35.9722,0.9333,pass,fail,pass,pass
+1235,Sales Tax and VAT Compliance,Tax Software,,44,496.2994,0.9773,pass,pass,pass,pass
+1236,IT Alerting,IT Management,,63,342.9612,1.0000,pass,pass,pass,pass
+1239,Sports League Management,Sports,,27,95.6417,1.0000,pass,fail,pass,pass
+1240,Other Gym,Fitness,other,0,0.0000,0.0000,,,,
+1241,Recruiting Automation,Recruiting,,180,1388.5515,0.9833,pass,pass,pass,pass
+1242,Package Tracking,Real Estate,,9,106.8869,1.0000,fail,pass,pass,pass
+1243,VR Marketplace,VR Development,,2,2.5000,1.0000,fail,fail,pass,pass
+1244,VR Game Engine,Virtual Reality,,5,9.9083,1.0000,fail,fail,fail,pass
+1245,AR Game Engine,Augmented Reality,,3,6.8333,1.0000,fail,fail,fail,pass
+1247,Lease Accounting,Real Estate,,19,95.5511,1.0000,pass,fail,pass,pass
+1248,AR WYSIWYG Editor,AR Development,,6,4.7500,0.8333,fail,fail,pass,pass
+1250,Chatbots,Conversational Intelligence,,266,1446.1090,0.9624,pass,pass,pass,pass
+1254,Process Mining,Process Automation,,26,398.1318,1.0000,pass,pass,pass,pass
+1257,Virtual IT Labs,IT Management,,17,62.6048,1.0000,pass,fail,pass,pass
+1258,Local Listing Management,Local Marketing,,51,253.7246,1.0000,pass,pass,pass,pass
+1260,Text Analysis,Analytics Tools & Software,,63,252.1515,0.9365,pass,pass,pass,pass
+1262,AR Training Simulator,Augmented Reality,,6,5.2639,1.0000,fail,fail,fail,fail
+1263,Crop Management,Agriculture,,1,4.0000,1.0000,fail,fail,pass,pass
+1264,VR Training Simulator,Virtual Reality,,15,39.2222,0.9333,pass,fail,pass,pass
+1265,Meeting Room Booking Systems,Office Management Software,,59,188.0941,0.9831,pass,pass,pass,pass
+1267,Battery Storage Systems,Greentech,services,2,2.0000,1.0000,,,,
+1268,Batteries,Greentech,services,0,0.0000,0.0000,,,,
+1269,AR Content Management Systems,Augmented Reality,,5,18.8472,1.0000,fail,fail,pass,pass
+1270,VR Content Management Systems,Virtual Reality,,7,21.5972,1.0000,fail,fail,pass,pass
+1285,Virtual Routers,IT Infrastructure,,4,6.4500,1.0000,fail,fail,pass,pass
+1289,Networking Hardware,IT Hardware,,8,19.0000,1.0000,fail,fail,pass,pass
+1295,Servers,IT Hardware,,10,30.0000,1.0000,pass,fail,pass,pass
+1298,Data Center Infrastructure Management (DCIM),IT Infrastructure,,15,43.7904,1.0000,pass,fail,pass,pass
+1299,Data Center Networking,IT Infrastructure,,12,90.8673,1.0000,pass,fail,pass,pass
+1302,AR Visualization,Augmented Reality,,25,37.3762,1.0000,pass,fail,pass,pass
+1304,VR Visualization,Virtual Reality,,7,9.9306,1.0000,fail,fail,pass,pass
+1305,Other Fitness,Fitness,other,2,2.0000,1.0000,,,,
+1309,Aviation Compliance Monitoring,Aviation,,5,28.6000,0.8000,fail,fail,pass,pass
+131,Supply Chain Suites,Supply Chain Management,,25,25.6644,0.9600,pass,fail,pass,pass
+1310,Aviation Authoring,Aviation,,2,0.6000,1.0000,fail,fail,pass,pass
+1311,Flight Operation Manual Authoring,Aviation,,2,1.4000,1.0000,fail,fail,pass,pass
+1312,Aviation Document Distribution,Aviation,,3,7.6000,1.0000,fail,fail,fail,pass
+1314,Managed Print Services,Business Services,services,3,4.0000,1.0000,,,,
+1315,Home Furnishing,Vertical Industry,,4,4.7500,0.7500,fail,fail,pass,pass
+1316,User-Generated Content,Content Management,,43,240.6740,1.0000,pass,pass,pass,pass
+1319,Email Verification,Collaboration & Productivity,,93,1747.0273,0.9785,pass,pass,pass,pass
+132,Catalog Management,E-Commerce,,60,293.2883,0.9833,pass,pass,pass,pass
+1320,Acumatica Consulting,Acumatica ERP Consulting,services,10,33.1186,1.0000,,,,
+1321,Awards Management,Vertical Industry,,16,157.5111,1.0000,pass,pass,pass,pass
+1322,Managed Live Chat,Other Services,services,17,30.6262,1.0000,,,,
+1324,Retail Task Management,Retail,,29,72.0730,1.0000,pass,fail,pass,pass
+1327,Online Proofing,Content Management,,26,170.2600,1.0000,pass,pass,pass,pass
+133,Vendor Management,Procurement,,99,540.1220,1.0000,pass,pass,pass,pass
+1330,SaaS Management Platforms (SMP),IT Management,,29,111.0221,0.9655,pass,pass,pass,pass
+1331,Subscription Analytics,E-Commerce,,44,131.2891,1.0000,pass,pass,pass,pass
+1333,IBM Storage VARs,IBM Channel Partners,services,9,8.0909,1.0000,,,,
+1334,IBM Server VARs,IBM Channel Partners,services,6,1.0544,1.0000,,,,
+1335,IBM Security VARs,IBM Channel Partners,services,7,3.0544,0.8571,,,,
+1336,Financial Data APIs,Financial Services,services,44,115.2365,0.9318,,,,
+1338,Converged Infrastructure,IT Hardware,,1,1.0000,1.0000,fail,fail,fail,fail
+134,Demand Planning,Supply Chain & Logistics,,59,110.1387,0.9831,pass,pass,pass,pass
+1340,Storage Systems,IT Hardware,,12,76.0000,1.0000,pass,fail,pass,pass
+1346,Conversational Marketing,Marketing,,159,1215.8551,0.9874,pass,pass,pass,pass
+1347,Drone Analytics,Analytics Tools & Software,,11,26.0000,1.0000,pass,fail,pass,pass
+1350,Freelancer Management Systems,HR,,24,759.3143,0.9583,pass,pass,fail,pass
+1351,Alumni Management,Vertical Industry,,15,72.0693,1.0000,pass,fail,pass,pass
+1352,Grocery Delivery,On-Demand Delivery,,19,25.3690,0.8947,pass,fail,pass,pass
+1353,On-Demand Catering,On-Demand Delivery,,13,29.6417,1.0000,pass,fail,pass,fail
+1354,OCR,Content Management,,102,440.0182,0.9412,pass,pass,pass,pass
+1355,Managed DNS Solutions,Hosting,,28,102.6975,0.9643,pass,pass,pass,pass
+1357,Network Management Tools,IT Infrastructure,,38,151.4348,1.0000,pass,pass,pass,pass
+1358,Sales Training and Onboarding,Sales Acceleration,,89,415.9663,0.9888,pass,pass,pass,pass
+1359,Guest Messaging,Hotel,,13,20.9167,0.8462,pass,fail,fail,pass
+1361,Accounts Receivable,Accounting & Finance,,102,519.5396,0.9804,pass,pass,pass,pass
+1362,Subscription Revenue Management,E-Commerce,,64,220.9741,1.0000,pass,pass,pass,pass
+1363,Desktop Search,Content Management,,8,20.2000,0.8750,fail,fail,pass,pass
+1364,Admissions and Enrollment Management,Education,,33,84.1500,1.0000,pass,fail,pass,pass
+1365,Mental Health,Ambulatory,,59,203.5600,0.9831,pass,pass,fail,pass
+1367,Ride Sharing,B2B Marketplaces,,11,18.1667,1.0000,pass,fail,pass,pass
+1369,Handwritten Notes,Collaboration & Productivity,,9,65.3333,1.0000,fail,fail,pass,fail
+1370,Sweepstakes,Marketing,,21,64.9000,0.9048,pass,fail,pass,pass
+1372,On-Demand Wellness,B2B Marketplaces,,3,14.1001,1.0000,fail,fail,pass,pass
+1373,Mentoring,Training eLearning,,24,157.9007,1.0000,pass,pass,pass,pass
+1374,Tutoring,Education,,17,18.8333,0.9412,pass,fail,fail,pass
+1377,Lead Generation Services,Marketing Services,services,146,611.9093,0.9932,,,,
+1378,Venue Management,Event Management,,29,76.6089,0.9655,pass,fail,pass,pass
+1379,User Research,Marketing,,94,617.5532,0.9787,pass,pass,pass,pass
+138,Other Supply & Logistics,Supply Chain & Logistics,other,21,58.2000,0.9524,,,,
+1380,PEO Providers,HR,,28,419.9776,1.0000,pass,pass,pass,pass
+1382,Social Discovery,Legal,,1,1.0000,1.0000,fail,fail,pass,pass
+1384,Enterprise Payment,Accounting & Finance,,65,192.8899,0.9692,pass,pass,pass,pass
+1385,Industrial AR Platforms,Augmented Reality,,6,2.7889,1.0000,fail,fail,pass,pass
+1387,SaaS Spend Management,IT Management,,46,241.3669,0.9565,pass,pass,pass,pass
+1389,AI Sales Assistant,Sales Tools,,370,4993.5538,0.9757,pass,pass,pass,pass
+1390,Merchant Marketing,B2B Marketplaces,,6,36.1001,0.8333,fail,fail,pass,pass
+1393,VR Collaboration,Virtual Reality,,10,22.0395,1.0000,pass,fail,pass,pass
+1394,Event Networking and Matchmaking,Event Management,,42,144.7466,1.0000,pass,pass,pass,pass
+1395,Collections Management,Museum,,5,15.1667,1.0000,fail,fail,fail,pass
+1396,Museum Management,Museum,,8,12.1000,1.0000,fail,fail,pass,pass
+1397,Gallery Management,Museum,,3,1.8333,1.0000,fail,fail,fail,pass
+1398,Session Replay,Conversion Rate Optimization Tools,,49,450.6596,0.9796,pass,pass,pass,pass
+1399,409A Valuations Providers,Business Finance,services,7,208.0000,1.0000,,,,
+1401,Virtual Private Cloud (VPC),IT Infrastructure,,13,30.7024,0.8462,pass,fail,pass,pass
+1403,ServiceNow Store Apps,Marketplace Apps,,161,639.8529,0.9503,pass,pass,pass,pass
+1404,Recruitment Marketing Agencies,Staffing Services,services,3,4.3750,1.0000,,,,
+1405,Trade Promotion Management,Consumer Goods Software,,16,24.3575,1.0000,pass,fail,pass,pass
+1408,Critical Event Management (CEM) Platforms,Public Safety,,12,22.5417,1.0000,pass,fail,pass,pass
+1409,Terminal Emulator,IT Management,,10,21.5000,0.9000,pass,fail,fail,pass
+1410,Financial Wellness,HR,,40,778.1667,0.9750,pass,pass,pass,fail
+1411,Health Care Credentialing,Health Care Operations,,20,51.1893,0.9500,pass,fail,pass,pass
+1414,Digital Experience Platforms (DXP),Content Management,,45,306.3737,1.0000,pass,pass,pass,pass
+1417,Restaurant Inventory Management,Restaurant,,27,559.7809,0.9630,pass,pass,pass,pass
+1418,Restaurant Business Intelligence & Analytics,Restaurant,,35,251.0308,0.9714,pass,pass,pass,pass
+142,Content Delivery Network (CDN),Hosting,,51,488.9380,0.9608,pass,pass,fail,pass
+1421,Technical Skills Screening,Pre-Employment Screening,,53,899.6638,0.9811,pass,pass,fail,pass
+1422,Runtime Application Self-Protection (RASP) Tools,Application Security,,12,28.3976,1.0000,pass,fail,pass,pass
+1426,Archive Storage Solutions,Storage Management,,9,24.7745,0.8889,fail,fail,pass,pass
+1427,Object Storage Solutions,Storage Management,,27,237.2595,0.9630,pass,pass,fail,pass
+1428,Hybrid Cloud Storage Solutions,Storage Management,,26,86.2345,0.9615,pass,fail,pass,pass
+1429,Block Storage,Storage Management,,15,72.1694,0.9333,pass,fail,pass,pass
+143,Domain Registrars,Hosting,,112,354.3877,0.9643,pass,pass,fail,pass
+1435,Customer Advocacy,Brand Advocacy,,57,420.6664,1.0000,pass,pass,pass,pass
+1436,Employee Advocacy,Brand Advocacy,,25,288.0834,1.0000,pass,pass,pass,pass
+1437,Anti-Money Laundering (AML),"Governance, Risk & Compliance",,86,391.5508,0.9535,pass,pass,pass,pass
+1438,Audit Management,"Governance, Risk & Compliance",,46,141.9403,1.0000,pass,pass,pass,pass
+1439,Regulatory Change Management,"Governance, Risk & Compliance",,68,173.2364,1.0000,pass,pass,pass,pass
+1440,IT Risk Management,Risk Assessment,,65,315.7746,0.9846,pass,pass,pass,pass
+1441,Third Party & Supplier Risk Management,"Governance, Risk & Compliance",,82,346.0177,0.9878,pass,pass,pass,pass
+1442,Business Continuity Management,"Governance, Risk & Compliance",,40,150.8239,1.0000,pass,pass,pass,pass
+1443,Operational Risk Management,"Governance, Risk & Compliance",,39,106.1523,1.0000,pass,pass,pass,pass
+1444,Ethics and Compliance Learning,"Governance, Risk & Compliance",,36,145.8954,1.0000,pass,pass,pass,pass
+1445,Policy Management,"Governance, Risk & Compliance",,51,259.7032,1.0000,pass,pass,pass,pass
+1446,Disclosure Management,"Governance, Risk & Compliance",,23,121.9704,1.0000,pass,pass,pass,pass
+1447,Enterprise Risk Management (ERM),"Governance, Risk & Compliance",,49,259.8663,1.0000,pass,pass,pass,pass
+1448,Identity Resolution,Digital Advertising Tech,,37,159.6432,1.0000,pass,pass,pass,fail
+1450,Marketing Analytics Services,Marketing Services,services,22,35.8190,1.0000,,,,
+1451,Visual Configuration,Quote Management,,27,82.4048,1.0000,pass,fail,fail,pass
+1452,Application Shielding,Application Security,,14,46.8174,1.0000,pass,fail,pass,pass
+1453,Retail Assortment Planning,Retail,,24,22.8741,1.0000,pass,fail,pass,pass
+1454,Yard Management,Supply Chain & Logistics,,15,63.9917,0.9333,pass,fail,pass,pass
+1455,Location-Based Marketing,Marketing,,28,53.5353,1.0000,pass,fail,pass,pass
+1457,Pharma and Biotech,Life Sciences,,30,81.7143,1.0000,pass,fail,pass,pass
+1458,Healthcare Payer Care Management Workflow Applications,Health Care Operations,,8,7.4242,1.0000,fail,fail,pass,fail
+146,IT Outsourcing,Other Services,services,80,115.5799,0.9875,,,,
+1460,Supply Chain Cost-To-Serve Analytics,Supply Chain Management,,11,11.4667,1.0000,pass,fail,pass,fail
+1461,Application Release Orchestration,DevOps,,22,84.4514,0.9545,pass,fail,pass,pass
+1462,Vendor-Neutral Archives (VNA),Medical Imaging,,1,1.5000,1.0000,fail,fail,pass,pass
+1463,Interactive Patient Care Systems (IPC),Patient Experience,,4,4.0000,0.7500,fail,fail,pass,pass
+1464,Value-Based Performance Management Analytics,Health Care,,9,4.7242,1.0000,fail,fail,pass,pass
+1465,Financial Research,Financial Services,services,60,408.3501,0.9833,,,,
+1466,Online Fax,Collaboration & Productivity,,14,480.9394,0.9286,pass,pass,pass,pass
+1468,Website Security,Web Security,,35,91.8848,0.9714,pass,fail,pass,pass
+1469,Real Estate Virtual Tour,Real Estate,,9,16.0000,0.8889,fail,fail,fail,pass
+1470,Clinical Communication and Collaboration,Health Care Operations,,23,78.4380,1.0000,pass,fail,pass,pass
+1472,Healthcare Payers' Core Administrative Processing Solutions,Health Care Operations,,7,5.9167,1.0000,fail,fail,pass,pass
+1474,Equipment Rental,Vertical Industry,,20,42.5000,0.8500,pass,fail,pass,pass
+1475,Population Health Management,Health Care,,16,10.9433,1.0000,pass,fail,pass,pass
+1476,IT Resilience Orchestration Automation (ITRO),IT Management,,10,24.2524,1.0000,pass,fail,pass,pass
+1477,Supply Chain Business Networks,Supply Chain Management,,21,60.1901,1.0000,pass,fail,pass,pass
+1478,Network Automation Tools,IT Management,,20,44.2547,0.9500,pass,fail,pass,pass
+148,Operating System,IT Infrastructure,,104,3478.9501,0.9423,pass,pass,fail,pass
+1480,Retail Distributed Order Management Systems,Retail,,23,35.4171,1.0000,pass,fail,pass,pass
+1481,Telecom Expense Management (TEM) Solutions,IT Management,,12,19.6667,1.0000,pass,fail,pass,pass
+1483,Network Sandboxing,Network Security,,8,57.5417,1.0000,fail,fail,pass,pass
+1484,Structured Data Archiving and Application Retirement,Database Software,,6,19.6000,1.0000,fail,fail,pass,pass
+1485,WAN Edge Infrastructure,IT Infrastructure,,11,15.0889,1.0000,pass,fail,pass,pass
+1486,Brokerage Trading Platforms,Financial Services,services,25,113.3333,0.8800,,,,
+1487,WAN Optimization,IT Infrastructure,,2,4.2500,1.0000,fail,fail,pass,pass
+1488,Digital Banking Platforms,Financial Services,services,24,44.1555,1.0000,,,,
+149,Social Networks,Collaboration & Productivity,,26,273.4833,0.9231,pass,pass,fail,pass
+1490,Integrated Revenue and Customer Management (IRCM) for CSPs,Vertical Industry,,7,5.8333,1.0000,fail,fail,pass,pass
+1491,Data Virtualization,Analytics Tools & Software,,16,34.6909,1.0000,pass,fail,pass,pass
+1492,Multicarrier Parcel Management Solutions,Supply Chain & Logistics,,43,152.9901,0.9767,pass,pass,pass,pass
+1494,Insight Engines,Analytics Tools & Software,,29,107.3567,1.0000,pass,pass,pass,pass
+1495,Data Masking,Data Security,,25,77.4947,1.0000,pass,fail,pass,pass
+1497,Network Access Control (NAC),Network Security,,22,62.6110,0.9545,pass,fail,pass,pass
+1498,Sales & Ops Planning,Supply Chain & Logistics,,34,63.1002,1.0000,pass,fail,pass,pass
+1500,Managed Workplace Services (MWS),IT Infrastructure,services,9,13.9286,1.0000,,,,
+1502,Meter Data Management Systems,Utilities,,5,8.6333,1.0000,fail,fail,pass,pass
+1503,Utilities’ Customer Information System (CIS),Utilities,,6,7.5000,1.0000,fail,fail,pass,pass
+1504,Third-Party Logistics,Other Services,services,16,77.5000,1.0000,,,,
+1505,Advanced Distribution Management Systems,Utilities,,2,1.3333,1.0000,fail,fail,pass,fail
+1506,Online Program Management in Higher Education,Other Services,services,2,3.0000,1.0000,,,,
+1507,Strategy and Innovation Roadmapping Tools,ERP,,52,266.6441,0.9808,pass,pass,pass,pass
+1508,Integration Brokerage,Data Integration Tools,,14,39.7000,1.0000,pass,fail,pass,pass
+1509,Event Stream Processing,Big Data,,29,95.1568,0.9310,pass,fail,pass,pass
+1510,Hadoop Operations,Professional Services,services,0,0.0000,0.0000,,,,
+1511,Supply Chain Consulting Firms,Business Services,services,8,18.3684,1.0000,,,,
+1512,"ITSM Tool Implementation, Consulting, and Managed Services",Other Services,services,12,11.5663,1.0000,,,,
+1513,Business Process Outsourcing (BPO) Service,Business Finance,services,29,139.6911,1.0000,,,,
+1514,MPM and MbM Technology for Process Manufacturing,Vertical Industry,,3,30.2500,1.0000,fail,fail,pass,pass
+1516,File Recovery,Backup,,47,494.1910,1.0000,pass,pass,fail,pass
+1517,Server Backup,Backup,,62,690.3745,0.9839,pass,pass,fail,pass
+1521,Dynamic Application Security Testing (DAST),DevSecOps																											,,49,104.2100,1.0000,pass,pass,pass,pass
+1523,Revenue Operations Services,Business Services,services,50,224.0927,1.0000,,,,
+1527,Lead Retrieval,Event Management,,14,245.3982,1.0000,pass,pass,fail,pass
+1528,E-Commerce Personalization,E-Commerce,,130,635.7279,1.0000,pass,pass,pass,pass
+1531,Enterprise Content Delivery Network (eCDN),Hosting,,7,26.1509,1.0000,fail,fail,pass,pass
+1532,Investment Portfolio Management,Financial Services,services,37,199.0179,1.0000,,,,
+1534,Church Presentation,Church,,7,34.0000,1.0000,fail,fail,pass,pass
+1535,Managed File Transfer (MFT),IT Infrastructure,,39,308.7276,1.0000,pass,pass,pass,pass
+1536,Treasury Management Systems,Accounting & Finance,,45,170.9278,1.0000,pass,pass,pass,pass
+1538,Budgeting and Forecasting,Accounting & Finance,,99,437.1511,0.9899,pass,pass,pass,pass
+1540,Asset Leasing,Asset Management,,7,9.8333,1.0000,fail,fail,pass,pass
+1541,Mortgage CRM,Loan,services,11,43.0333,1.0000,,,,
+1542,Concierge,Hotel,,3,7.3333,1.0000,fail,fail,fail,pass
+1544,Mileage Tracking,Travel & Expense,,27,284.0813,1.0000,pass,pass,pass,pass
+1546,Print Management,Office Management Software,,16,99.7500,0.9375,pass,fail,pass,pass
+1547,Relocation Management Services,HR Services,services,3,6.0000,1.0000,,,,
+1548,Bid Management,Construction Management,,47,212.7750,0.9787,pass,pass,pass,pass
+1549,Channel Management,Hotel,,22,177.5667,1.0000,pass,pass,fail,pass
+155,Gamification,Marketing,,38,176.5849,0.9737,pass,pass,pass,pass
+1550,Financial Analysis,Accounting & Finance,,79,361.1038,0.9873,pass,pass,pass,pass
+1551,Technical Skills Development,Education,,64,521.1185,0.9219,pass,pass,pass,pass
+1552,ETO ERP,ERP,,12,20.0154,1.0000,pass,fail,pass,pass
+1553,Discrete ERP,ERP,,69,344.3799,1.0000,pass,pass,pass,pass
+1554,Distribution ERP,ERP,,50,280.5932,1.0000,pass,pass,pass,pass
+1555,Mixed Mode ERP,ERP,,23,74.4768,1.0000,pass,fail,pass,pass
+1556,Process ERP,ERP,,25,78.6378,1.0000,pass,fail,pass,pass
+1558,Content Creation,Content Marketing,,202,2186.6173,0.9604,pass,pass,fail,pass
+156,Professional Services Automation,ERP,services,79,530.1532,1.0000,,,,
+1561,Digital Adoption Platform,Collaboration & Productivity,,59,631.6848,1.0000,pass,pass,pass,pass
+1562,Push Notification,Marketing,,82,489.5015,1.0000,pass,pass,pass,pass
+1564,Virtual Waiting Room,IT Management,,5,90.5000,1.0000,fail,fail,pass,pass
+1566,Brewery,"Wine, Beer and Spirits",,0,0.0000,0.0000,fail,fail,skip,skip
+1567,Conversation Intelligence,Sales Acceleration,,136,1825.9840,0.9853,pass,pass,pass,pass
+1568,OS Imaging & Deployment,IT Management,,4,18.7768,1.0000,fail,fail,pass,pass
+1569,Classroom Messaging,Education,,20,86.4167,1.0000,pass,fail,pass,pass
+1570,Component Content Management Systems,Content Management,,16,42.5572,0.9375,pass,fail,pass,pass
+1571,Product Analytics,Conversion Rate Optimization Tools,,55,527.0258,1.0000,pass,pass,pass,pass
+1572,3D Parts Catalog,CAD,,5,9.1857,1.0000,fail,fail,pass,pass
+1573,CAD Libraries,CAD,,9,28.0292,1.0000,fail,fail,fail,pass
+1574,Energy Management,Utilities,,27,58.9389,0.9630,pass,fail,pass,pass
+1575,Amusement Park Management Software,Vertical Industry,,4,16.6667,1.0000,fail,fail,pass,pass
+1576,Healthcare Compliance,Health Care Operations,,34,102.9167,0.9706,pass,pass,pass,pass
+1577,Planful Channel Partners,Value-Added Resellers (VARs),services,5,1.6274,1.0000,,,,
+1578,Installment Payment and Buy Now Pay Later (BNPL),Payment,,23,209.7333,1.0000,pass,pass,fail,fail
+1579,Website Screenshot,Content Management,,13,31.3333,1.0000,pass,fail,fail,pass
+1581,Patient Relationship Management (PRM),Patient Experience,,31,114.0978,1.0000,pass,pass,pass,pass
+1582,Bookmark Manager,Collaboration & Productivity,,18,101.2222,1.0000,pass,pass,fail,pass
+1583,Financial Analytics,Financial Services,services,32,206.0346,1.0000,,,,
+1584,Hard Drive Cloning,Backup,,8,18.2976,1.0000,fail,fail,fail,pass
+1586,AI Writing Assistant,Artificial Intelligence,,253,3944.4976,0.9565,pass,pass,pass,pass
+1587,Healthcare Claims Management,Health Care Operations,,36,70.7298,0.9722,pass,fail,pass,pass
+1590,Visual Product Customization,E-Commerce,,29,51.2839,1.0000,pass,fail,pass,pass
+1591,Commenting Systems,Content Management,,8,30.0000,1.0000,fail,fail,pass,fail
+1598,Exit Interview Management,Talent Management,,7,17.5286,1.0000,fail,fail,pass,pass
+1599,Offboarding,Talent Management,,17,52.8101,1.0000,pass,fail,pass,pass
+160,Mobile Data Security,Data Security,,21,168.9018,1.0000,pass,pass,pass,pass
+1600,Employee Referral,Recruiting,,24,49.3110,1.0000,pass,fail,pass,pass
+1602,Database Security,Data Security,,6,5.4167,1.0000,fail,fail,pass,pass
+1605,Value-Based Reimbursement,Health Care Operations,,3,9.4167,1.0000,fail,fail,pass,pass
+1606,Revenue Cycle Management,Health Care Operations,,50,107.3267,1.0000,pass,pass,pass,pass
+1608,Apparel Design,Apparel,,6,9.1429,1.0000,fail,fail,fail,pass
+1611,Other Apparel,Apparel,other,4,6.0000,0.7500,,,,
+1614,Digital Process Automation (DPA),Process Automation,,50,160.9980,1.0000,pass,pass,pass,pass
+1615,Data Center Security Solutions,Data Security,,7,58.0833,1.0000,fail,fail,pass,pass
+1616,Freight Management,Distribution,,63,291.3464,1.0000,pass,pass,pass,pass
+1618,Financial Services CRM,Financial Services,services,35,211.8840,0.9429,,,,
+1620,Document Scanning,Collaboration & Productivity,,34,119.1552,0.9412,pass,pass,fail,pass
+1621,.NET Integrated Development Environments (IDE),Integrated Development Environments (IDE),,8,169.4953,1.0000,fail,pass,pass,pass
+1623,E-Prescribing,Health Care,,15,30.5194,1.0000,pass,fail,pass,pass
+1625,Robo-Advisory,Financial Services,services,1,1.0000,1.0000,,,,
+1626,Label Printing,Inventory Management,,13,17.7611,1.0000,pass,fail,pass,pass
+1628,Email Anti-spam,Email Security,,37,116.6259,1.0000,pass,pass,fail,pass
+1629,Leadership Training,HR Services,services,20,82.2083,0.9500,,,,
+163,Business Process Management,Process Automation,,74,537.3849,0.9730,pass,pass,pass,pass
+1630,Clinical Documentation,Health Care,,52,121.0517,1.0000,pass,pass,pass,pass
+1632,Data Extraction,IT Management,,104,1165.3181,0.9519,pass,pass,fail,pass
+1633,Online Marketplace Optimization Tools,E-Commerce,,120,628.5679,0.9917,pass,pass,pass,pass
+1635,Diversity Recruiting,Recruiting,,44,161.1916,1.0000,pass,pass,pass,pass
+1636,Crime Analytics,Law Enforcement,,2,2.3333,0.5000,fail,fail,fail,pass
+1637,Auditing Services,Business Finance,services,10,27.7700,1.0000,,,,
+1638,Bundled Pay Management,Health Care Operations,,2,1.9167,1.0000,fail,fail,fail,pass
+1639,Warranty Management,Manufacturing,,8,13.2857,1.0000,fail,fail,pass,pass
+164,Staffing Agencies,Staffing Services,services,59,348.5023,0.9831,,,,
+1640,WordPress Management Tools,Content Management,,26,169.4500,1.0000,pass,pass,fail,pass
+1641,Python Integrated Development Environments (IDE),Integrated Development Environments (IDE),,16,280.1984,0.8750,pass,pass,pass,pass
+1642,Fleet Management Consulting,Other Services,services,3,3.4069,1.0000,,,,
+1643,HR Analytics Consulting,HR Services,services,3,0.5018,1.0000,,,,
+1644,PHP Integrated Development Environments (IDE),Integrated Development Environments (IDE),,8,125.0000,1.0000,fail,pass,pass,pass
+1645,Store Locator,Local Marketing,,23,86.4247,0.9130,pass,fail,pass,pass
+1646,Healthcare Service,Health Services,services,6,7.0000,1.0000,,,,
+1648,CAD Data Exchange,CAD,,5,16.8625,1.0000,fail,fail,fail,pass
+1649,E-Commerce Analytics,E-Commerce,,117,460.5411,0.9915,pass,pass,fail,pass
+1650,Golf,Sports,,9,7.0000,1.0000,fail,fail,fail,pass
+1653,Stock Photos,Stock Media,,30,1962.2083,1.0000,pass,pass,pass,fail
+1654,MEP,CAD,,7,26.5000,1.0000,fail,fail,pass,pass
+1656,Ancillary Care,Health Services,services,1,1.0000,1.0000,,,,
+1657,Airline Route Planning,Aviation,,2,1.2000,1.0000,fail,fail,pass,fail
+1659,URL Shortener,Marketing,,56,218.5289,0.9286,pass,pass,pass,pass
+1663,Intrusion Detection and Prevention Systems (IDPS),Network Security,,20,144.8806,0.9500,pass,pass,pass,pass
+1664,Direct Mail Automation,Marketing,,38,722.6499,1.0000,pass,pass,pass,fail
+1669,Pet Sitting and Daycare,Pet Care,,6,4.1667,1.0000,fail,fail,pass,pass
+1670,Artificial Intelligence Consulting,Solution Consulting,services,107,210.7886,0.9907,,,,
+1671,Digital Wayfinding,Office Management Software,,19,27.6774,1.0000,pass,fail,pass,pass
+1673,Personalization Engines,Marketing,,78,330.9691,1.0000,pass,pass,pass,pass
+1674,Personalization,Marketing,,139,663.3144,1.0000,pass,pass,pass,pass
+1675,Disk Cleanup,IT Management,,12,22.5000,1.0000,pass,fail,fail,pass
+1676,Message Queue (MQ),IT Management,,19,52.2506,0.8947,pass,fail,pass,pass
+1677,JavaScript Web Frameworks,Web Frameworks,,23,121.2620,1.0000,pass,pass,fail,pass
+1678,Hard Drive Partitioning,IT Management,,2,221.5000,1.0000,fail,pass,fail,pass
+1679,Data Extraction Services,Professional Services,services,30,270.9068,0.9333,,,,
+168,Application Performance Monitoring (APM),Monitoring,,85,430.6904,0.9765,pass,pass,pass,pass
+1680,Interior Design Services,Creative Services,services,4,19.0000,1.0000,,,,
+1681,JavaScript Developers,Web Developers,services,25,9.5614,0.9600,,,,
+1682,Document Scanning Services,Professional Services,services,1,1.0000,1.0000,,,,
+1683,Mobile Banking,Financial Services,services,11,9.0675,1.0000,,,,
+1684,Financial Risk Management,Financial Services,services,28,44.4699,1.0000,,,,
+1685,Financial Aid Software,Education,,2,1.5000,1.0000,fail,fail,pass,fail
+1686,Airline Reservations,Aviation,,0,0.0000,0.0000,fail,fail,skip,skip
+1687,Foreign Exchange,Accounting & Finance,,14,32.6062,1.0000,pass,fail,pass,pass
+1688,Website Monitoring,Monitoring,,61,243.5103,0.9672,pass,pass,fail,pass
+1689,Restaurant Scheduling,Restaurant,,18,88.2122,1.0000,pass,fail,pass,pass
+1690,Swim Club Management,Fitness,,11,15.9964,0.8182,pass,fail,pass,pass
+1691,Batch Management,DevOps,,6,12.1357,1.0000,fail,fail,pass,pass
+1692,Flipbook,Graphic Design,,28,239.7333,0.9643,pass,pass,pass,pass
+1693,Web Font Marketplace,Design,,6,53.0000,0.8333,fail,fail,pass,pass
+1694,Email Template Builder,Marketing,,91,698.2140,0.9780,pass,pass,pass,pass
+1695,Corporate Social Responsibility (CSR),HR,,25,75.3055,0.9600,pass,fail,pass,pass
+1696,Additive Manufacturing,CAD & PLM,,18,266.8387,1.0000,pass,pass,pass,pass
+1699,Patient Case Management,Patient Experience,,11,29.6826,1.0000,pass,fail,fail,pass
+1700,Disease Management,Health Care,,6,11.4583,1.0000,fail,fail,fail,fail
+1701,Business Plan Consulting,Business Services,services,3,16.2500,1.0000,,,,
+1702,Market Research Services,Marketing Services,services,38,111.7845,0.9737,,,,
+1703,Data Entry Services,Staffing Services,services,12,28.8429,1.0000,,,,
+1704,Utilization Management,Health Care Operations,,4,10.4167,1.0000,fail,fail,pass,pass
+1707,Tool Tracking,Asset Management,,9,49.9167,0.8889,fail,fail,pass,pass
+1708,"Commodity Trading, Transaction, and Risk Management (CTRM)",Supply Chain & Logistics,,1,12.0000,1.0000,fail,fail,pass,pass
+1709,App Store Optimization,Marketing,,18,53.5000,1.0000,pass,fail,fail,pass
+1710,Marketplace,E-Commerce,,38,95.7091,1.0000,pass,fail,pass,pass
+1711,Supplier Relationship Management (SRM),Supply Chain Management,,62,123.6216,0.9839,pass,pass,pass,pass
+1713,Tax Practice Management,Financial Services,services,20,302.0332,0.9000,,,,
+1714,Retargeting,Digital Advertising Tech,,31,95.0849,0.9677,pass,fail,pass,fail
+1715,Equity Management,Accounting & Finance,,35,401.6564,0.9429,pass,pass,pass,pass
+1718,Corporate Wellness Consulting,HR Services,services,6,16.4000,1.0000,,,,
+1719,Corporate Volunteering Platform,HR,,13,43.7500,1.0000,pass,fail,pass,pass
+172,Screen and Video Capture,Collaboration & Productivity,,105,1481.6103,0.9905,pass,pass,pass,pass
+1720,Global Trade Management,Supply Chain & Logistics,,24,367.3056,0.9167,pass,pass,pass,fail
+1721,Reputation Management Services,Marketing Services,services,20,42.6056,0.9500,,,,
+1722,Event Management Services,Marketing Services,services,9,25.0000,1.0000,,,,
+1723,Cloud Migration Services,Professional Services,services,58,72.7134,0.9828,,,,
+1724,Kronos Consulting,Implementation Services,services,0,0.0000,0.0000,,,,
+1726,UltiPro Consulting,Implementation Services,services,0,0.0000,0.0000,,,,
+1727,Other Utilities,Utilities,other,3,4.5000,1.0000,,,,
+1732,Medical Staff Scheduling,Health Care Operations,,18,35.6596,1.0000,pass,fail,pass,pass
+1734,Asset Performance Management,Asset Management,,36,272.4249,1.0000,pass,pass,pass,pass
+1735,Picking,Distribution,,12,22.1672,1.0000,pass,fail,pass,pass
+1736,Resume Writing Services,Creative Services,services,9,42.0000,1.0000,,,,
+1737,Content Editing Services,Creative Services,services,13,36.7500,0.8462,,,,
+1738,Driving School,Vertical Industry,,3,3.0000,1.0000,fail,fail,fail,pass
+1739,Conflict Check,Legal,,2,3.9429,1.0000,fail,fail,pass,pass
+174,Management Consulting,Business Services,services,20,45.7861,1.0000,,,,
+1742,Diversity & Inclusion Consulting,HR Services,services,1,1.0000,1.0000,,,,
+1743,Blog Writing Services,Creative Services,services,6,4.0365,1.0000,,,,
+1744,Load Testing Tools,Development,,23,69.5861,0.9565,pass,fail,pass,pass
+1746,Healthcare Analytics,Health Care Operations,,26,46.9119,0.9615,pass,fail,pass,pass
+1747,Health Insurance Software,Insurance,,3,3.6667,1.0000,fail,fail,pass,fail
+1748,Financial Predictive Analytics,Financial Services,services,8,12.5000,1.0000,,,,
+1749,Managed IT Services,Professional Services,services,96,160.9280,0.9896,,,,
+175,Other IT Management,IT Management,other,55,118.6028,0.9273,,,,
+1750,Procure to Pay,Procurement,,77,282.2626,1.0000,pass,pass,pass,pass
+1752,Capital Project Management,"Project, Portfolio & Program Management",,19,31.5786,1.0000,pass,fail,pass,pass
+1753,Business Activity Monitoring,ERP,,7,10.9444,1.0000,fail,fail,pass,fail
+1754,Supervisory Control and Data Acquisition (SCADA),Manufacturing,,8,32.9000,1.0000,fail,fail,pass,pass
+1755,Job Shop Management,Manufacturing,,25,54.2314,1.0000,pass,fail,pass,pass
+1756,Advanced Planning and Scheduling (APS),Manufacturing,,31,158.4259,0.9032,pass,pass,pass,pass
+1757,Internet Service Providers (ISPs),Business Services,services,13,83.1111,0.7692,,,,
+1758,Event Marketing,Event Management,,74,431.3537,0.9459,pass,pass,pass,pass
+1759,Investment Firms,Business Finance,services,11,89.2000,0.5455,,,,
+1760,Professional Headshot Photography Services,Creative Services,services,2,4.0000,1.0000,,,,
+1761,Time Series Databases,Database Software,,19,32.9740,0.9474,pass,fail,fail,pass
+1762,Healthcare Risk Management,Health Care Operations,,12,40.5500,1.0000,pass,fail,pass,pass
+1763,Referral Management,Health Care Operations,,9,20.3000,1.0000,fail,fail,fail,pass
+1764,Creative Portfolio Management,Design,,10,30.4643,1.0000,pass,fail,fail,pass
+1765,Investment Accounting,Financial Services,services,9,20.7179,1.0000,,,,
+1766,Automotive Marketing,Automotive,,24,55.0318,1.0000,pass,fail,pass,fail
+1767,Retail Pricing,Retail,,37,86.7663,0.9730,pass,fail,pass,fail
+1768,Retail Analytics,Retail,,66,155.7303,0.9697,pass,pass,pass,pass
+1772,IoT Analytics Platforms,IoT Management,,31,74.9750,0.9677,pass,fail,pass,fail
+1773,IoT Platforms,IoT Management,,35,101.6243,1.0000,pass,pass,pass,pass
+1774,IoT Development Tools,IoT Management,,13,30.0188,1.0000,pass,fail,pass,pass
+1775,IoT Device Management Platforms,IoT Management,,27,60.4572,1.0000,pass,fail,pass,pass
+1776,IoT Operating Systems,IoT Management,,7,138.9315,1.0000,fail,pass,pass,pass
+1777,Other IoT,IoT Management,other,5,6.8000,1.0000,,,,
+1778,Digital Twin,IoT Management,,18,67.4166,1.0000,pass,fail,pass,pass
+1781,SMS Marketing,Marketing,,238,1401.7369,0.9916,pass,pass,pass,pass
+1783,Real Estate Investment Management,Real Estate,,39,196.6060,0.9487,pass,pass,pass,pass
+1784,Electronic Lab Notebook (ELN),Laboratory,,23,43.0762,0.9565,pass,fail,pass,pass
+1785,Procurement Spend Analysis,Procurement,,59,164.5718,1.0000,pass,pass,pass,pass
+1786,Email Testing,Marketing,,29,387.8168,0.9655,pass,pass,pass,pass
+1787,Payment Analytics,Payment,,11,9.7273,0.9091,pass,fail,fail,pass
+1788,Cannabis POS Systems,Cannabis Industry,,12,63.5000,1.0000,pass,fail,pass,pass
+1789,Statistical Analysis,Analytics Tools & Software,,31,113.8944,0.9355,pass,pass,pass,pass
+1790,SSL & TLS Certificate Tools,Confidentiality,,20,64.4799,1.0000,pass,fail,pass,pass
+1791,Data Center Infrastructure,Business Services,services,12,25.1945,1.0000,,,,
+1792,Cross-border payments software,Accounting & Finance,,53,125.6786,1.0000,pass,pass,pass,fail
+1793,Teamwork Consulting Partners,Professional Services,services,0,0.0000,0.0000,,,,
+1795,Cryptocurrency Custody,Cryptocurrency,,10,36.0389,1.0000,pass,fail,fail,pass
+1796,Rental Payment,Real Estate,,20,114.2714,1.0000,pass,pass,fail,pass
+1798,Virtual Mailbox,Office Management Software,,9,148.3333,1.0000,fail,pass,fail,fail
+1799,Digital Experience Monitoring (DEM),IT Management,,36,80.3496,1.0000,pass,fail,pass,pass
+180,Technology Research Services,Marketing,services,15,86.5152,1.0000,,,,
+1800,Other Integrated Development Environments (IDE),Integrated Development Environments (IDE),other,10,42.0000,0.9000,,,,
+1834,Currency Exchange Bureau,Vertical Industry,,1,1.0000,1.0000,fail,fail,pass,pass
+1835,Drug Discovery,Life Sciences,,4,5.5000,1.0000,fail,fail,pass,pass
+1836,Brand Protection,E-Commerce,,56,225.0337,1.0000,pass,pass,pass,pass
+1837,Drift Consulting,Implementation Services,services,3,5.4881,1.0000,,,,
+1838,Business Music,Design,,6,9.1667,1.0000,fail,fail,fail,fail
+1845,Crowd Testing Tools,Development,,23,150.6306,1.0000,pass,pass,fail,pass
+1846,Database Backup,Backup,,27,110.6563,1.0000,pass,pass,pass,pass
+1847,Network Security Policy Management (NSPM),Network Security,,22,82.3932,1.0000,pass,fail,pass,pass
+1849,Push-To-Talk (PTT),Collaboration & Productivity,,7,21.5000,1.0000,fail,fail,pass,pass
+1850,Affiliate Marketing,Marketing,,99,863.4930,0.9697,pass,pass,pass,pass
+1851,Customer-to-Customer (C2C) Community Marketing,Marketing,,8,63.4452,1.0000,fail,fail,pass,pass
+1852,Life & Health Insurance Agency Management,Insurance,,2,3.1667,1.0000,fail,fail,pass,pass
+1853,Property & Casualty Insurance Agency Management,Insurance,,3,2.3333,0.6667,fail,fail,pass,fail
+1855,Medical Transcription,Health Care,,25,68.7919,1.0000,pass,fail,pass,pass
+1856,Medical Transcription Services,Health Services,services,2,3.2000,1.0000,,,,
+1858,Drug Testing,Pre-Employment Screening,,30,64.3218,1.0000,pass,fail,pass,fail
+1860,Cloud Access Security Broker (CASB),Security,,25,97.3747,1.0000,pass,fail,pass,pass
+1862,Data-Centric Security,Data Security,,32,77.8667,1.0000,pass,fail,pass,pass
+1863,Encryption Key Management,Data Security,,15,26.8056,0.8667,pass,fail,pass,pass
+1865,AI Development Services,Web Developers,services,92,157.6129,0.9348,,,,
+1867,Database Monitoring,Monitoring,,49,142.4084,1.0000,pass,pass,pass,pass
+1868,Connected Worker Platform,Manufacturing,,39,243.7108,0.9231,pass,pass,pass,pass
+1869,Cloud Directory Services,Identity Management,services,17,117.8650,1.0000,,,,
+1870,Amazon Marketing Services,Marketing Services,services,14,37.5171,1.0000,,,,
+1873,Pharmacy Inventory Management,Pharmacy,,5,5.0000,1.0000,fail,fail,pass,pass
+1874,Pharmaceutical Distribution,Pharmacy,,3,2.3333,1.0000,fail,fail,pass,pass
+1875,Pharmacy Management Systems,Pharmacy,,11,26.0000,0.9091,pass,fail,pass,pass
+1876,Medication Dispensing,Pharmacy,,2,5.5000,1.0000,fail,fail,pass,pass
+1877,Pharmacy POS Systems,Pharmacy,,5,3.5000,1.0000,fail,fail,pass,pass
+1878,Other Pharmacy,Pharmacy,other,3,2.5000,0.6667,,,,
+1879,Other Life Sciences,Life Sciences,other,11,28.3786,1.0000,,,,
+188,VPS Hosting Platforms,Web Hosting,,118,304.0464,0.9576,pass,pass,fail,pass
+1880,Other Laboratory,Laboratory,other,2,1.5000,1.0000,,,,
+1881,Account-Based Marketing Agencies,Implementation Services,services,27,116.2522,1.0000,,,,
+1882,Martial Arts,Fitness,,26,90.3250,1.0000,pass,fail,pass,pass
+1883,Blogger Outreach,Marketing,,8,38.4333,1.0000,fail,fail,pass,pass
+1884,Medical QMS,Life Sciences,,37,174.8904,1.0000,pass,pass,pass,pass
+1885,Investigation Management,"Governance, Risk & Compliance",,22,51.2167,1.0000,pass,fail,pass,pass
+1887,Manufacturing Intelligence,Manufacturing,,77,201.7016,0.9481,pass,pass,pass,pass
+1888,Node.js Developers,Web Developers,services,28,23.9122,1.0000,,,,
+1889,Product Design Services,Creative Services,services,13,17.1038,0.8462,,,,
+189,Virtual Desktop Infrastructure (VDI),IT Infrastructure,,20,39.5704,1.0000,pass,fail,pass,pass
+1890,Self-Storage Facility Management,Real Estate,,7,13.0714,1.0000,fail,fail,pass,pass
+1891,Drop Shipping,E-Commerce,,48,572.4389,0.9792,pass,pass,fail,pass
+1893,Property Restoration,Construction,,13,29.9242,1.0000,pass,fail,pass,pass
+1894,Home Inspection,Real Estate,,8,48.2500,1.0000,fail,fail,pass,fail
+1895,Sales Training,Business Services,services,35,302.1083,1.0000,,,,
+1897,Guest Wi-Fi Providers,IT Infrastructure,,15,54.8048,1.0000,pass,fail,pass,pass
+1898,Visitor Behavior Intelligence,Analytics Tools & Software,,13,23.6714,1.0000,pass,fail,pass,pass
+1899,Customer Success Training,Business Services,services,8,24.9667,1.0000,,,,
+1900,E-Filing,Legal,,4,65.6845,0.7500,fail,fail,pass,pass
+1901,Live Stream,Video,,81,294.8452,0.9630,pass,pass,fail,pass
+1903,Screenwriting,Performing Arts,,11,24.8333,1.0000,pass,fail,fail,pass
+1904,Address Verification,IT Infrastructure,,31,298.2559,1.0000,pass,pass,pass,pass
+1905,Shared Inbox,Collaboration & Productivity,,60,364.3936,0.9667,pass,pass,pass,pass
+1907,Seed to Sale Software,Cannabis Industry,,12,166.0000,1.0000,pass,pass,pass,pass
+1908,3D Web Design Services,Creative Services,services,5,4.8595,1.0000,,,,
+191,Live Chat,Customer Service,,227,1689.1084,0.9559,pass,pass,pass,pass
+1911,Human Services,Nonprofit,services,22,55.3917,1.0000,,,,
+1912,Calibration,Asset Management,,5,5.5111,1.0000,fail,fail,fail,pass
+1915,Work Instructions,Knowledge Management,,41,241.0302,0.9756,pass,pass,pass,pass
+1916,Energy Consulting,Business Services,services,4,3.2500,1.0000,,,,
+1917,Curriculum Management,Education,,12,38.1666,1.0000,pass,fail,pass,pass
+1918,Healthcare Supply Chain,Health Care Operations,,9,11.5000,1.0000,fail,fail,pass,fail
+1920,Shopify Setup Experts,Shopify Consulting Partners,services,5,1.8127,1.0000,,,,
+1921,Shopify Designers,Shopify Consulting Partners,services,6,5.7032,1.0000,,,,
+1922,Shopify Web Developers,Shopify Consulting Partners,services,22,18.2155,1.0000,,,,
+1923,Shopify Marketing Experts,Shopify Consulting Partners,services,7,5.2865,1.0000,,,,
+1924,Shopify Photographers,Shopify Consulting Partners,services,0,0.0000,0.0000,,,,
+1926,Optimizely Consulting,Professional Services,services,3,1.2338,1.0000,,,,
+1927,Klaviyo Consulting,Professional Services,services,2,1.3809,1.0000,,,,
+1928,AB Tasty Consulting,Professional Services,services,2,2.4291,1.0000,,,,
+1930,Brightpearl Consulting,Professional Services,services,0,0.0000,0.0000,,,,
+1931,Broadleaf Commerce Consulting,Professional Services,services,0,0.0000,0.0000,,,,
+1933,Constant Contact Consulting,Professional Services,services,0,0.0000,0.0000,,,,
+1934,Dotdigital Consulting,Professional Services,services,0,0.0000,0.0000,,,,
+1935,BenchmarkONE Agency Partners,Professional Services,services,0,0.0000,0.0000,,,,
+1936,Dynamic Yield Consulting,Professional Services,services,0,0.0000,0.0000,,,,
+1937,Emarsys Consulting,Professional Services,services,0,0.0000,0.0000,,,,
+1938,Listrak Consulting,Professional Services,services,1,0.2000,1.0000,,,,
+1939,Miva Consulting,Professional Services,services,0,0.0000,0.0000,,,,
+1940,Nextopia Consulting,Professional Services,services,0,0.0000,0.0000,,,,
+1944,Trustpilot Consulting,Professional Services,services,1,1.0000,1.0000,,,,
+1945,Zoho Consulting,Professional Services,services,5,10.0000,1.0000,,,,
+1946,Promotional Product Management,Marketing,,28,521.1500,1.0000,pass,pass,pass,fail
+1949,Tableau VARS,Value-Added Resellers (VARs),services,0,0.0000,0.0000,,,,
+1952,DNS Security Solutions,Network Security,,22,111.2282,1.0000,pass,pass,pass,pass
+1954,Vidyard Consulting,Professional Services,services,4,3.7447,1.0000,,,,
+1955,Rootstock Consulting,Professional Services,services,2,0.7000,1.0000,,,,
+1956,Voting Management,Vertical Industry,,4,4.0000,0.7500,fail,fail,pass,pass
+1957,CAD Viewers,CAD,,18,39.0292,1.0000,pass,fail,fail,pass
+1958,Whistleblowing,HR,,36,220.3075,1.0000,pass,pass,pass,pass
+1959,PCB Design,CAD,,20,87.8958,1.0000,pass,fail,pass,pass
+196,Other ERP,ERP,other,44,163.7167,1.0000,,,,
+1961,Negotiation Training,HR Services,services,0,0.0000,0.0000,,,,
+1962,Enterprise App Store,Mobile Development,,3,10.5333,1.0000,fail,fail,pass,pass
+1964,Retail Execution,Consumer Goods Software,,37,78.8830,1.0000,pass,fail,pass,pass
+1965,Email Client,Collaboration & Productivity,,29,618.3480,0.9655,pass,pass,pass,pass
+1967,Physical Document Destruction Services,Professional Services,services,0,0.0000,0.0000,,,,
+1968,Digital Document Destruction Services,Professional Services,services,0,0.0000,0.0000,,,,
+1969,Q&A Platforms,Knowledge Management,,24,652.6010,0.9583,pass,pass,pass,pass
+1970,Healthcare Integration Engines,Health Care Operations,,15,70.3334,0.9333,pass,fail,pass,pass
+1971,Database Comparison,Database Software,,10,19.0119,1.0000,pass,fail,pass,pass
+1973,Outplacement,HR Services,services,3,82.0000,1.0000,,,,
+1974,3PL,Distribution,,33,71.7139,1.0000,pass,fail,pass,pass
+1978,Geofencing,Development,,12,71.8252,0.9167,pass,fail,pass,pass
+1979,Network Traffic Analysis (NTA),Network Security,,28,66.0172,1.0000,pass,fail,pass,pass
+198,Office Suites,Collaboration & Productivity,,14,373.5497,0.8571,pass,pass,pass,pass
+1980,Nonprofit Consulting,Business Services,services,3,5.9524,1.0000,,,,
+1981,Legal Hold,Legal,,8,32.7833,1.0000,fail,fail,pass,pass
+1982,Time Series Intelligence,Analytics Tools & Software,,21,66.4410,1.0000,pass,fail,pass,pass
+1983,Talent Intelligence,Talent Management,,123,825.2453,0.9919,pass,pass,pass,pass
+1984,Freight Forwarding Services,Other Services,services,1,8.0000,1.0000,,,,
+1985,Records Storage Services,Professional Services,services,1,1.0000,0.0000,,,,
+1986,Data Governance Services,Professional Services,services,13,39.7054,1.0000,,,,
+199,Enterprise Content Management (ECM),Content Management,,74,451.3945,0.9730,pass,pass,pass,pass
+1990,Buyer Intent Data Providers,Account-Based Data,,66,744.5205,0.9697,pass,pass,pass,fail
+1992,Repository Management,Development,,11,28.2020,0.8182,pass,fail,pass,pass
+1993,Software Development Analytics Tools,Development,,47,375.5091,1.0000,pass,pass,pass,pass
+1994,Decision-Making,Collaboration & Productivity,,22,36.0179,0.9545,pass,fail,pass,pass
+1995,Other Specialty Practice Management,Specialty Practice Management,other,5,4.3333,1.0000,,,,
+1996,WebOps Platforms,Development,,35,375.7476,1.0000,pass,pass,pass,pass
+2029,Cash Flow Management,Accounting & Finance,,65,256.1145,1.0000,pass,pass,pass,pass
+2030,Self-Service Password Reset (SSPR) Tools,Identity Management,,16,40.2798,1.0000,pass,fail,pass,pass
+2031,Business Card Scanning,Office Management Software,,15,295.9243,0.9333,pass,pass,fail,pass
+2032,Urban Planning and Design,CAD & PLM,,13,165.9000,0.9231,pass,pass,fail,fail
+2033,Procore App Marketplace Partners,Marketplace Apps,,14,49.4307,1.0000,pass,fail,pass,pass
+2034,Healthcare Staffing Services,Staffing Services,services,5,13.7857,0.8000,,,,
+2035,Virtual Receptionist Services,Business Services,services,14,64.8000,1.0000,,,,
+2036,Cloud Management Platforms,IT Management,,50,503.6707,0.9600,pass,pass,pass,pass
+2037,IT Infrastructure Utility Services,Professional Services,services,9,9.1081,1.0000,,,,
+2038,Knowledge Base,Knowledge Management,,114,1512.0432,0.9825,pass,pass,pass,pass
+2039,Standard Operating Procedures,Knowledge Management,,37,328.7833,0.9730,pass,pass,pass,pass
+2042,Business Travel Management Services,Business Services,services,7,32.0000,1.0000,,,,
+2043,Other Health Care Operations,Health Care Operations,other,11,16.6000,0.9091,,,,
+2044,Other Healthcare Services,Health Services,other,5,5.2143,0.8000,,,,
+2048,Consumer Video Feedback,Marketing,,37,160.6968,1.0000,pass,pass,pass,pass
+2049,Font Management,Design,,7,9.0000,1.0000,fail,fail,fail,pass
+2051,Component Libraries,Development,,32,186.0549,0.9375,pass,pass,fail,pass
+2052,eSports Management,Vertical Industry,,0,0.0000,0.0000,fail,fail,skip,skip
+2053,Desktop as a Service (DaaS),IT Infrastructure,,18,46.6704,1.0000,pass,fail,pass,pass
+2054,Patient Intake,Patient Experience,,34,76.2401,1.0000,pass,fail,pass,pass
+2055,M&A Software,Financial Services,services,16,102.0000,1.0000,,,,
+2057,Room Systems,Office Management Software,,9,182.0000,1.0000,fail,pass,pass,pass
+2060,Mobile Attribution,Marketing,,19,64.5464,1.0000,pass,fail,pass,pass
+2062,Software Developer Services,Development Services,services,214,455.3948,0.9953,,,,
+207,Gym Management,Fitness,,55,255.5084,0.9636,pass,pass,fail,pass
+208,Data Visualization,Business Intelligence,,172,900.2611,0.9826,pass,pass,pass,pass
+2096,Photogrammetry,CAD & PLM,,13,21.9167,0.8462,pass,fail,pass,pass
+2097,Win-Loss Analysis Services,Business Services,services,12,54.6667,1.0000,,,,
+2098,Through-Channel Marketing,Partnerships Management,,13,67.8833,1.0000,pass,fail,pass,pass
+2100,Investor Relationship Management,Investor Relations,services,11,17.1513,1.0000,,,,
+2101,Investor Relations (IR) Website Builder,Investor Relations,services,2,3.4000,0.5000,,,,
+2102,Investor Reporting,Investor Relations,services,14,73.9846,1.0000,,,,
+2103,Password Policy Enforcement,Identity Management,,11,67.3573,1.0000,pass,fail,pass,pass
+2104,Kanban Project Management,"Project, Portfolio & Program Management",,53,236.7010,0.9434,pass,pass,pass,pass
+2105,Virtual Fitting,E-Commerce,,15,39.9167,0.9333,pass,fail,pass,pass
+2106,Value Stream Management,DevOps,,30,274.8298,1.0000,pass,pass,pass,pass
+2108,Customer Journey Mapping,Conversion Rate Optimization Tools,,64,413.2739,1.0000,pass,pass,pass,pass
+2110,Hardware Monitoring,Monitoring,,16,43.8148,1.0000,pass,fail,pass,pass
+2111,Log Monitoring,Monitoring,,46,118.2494,0.9565,pass,pass,pass,pass
+2112,Server Monitoring,IT Infrastructure,,37,108.9192,1.0000,pass,pass,pass,pass
+2114,Academic Advising,Education,,15,52.2500,1.0000,pass,fail,pass,pass
+2115,IoT Security Services,Security and Privacy Services,services,9,11.1463,1.0000,,,,
+2116,Other Monitoring,Monitoring,other,7,11.1333,0.8571,,,,
+2119,Other Privacy,Data Privacy,other,11,30.1250,1.0000,,,,
+2120,Threat Hunting Services,Security and Privacy Services,services,5,6.6354,1.0000,,,,
+2121,Managed SIEM Services,Security and Privacy Services,services,7,21.3381,0.8571,,,,
+2123,Pop-Up Builder,Marketing,,64,663.4792,0.9844,pass,pass,pass,pass
+2124,Scholarship Management,Education,,17,56.2333,1.0000,pass,fail,pass,pass
+2125,Laboratory Services,Health Services,services,2,3.2069,1.0000,,,,
+2126,Enterprise Monitoring,Monitoring,,37,194.9742,1.0000,pass,pass,pass,pass
+2128,Autodesk Construction Cloud Integration Partners,Marketplace Apps,,28,130.0703,1.0000,pass,pass,pass,pass
+2130,Lost and Found,Office Management Software,,1,4.0000,1.0000,fail,fail,pass,pass
+2131,Competitive Intelligence,Account-Based Data,,87,352.6404,0.9770,pass,pass,pass,fail
+2132,Data De-Identification,Data Privacy,,19,12.5298,1.0000,pass,fail,pass,pass
+2134,Theater Venue Management,Performing Arts,,5,2.6667,1.0000,fail,fail,pass,pass
+2135,Provider Data Management (PDM),Health Care,,10,15.8000,0.9000,pass,fail,pass,pass
+2136,Lab Inventory Management,Laboratory,,21,70.3262,1.0000,pass,fail,pass,pass
+2137,Production Management,Performing Arts,,6,24.8333,1.0000,fail,fail,fail,pass
+2138,Other Patient Experience,Patient Experience,other,1,1.0000,1.0000,,,,
+215,FP&A (Financial Planning & Analysis),Accounting & Finance,,84,382.4574,0.9881,pass,pass,pass,pass
+2171,Data Subject Access Request (DSAR),Data Privacy,,58,177.7079,0.9655,pass,pass,pass,pass
+2172,Privacy Impact Assessment (PIA),Data Privacy,,50,116.6920,0.9600,pass,pass,pass,pass
+2176,B2B Services Review Platforms,Marketing,services,15,95.2652,0.9333,,,,
+2177,Other Cannabis,Cannabis Industry,other,4,5.6250,1.0000,,,,
+2179,User and Entity Behavior Analytics (UEBA),User Threat Prevention,,28,57.7798,1.0000,pass,fail,pass,pass
+2180,Data Breach Notification,Data Privacy,,19,24.0529,1.0000,pass,fail,pass,pass
+2182,Account-Based Orchestration Platforms,Account-Based Marketing,,41,394.0195,1.0000,pass,pass,pass,fail
+2183,Account-Based Advertising,Account-Based Execution,,22,89.1481,1.0000,pass,fail,pass,fail
+2184,Account-Based Direct Mail,Account-Based Execution,,17,306.4832,1.0000,pass,pass,pass,fail
+2185,Account-Based Web and Content Experiences,Account-Based Execution,,21,344.1397,1.0000,pass,pass,pass,fail
+2187,Cookie Tracking,Data Privacy,,37,342.2430,1.0000,pass,pass,pass,pass
+2191,Scientific Data Management System (SDMS),Laboratory,,23,36.4762,1.0000,pass,fail,pass,pass
+2192,Enterprise Performance Management (EPM) Consultants,Business Finance,services,5,1.4152,1.0000,,,,
+2193,Data Mapping,IT Infrastructure,,19,35.0886,1.0000,pass,fail,pass,pass
+221,Unknown,,,4,27.8333,1.0000,fail,fail,fail,fail
+2227,Disaster Recovery,Data Recovery,,41,209.8342,1.0000,pass,pass,fail,pass
+2228,Architectural Rendering,Architecture,,26,278.0761,0.9615,pass,pass,fail,pass
+2229,Podcast Hosting,Design,,22,150.7080,0.9545,pass,pass,fail,pass
+2230,Recruitment Process Outsourcing (RPO),Staffing Services,services,26,99.4773,0.9615,,,,
+2233,Cross Border E-Commerce,Supply Chain & Logistics,,8,69.3214,1.0000,fail,fail,pass,pass
+2236,Punch List,Construction Management,,25,220.4837,1.0000,pass,pass,pass,pass
+2237,Stock Footage,Stock Media,,13,1717.8333,1.0000,pass,pass,pass,fail
+2239,Occupational Health and Safety (OHS),"Environmental, Quality and Safety Management",,71,200.9477,0.9718,pass,pass,pass,pass
+2240,Stock Music,Stock Media,,15,62.3333,1.0000,pass,fail,pass,pass
+2241,Technology Scouting,IT Management,,8,7.7762,1.0000,fail,fail,pass,pass
+2242,PR CRM,Public Relations (PR),,14,29.9071,1.0000,pass,fail,pass,pass
+2244,Website Accessibility Plugins,Website Accessibility,,10,37.5667,0.8000,pass,fail,fail,pass
+2246,Risk-Based Vulnerability Management,Vulnerability Management,,85,232.8280,1.0000,pass,pass,pass,pass
+2248,Other Digital Accessibility,Web Accessibility,other,1,1.0000,1.0000,,,,
+2251,Cloud File Security,Cloud Security,,20,83.8398,0.9500,pass,fail,pass,pass
+2252,Cloud Security Monitoring and Analytics,Cloud Security,,43,87.9655,1.0000,pass,fail,pass,pass
+2253,API Security,Cloud Security,,37,461.0387,1.0000,pass,pass,pass,pass
+2256,Evidence Management,Law Enforcement,,2,2.0000,1.0000,fail,fail,pass,pass
+2257,Call Compliance,"Governance, Risk & Compliance",,14,23.6986,0.8571,pass,fail,pass,pass
+2258,Police Records Management System (RMS),Law Enforcement,,2,4.9583,1.0000,fail,fail,fail,pass
+2259,Officer Field Training,Law Enforcement,,0,0.0000,0.0000,fail,fail,skip,skip
+2260,Other Law Enforcement,Law Enforcement,other,5,8.0000,1.0000,,,,
+2261,Retail Space Planning,Retail,,6,4.8590,1.0000,fail,fail,pass,pass
+2262,Sensitive Data Discovery,Data Privacy,,68,129.4952,0.9706,pass,pass,pass,pass
+2263,Unified Communication VARs,Value-Added Resellers (VARs),services,2,3.0000,1.0000,,,,
+2264,Contact Center Consulting,Business Services,services,12,23.6667,1.0000,,,,
+2265,Genesys VARs,Value-Added Resellers (VARs),services,1,0.3333,1.0000,,,,
+2266,Twilio Consulting,Professional Services,services,3,2.5132,1.0000,,,,
+2268,Book Marketing Tools,Marketing,,3,6.0000,1.0000,fail,fail,fail,pass
+227,Version Control Software,Source Code Management,,12,77.1067,1.0000,pass,fail,pass,pass
+228,Other Marketing Services,Marketing Services,other,16,75.0909,1.0000,,,,
+2303,Asset Tokenization Platforms,Blockchain,,9,13.0389,1.0000,fail,fail,fail,pass
+2304,Blockchain Analysis Tools,Blockchain,,8,31.0000,1.0000,fail,fail,pass,pass
+2305,Blockchain as a Service,Blockchain,,14,98.3333,1.0000,pass,fail,fail,fail
+2307,Blockchain Payments,Blockchain,,13,15.2222,1.0000,pass,fail,pass,pass
+2308,Blockchain Security,Blockchain,,10,11.1389,1.0000,pass,fail,pass,pass
+2309,Smart Contracts,Blockchain,,7,10.4722,0.8571,fail,fail,pass,pass
+2310,IoT Connectivity Management,IoT Management,,19,28.2147,0.9474,pass,fail,pass,pass
+2311,Smart Buildings,Asset Management,,3,6.0556,1.0000,fail,fail,pass,pass
+2312,Retail IoT,Retail,,5,12.0000,1.0000,fail,fail,pass,pass
+2313,Connected Car,Automotive,,4,7.5000,1.0000,fail,fail,pass,pass
+2314,Connected Agriculture,Agriculture,,1,2.2500,1.0000,fail,fail,pass,fail
+2315,Industrial IoT,Manufacturing,,49,114.8083,1.0000,pass,pass,pass,pass
+2316,Smart Utilities,Utilities,,4,3.1333,1.0000,fail,fail,pass,pass
+2317,Smart Cities,Vertical Industry,,1,3.4000,1.0000,fail,fail,pass,pass
+2318,Medical IoT,Health Care,,1,1.0000,1.0000,fail,fail,pass,pass
+2319,IoT Consulting Services,Solution Consulting,services,8,6.4162,1.0000,,,,
+2320,IoT Implementation Services,Implementation Services,services,10,29.4002,1.0000,,,,
+2321,Managed IoT Services,Professional Services,services,6,9.5905,1.0000,,,,
+2322,IoT Testing Services,Other Services,services,2,0.2333,1.0000,,,,
+2324,Business Plan,Accounting & Finance,,13,22.9167,0.9231,pass,fail,fail,pass
+2325,Smart Link,Marketing,,21,116.8263,1.0000,pass,pass,pass,pass
+2326,Privacy Policy Generator,Data Privacy,,22,198.1936,0.9545,pass,pass,pass,pass
+2327,Medical 3D Visualization,Medical Imaging,,2,0.7000,1.0000,fail,fail,pass,pass
+2328,Contact Center Outsourcing Services,Customer Service,services,34,106.6619,1.0000,,,,
+2329,Data Replication,Backup,,50,136.6285,0.9600,pass,pass,pass,pass
+233,Apparel Business Management and ERP,Apparel,,16,32.6667,1.0000,pass,fail,pass,pass
+2330,Employee Identity Theft Protection,Data Privacy,,11,63.5000,1.0000,pass,fail,pass,pass
+2331,Patient Identity Resolution,Health Care,,3,4.2000,1.0000,fail,fail,pass,pass
+2332,Other Translation,Localization,other,6,6.8333,0.8333,,,,
+2333,Software Localization Tools,Development,,29,108.2913,0.9310,pass,pass,fail,pass
+2334,Digital Learning Platforms,Education,,49,297.9700,0.9796,pass,pass,pass,pass
+2335,Citizen Request Software,Public Sector,,3,1.5833,1.0000,fail,fail,pass,pass
+2336,Athletic Competition Management,Sports,,4,5.4286,0.7500,fail,fail,fail,pass
+2337,Tax & Revenue Collection,Public Sector,,1,0.2500,1.0000,fail,fail,fail,pass
+2338,Direct Store Delivery,Supply Chain & Logistics,,12,16.7079,1.0000,pass,fail,pass,fail
+2339,Software-Defined Perimeter (SDP),Network Security,,15,76.6500,1.0000,pass,fail,pass,pass
+2340,BIM Objects,CAD & PLM,,5,12.0000,1.0000,fail,fail,pass,fail
+2341,Intelligent Email Protection,Email Security,,25,72.8685,1.0000,pass,fail,pass,pass
+2342,Website Translation Tools,Localization,,27,285.9329,0.9630,pass,pass,fail,pass
+2343,API Development,Development,,29,266.3091,0.9655,pass,pass,pass,pass
+2344,Digital Credential Management,Training eLearning,,27,830.7500,1.0000,pass,pass,pass,pass
+2345,Cryptocurrency Remittance,Cryptocurrency,,3,20.5000,1.0000,fail,fail,fail,fail
+2346,Construction CRM,Construction,,43,337.4645,1.0000,pass,pass,pass,pass
+2348,Construction Drawing Management,Construction Management,,30,152.2754,1.0000,pass,pass,pass,pass
+2349,Age Verification,E-Commerce,,35,101.9317,1.0000,pass,pass,pass,pass
+235,Social Media Suites,Social Media Marketing,,43,526.8022,0.9535,pass,pass,pass,pass
+2351,Construction Risk Assessment Software,Construction Management,,39,226.6486,0.9744,pass,pass,pass,pass
+2352,Digital Customer Onboarding,Financial Services,services,44,99.7190,1.0000,,,,
+2353,Public Records Management,Public Sector,,9,46.0214,1.0000,fail,fail,pass,pass
+2354,Construction ERP,Construction Management,,35,201.0658,1.0000,pass,pass,pass,pass
+2356,Prequalification,Construction Management,,11,108.8784,1.0000,pass,pass,pass,pass
+2357,Earned Value Management,"Project, Portfolio & Program Management",,11,40.9214,1.0000,pass,fail,pass,pass
+2358,Transcription,Collaboration & Productivity,,109,1639.1879,0.9450,pass,pass,fail,pass
+2359,Project Management Tools,"Project, Portfolio & Program Management",,60,263.8456,0.9500,pass,pass,pass,pass
+2361,Data Labeling,Artificial Intelligence,,26,263.9762,1.0000,pass,pass,fail,fail
+2362,File Analysis,IT Management,,11,28.2167,1.0000,pass,fail,pass,pass
+2363,Project Collaboration,"Project, Portfolio & Program Management",,115,1275.0261,0.9826,pass,pass,pass,pass
+2365,Feature Management,Development,,26,154.2727,1.0000,pass,pass,pass,pass
+2366,Content Curation,Marketing,,16,78.1538,0.9375,pass,fail,pass,pass
+2367,Queue Management,Office Management Software,,24,45.5496,0.9167,pass,fail,pass,pass
+2368,Education ERP Suites,Education ERP,,27,42.5667,0.9630,pass,fail,pass,pass
+2370,Education HR,Education ERP,,8,8.6667,1.0000,fail,fail,pass,fail
+2371,School Transportation,Education,,7,5.0167,1.0000,fail,fail,pass,fail
+2372,Academic Scheduling,Education,,17,48.1667,0.9412,pass,fail,pass,pass
+2373,Writing Assistants,Office Management Software,,0,0.0000,0.0000,fail,fail,skip,skip
+2375,Education Finance Software,Education ERP,,15,53.7606,1.0000,pass,fail,pass,pass
+2376,Virtual Event Platforms,Event Management,,74,522.8979,0.9865,pass,pass,pass,pass
+2377,Variable Data Printing (VDP),Collaboration & Productivity,,4,2.6410,1.0000,fail,fail,pass,pass
+2378,Experience Management,Customer Service,,65,457.3494,0.9846,pass,pass,pass,pass
+2379,Takeoff,Construction Management,,28,247.9298,0.9643,pass,pass,pass,pass
+2380,Network Detection and Response (NDR),Network Security,,29,68.0446,1.0000,pass,fail,pass,pass
+2381,Outsourced Sales Providers,Business Services,services,54,230.4047,1.0000,,,,
+2383,User Research Repositories,Development,,25,81.5135,0.9600,pass,fail,pass,pass
+2384,Armory Management,Public Safety,,0,0.0000,0.0000,fail,fail,skip,skip
+2385,Deception Technology,System Security,,9,16.1583,1.0000,fail,fail,pass,pass
+2386,OTT Platforms,Video,,21,32.4867,0.9048,pass,fail,pass,pass
+239,Idea Management,Collaboration & Productivity,,41,89.5976,0.9756,pass,fail,pass,pass
+2390,Digital Rights Management (DRM),Content Management,,27,135.7400,0.9630,pass,pass,pass,pass
+2391,Text to Speech,Synthetic Media,,88,1352.2454,0.9886,pass,pass,fail,pass
+240,Social Media Analytics,Social Media Marketing,,124,1009.2183,0.9677,pass,pass,pass,pass
+2427,Construction Loan Management,Financial Services,services,4,13.1667,1.0000,,,,
+2428,E-Commerce Search,E-Commerce,,41,193.8555,1.0000,pass,pass,pass,fail
+2429,Cloud Migration Assessment Tools,IT Management,,10,41.3135,1.0000,pass,fail,pass,pass
+2430,Malware Analysis Tools,System Security,,16,72.4215,0.9375,pass,fail,pass,pass
+2431,Specification Management,"Environmental, Quality and Safety Management",,6,60.2380,1.0000,fail,fail,pass,pass
+2432,Other GRC Tools,"Governance, Risk & Compliance",other,32,107.7857,0.9688,,,,
+2433,Synthetic Data,Artificial Intelligence,,19,43.6000,0.9474,pass,fail,pass,pass
+2434,Audience Intelligence Platforms,Marketing,,37,196.4687,0.9730,pass,pass,pass,fail
+2435,Coaching,Vertical Industry,,35,135.8619,0.9429,pass,pass,fail,pass
+2436,Online Proctoring,Education,,25,87.2232,1.0000,pass,fail,pass,pass
+2438,Vessel Tracking,Marine,,5,25.5000,1.0000,fail,fail,pass,pass
+2439,Citizen Engagement,Public Sector,,11,12.2167,1.0000,pass,fail,pass,pass
+2440,Government Procurement,Public Sector,,27,104.4000,1.0000,pass,pass,pass,fail
+2441,SAP Store,Marketplace Apps,,230,1380.0712,0.9783,pass,pass,pass,pass
+2442,Public Financial Management (PFM) System,Public Sector,,2,2.3333,1.0000,fail,fail,fail,pass
+2443,Search Monetization,Digital Advertising Tech,,5,5.1611,1.0000,fail,fail,pass,pass
+2444,Secure Code Training,Vulnerability Management,,11,82.8583,1.0000,pass,fail,pass,pass
+2445,Vendor Security and Privacy Assessment,Risk Assessment,,69,517.3178,1.0000,pass,pass,pass,pass
+2447,Last Mile Delivery,Supply Chain & Logistics,,55,174.5759,1.0000,pass,pass,pass,pass
+2453,Sports Marketing Intelligence,Sports,,3,6.6667,1.0000,fail,fail,pass,fail
+2485,Marketo LaunchPoint Apps,Marketplace Apps,,3,8.2000,0.6667,fail,fail,pass,pass
+2486,Video Email,Collaboration & Productivity,,35,282.6041,1.0000,pass,pass,fail,pass
+2487,Digital Advertising Intelligence,Digital Advertising Tech,,42,114.9317,0.9762,pass,pass,pass,fail
+2489,Systems Engineering And MBSE,CAD,,13,61.3910,1.0000,pass,fail,pass,pass
+249,Paid Search Advertising,Digital Advertising Tech,,50,358.0344,0.9600,pass,pass,pass,fail
+2493,Insider Threat Management (ITM),User Threat Prevention,,22,84.7450,1.0000,pass,fail,pass,pass
+2494,Terminal Operating Systems (TOS),Marine,,3,2.1429,1.0000,fail,fail,pass,pass
+2495,IoT Edge Platforms,IoT Management,,11,28.2981,1.0000,pass,fail,fail,pass
+2497,Digital Audio Advertising,Digital Advertising Tech,,17,30.2869,1.0000,pass,fail,pass,fail
+2499,Print On Demand,E-Commerce,,18,252.5363,1.0000,pass,pass,pass,fail
+250,SEO Tools,Marketing,,302,2616.7615,0.9536,pass,pass,fail,pass
+2500,Cloud Kitchen Management,Restaurant,,11,231.7333,0.9091,pass,pass,pass,pass
+2502,Property Intelligence,Real Estate,,35,352.6166,1.0000,pass,pass,fail,pass
+2503,Public Affairs and Advocacy,Political,,14,22.3452,1.0000,pass,fail,pass,pass
+2505,Venture Capital Management,Financial Services,services,25,110.7235,0.9600,,,,
+2506,Feedback Analytics,Customer Service,,100,639.1186,0.9900,pass,pass,pass,pass
+2508,Masonry,Construction,,7,14.2500,1.0000,fail,fail,pass,pass
+2510,Earthworks,Construction,,4,12.9583,1.0000,fail,fail,pass,pass
+2511,Video Platform as a Service (VPaaS),Development,,39,164.2411,1.0000,pass,pass,pass,pass
+2512,Other Political,Political,other,5,16.7500,1.0000,,,,
+252,Staffing,HR,,72,437.8073,0.9444,pass,pass,pass,pass
+253,Sales Gamification,Sales Tools,,30,184.2743,1.0000,pass,pass,pass,pass
+2545,Image Optimization,Content Management,,28,109.2976,0.9286,pass,pass,pass,pass
+2546,Columnar Databases,IT Management,,14,78.1472,0.8571,pass,fail,pass,pass
+2547,Proxy Networks,Confidentiality,,85,1770.7916,0.9765,pass,pass,fail,pass
+2548,Entity Management,"Governance, Risk & Compliance",,15,30.7363,0.9333,pass,fail,pass,pass
+2549,Retail Media Advertising Platforms,Digital Advertising Tech,,30,280.9083,1.0000,pass,pass,pass,pass
+2550,Other Process Automation,Process Automation,other,38,140.4831,0.9737,,,,
+2552,AR Collaboration Tools,Augmented Reality,,9,59.4725,1.0000,fail,fail,pass,pass
+2553,Postal Presort,Vertical Industry,,1,1.0000,1.0000,fail,fail,pass,fail
+258,Emergency Notification,Office Management Software,,31,65.8397,0.9677,pass,fail,pass,pass
+2586,Business Process Simulation,Process Automation,,13,34.4381,0.9231,pass,fail,pass,pass
+2587,UKG Consulting,Implementation Services,services,4,0.6369,1.0000,,,,
+2588,Service Mesh Tools,Cloud Security,,6,12.7143,0.6667,fail,fail,pass,pass
+2589,Programmatic Job Advertising,Recruiting,,9,18.4071,1.0000,fail,fail,pass,pass
+259,Digital Signage,Marketing,,86,4489.5430,0.9651,pass,pass,pass,pass
+2590,Decentralized Identity,Identity Management,,12,13.3333,1.0000,pass,fail,pass,pass
+2591,Data Destruction,IT Management,,17,55.5667,0.9412,pass,fail,pass,pass
+2592,Expert Networks,Business Services,services,10,101.5000,1.0000,,,,
+2594,Payment Card Issuance,Payment,,56,310.0107,0.9821,pass,pass,pass,pass
+2596,Sports Performance Analytics,Sports,,4,2.8333,1.0000,fail,fail,pass,fail
+2597,Other Sports,Sports,other,5,6.2500,0.8000,,,,
+2599,Certificate Lifecycle Management (CLM),Confidentiality,,20,77.2530,1.0000,pass,fail,pass,pass
+26,CPQ,Quote Management,,88,970.7074,0.9886,pass,pass,pass,pass
+260,Digital Asset Management,Content Management,,128,800.2235,0.9922,pass,pass,pass,pass
+261,Video Interviewing,Recruiting,,87,1193.1150,0.9885,pass,pass,pass,pass
+262,Online Reputation Management,Marketing,,126,777.1848,0.9841,pass,pass,pass,pass
+2632,Co-Browsing,Customer Service,,27,304.0653,0.9630,pass,pass,pass,pass
+2633,Skills Management,Talent Management,,39,111.5926,1.0000,pass,pass,pass,pass
+2634,Cloud Edge Security,Cloud Security,,19,71.8012,1.0000,pass,fail,pass,pass
+2636,Digital Mortgage Closing,Financial Services,services,7,17.4206,1.0000,,,,
+2637,Data Privacy Services,Security and Privacy Services,services,16,96.5881,1.0000,,,,
+2638,Medical Simulation,Health Care,,6,10.2917,1.0000,fail,fail,pass,fail
+2640,Nutritionist,Health Care,,17,59.0025,0.9412,pass,fail,fail,pass
+2642,Digital Employee Experience (DEX) Management,IT Management,,26,240.1643,0.9615,pass,pass,pass,pass
+2646,Decision Management Platforms,Process Automation,,17,80.3445,0.9412,pass,fail,pass,pass
+2647,Cloud Security Posture Management (CSPM),Cloud Security,,49,210.5731,1.0000,pass,pass,pass,pass
+2648,ADP Marketplace Apps,Marketplace Apps,,3,9.1428,1.0000,fail,fail,pass,pass
+2649,Robotic Process Automation (RPA) Consultancy Services,Professional Services,services,20,34.6626,1.0000,,,,
+2650,UKG Marketplace,Marketplace Apps,,9,574.8223,1.0000,fail,pass,pass,fail
+2651,Hotel Revenue Management Systems (RMS),Hotel,,9,25.3167,1.0000,fail,fail,pass,pass
+2652,Mortgage Point of Sale (POS),Financial Services,services,6,27.5000,0.8333,,,,
+2686,DataOps Platforms,IT Infrastructure,,58,225.0627,0.9828,pass,pass,pass,pass
+2687,Space Management,Office Management Software,,64,202.8216,0.9844,pass,pass,pass,pass
+2688,Job Board,HR,,29,90.8222,1.0000,pass,fail,fail,pass
+2689,Protective Intelligence Platforms,Vertical Industry,,8,24.4429,1.0000,fail,fail,pass,pass
+2690,Microsegmentation,Network Security,,14,55.2908,1.0000,pass,fail,pass,pass
+2692,Live Blog,Content Management,,2,9.3333,1.0000,fail,fail,pass,pass
+2693,Digital Accessibility Platforms,Web Accessibility,,30,80.4820,0.9667,pass,fail,pass,pass
+2695,Data Warehouse Automation,IT Infrastructure,,15,44.0293,1.0000,pass,fail,pass,pass
+2696,Healthcare Commercial Intelligence,Health Care Operations,,13,39.7333,1.0000,pass,fail,pass,fail
+2697,Customer Education,Customer Service,,41,297.6821,0.9512,pass,pass,pass,pass
+2698,Virtual Career Fair Platforms,Recruiting,,17,116.7823,1.0000,pass,pass,pass,pass
+270,Freelance Platforms,HR,,77,1382.2702,0.9870,pass,pass,fail,pass
+2736,Data Management Software,IT Infrastructure,,12,38.2201,1.0000,pass,fail,pass,pass
+2748,Neurodiversity Cognitive Assessment,Health Care,,3,4.5000,1.0000,fail,fail,fail,pass
+2749,Business Process Management (BPM) Services,Solution Consulting,services,19,28.2540,0.9474,,,,
+275,Mobile App Optimization,Mobile Development,,26,203.5407,1.0000,pass,pass,pass,pass
+2750,Affiliate Marketing Agencies,Marketing Services,services,4,4.8000,0.7500,,,,
+277,Display Advertising,Digital Advertising Tech,,84,223.9661,0.9643,pass,pass,pass,fail
+278,Mobile Advertising,Digital Advertising Tech,,62,94.1655,0.9355,pass,fail,pass,fail
+2784,Partner Ecosystem Platforms,Partnerships Management,,36,381.8217,1.0000,pass,pass,pass,pass
+2785,Food Safety Management,Food,,20,72.8019,1.0000,pass,fail,pass,pass
+2786,Talent Marketplace Platforms,HR,,24,61.1935,0.9583,pass,fail,pass,fail
+2787,Website Change Monitoring,Content Management,,19,51.9012,1.0000,pass,fail,fail,pass
+2788,Fixed Income Pricing Data,Financial Services,services,2,1.6667,1.0000,,,,
+279,Social Media Advertising,Digital Advertising Tech,,112,926.6084,0.9732,pass,pass,pass,pass
+2790,Java Development Tools,Application Development,,1,0.7500,1.0000,fail,fail,pass,fail
+2791,Clinical Decision Support,Health Care Operations,,11,13.7583,1.0000,pass,fail,pass,pass
+2792,Release Notes Management,Development,,6,8.2333,1.0000,fail,fail,pass,pass
+280,Video Advertising,Digital Advertising Tech,,64,175.9689,0.9688,pass,pass,pass,fail
+281,Demand Side Platform (DSP),Digital Advertising Tech,,57,88.8143,0.9649,pass,fail,pass,fail
+2826,Tip Distribution,Restaurant,,10,71.6121,1.0000,pass,fail,pass,pass
+2828,Hospice,Ambulatory,,3,0.6667,1.0000,fail,fail,pass,pass
+2830,Vaccine Tracking,HR,,1,0.1667,1.0000,fail,fail,pass,pass
+2831,Security Compliance,"Governance, Risk & Compliance",,124,935.9184,0.9839,pass,pass,pass,pass
+2832,Attack Surface Management,Vulnerability Management,,78,302.6423,1.0000,pass,pass,pass,pass
+2834,Payments Orchestration,Payment,,29,176.7631,0.9655,pass,pass,fail,pass
+2835,Interactive Application Security Testing (IAST),DevSecOps																											,,9,25.0120,1.0000,fail,fail,pass,pass
+2836,Email Management,Collaboration & Productivity,,59,408.0686,0.9831,pass,pass,pass,pass
+2837,QR Code Generator,Marketing,,75,816.9682,0.9333,pass,pass,fail,fail
+2838,Embedded Integration Platforms,Cloud Data Integration,,35,256.5271,1.0000,pass,pass,pass,pass
+2839,Video Surveillance,Artificial Intelligence,,43,348.3333,1.0000,pass,pass,pass,pass
+286,Supply Side Platform (SSP),Digital Advertising Tech,,22,40.1944,0.9545,pass,fail,pass,fail
+287,Data Management Platform (DMP),Digital Advertising Tech,,33,44.8481,1.0000,pass,fail,pass,pass
+2872,Prior Authorization,Health Care Operations,,6,8.4310,1.0000,fail,fail,fail,fail
+2874,OT Secure Remote Access,System Security,,7,14.1500,1.0000,fail,fail,pass,pass
+2876,Noise Cancellation,Collaboration & Productivity,,4,80.0000,1.0000,fail,fail,pass,pass
+2877,Secrets Management Tools,Data Security,,15,88.9393,0.9333,pass,fail,pass,pass
+2878,Disinformation Detection Tools,Risk Assessment,,15,72.3928,1.0000,pass,fail,pass,pass
+2879,Data Visualization Libraries,Development,,15,118.7953,0.8667,pass,pass,fail,pass
+288,Other Digital Advertising,Digital Advertising Tech,other,42,396.9722,1.0000,,,,
+289,Cross-Channel Advertising,Digital Advertising Tech,,76,167.5617,0.9737,pass,pass,pass,fail
+293,Mechanical Computer-aided Design (MCAD),CAD,,20,301.2917,1.0000,pass,pass,pass,pass
+294,Civil Engineering Design,CAD,,20,324.1666,1.0000,pass,pass,pass,pass
+295,Sketching,CAD,,14,41.0292,1.0000,pass,fail,fail,pass
+296,Other CAD,CAD,other,20,24.5000,0.9000,,,,
+297,Online Community Management,Marketing,,70,577.8951,0.9857,pass,pass,pass,pass
+304,Graph Databases,IT Infrastructure,,24,68.0238,0.9583,pass,fail,pass,pass
+305,Object-Oriented Databases,NoSQL Databases,,8,15.3810,0.7500,fail,fail,pass,fail
+306,Document Databases,NoSQL Databases,,23,42.5186,0.9565,pass,fail,pass,pass
+307,Key Value Databases,NoSQL Databases,,18,77.1147,0.9444,pass,fail,pass,pass
+308,Other Non-Relational Databases,NoSQL Databases,other,1,3.0000,0.0000,,,,
+31,Purchasing,Procurement,,80,367.8291,0.9875,pass,pass,pass,pass
+313,Other Continuous Delivery,CI/CD Tools,other,4,10.0000,0.5000,,,,
+314,Software Testing,Development,,114,829.5113,0.9649,pass,pass,pass,pass
+317,Help Authoring Tool (HAT),Development,,17,30.6166,0.9412,pass,fail,pass,pass
+318,Database as a Service (DBaaS),Database Software,,60,317.9869,0.9333,pass,pass,pass,pass
+319,Event Registration & Ticketing,Event Management,,155,880.5328,0.9548,pass,pass,pass,pass
+320,Mobile Event Apps,Event Management,,64,297.1391,0.9688,pass,pass,pass,pass
+321,Event Management Platforms,Event Management,,128,548.0612,0.9297,pass,pass,pass,pass
+322,Learning Management System (LMS),Education,,73,435.1188,0.9315,pass,pass,pass,pass
+325,Classroom Management,Education,,31,93.8311,1.0000,pass,fail,pass,pass
+326,Assessment,Education,,85,403.9497,0.9765,pass,pass,pass,pass
+327,Study Tools,Education,,32,234.0682,1.0000,pass,pass,fail,pass
+328,Language Learning,Education,,22,91.8000,0.9545,pass,fail,fail,pass
+329,Online Course Providers,Education,,104,609.7457,0.9712,pass,pass,pass,pass
+331,Special Education,Education,,9,18.0833,1.0000,fail,fail,fail,fail
+332,Reference Management,Education,,16,88.1000,0.9375,pass,fail,fail,pass
+333,Other Education,Education,other,37,119.7333,0.9459,,,,
+334,Other Development,Development,other,152,679.8643,0.9474,,,,
+336,Facility Management,Asset Management,,66,282.9694,0.9545,pass,pass,pass,pass
+337,Residential Property Management,Property Management ,,56,390.5714,0.9821,pass,pass,fail,pass
+339,Real Estate CRM,Real Estate,,64,445.5682,1.0000,pass,pass,pass,pass
+340,Real Estate Marketing,Real Estate,,46,350.8833,0.9783,pass,pass,fail,pass
+342,Brokerage Management,Real Estate,,22,78.8333,1.0000,pass,fail,pass,pass
+343,Virtual Tour,Design,,10,46.5000,0.9000,pass,fail,pass,pass
+345,Presentation,Collaboration & Productivity,,97,1251.9397,0.9588,pass,pass,pass,pass
+346,Ad Networks,Digital Advertising Tech,,43,216.2818,0.9767,pass,pass,pass,fail
+347,Press Release Distribution,Public Relations (PR),,40,260.9238,0.9750,pass,pass,pass,pass
+349,Media and Influencer Targeting,Public Relations (PR),,35,186.2456,1.0000,pass,pass,pass,fail
+350,Media Monitoring,Public Relations (PR),,70,316.2455,0.9857,pass,pass,pass,fail
+351,Customer Success,Customer Service,,44,296.0209,0.9773,pass,pass,pass,pass
+354,Legal Research,Legal,,19,43.3333,0.8947,pass,fail,pass,pass
+355,Intellectual Property Management,Legal,,29,175.4167,0.9655,pass,pass,pass,fail
+356,eDiscovery,Legal,,30,97.2333,1.0000,pass,fail,pass,pass
+357,Other Legal,Legal,other,11,33.2500,1.0000,,,,
+359,Multichannel Retail,E-Commerce,,77,286.0642,1.0000,pass,pass,pass,pass
+361,E-Commerce Tools,E-Commerce,,148,754.7821,0.9595,pass,pass,fail,pass
+365,Native Advertising,Digital Advertising Tech,,35,130.1676,1.0000,pass,pass,pass,fail
+367,Attribution,Account-Based Execution,,74,494.3298,0.9865,pass,pass,pass,fail
+370,Other Public Relations,Public Relations (PR),other,8,21.0000,1.0000,,,,
+374,Shipping,Supply Chain & Logistics,,89,329.8603,1.0000,pass,pass,pass,pass
+375,Multiple Listing Service (MLS),Real Estate,,20,42.5167,1.0000,pass,fail,fail,pass
+376,Auction,Vertical Industry,,29,108.0262,1.0000,pass,pass,pass,pass
+379,Car Rental,Automotive,,15,47.0000,0.9333,pass,fail,pass,pass
+380,Vacation Rental,Real Estate,,43,322.4833,1.0000,pass,pass,fail,pass
+384,Construction Estimating,Construction Management,,68,401.0659,0.9559,pass,pass,pass,pass
+386,Construction Accounting,Construction Management,,42,271.8183,1.0000,pass,pass,pass,pass
+388,Auto Repair,Automotive,,34,210.0000,1.0000,pass,pass,pass,pass
+389,Car Dealer,Automotive,,26,59.3333,0.9615,pass,fail,pass,pass
+392,Loan Servicing,Loan,services,19,80.3277,1.0000,,,,
+393,Loan Origination,Loan,services,44,150.1944,1.0000,,,,
+394,HVAC,Construction,,21,101.4242,1.0000,pass,pass,pass,pass
+395,Assisted Living,Ambulatory,,16,34.2667,0.9375,pass,fail,pass,pass
+4,Contract Management,Sales Tools,,107,536.9437,0.9907,pass,pass,pass,pass
+40,Managed Hosting,Web Hosting,,102,682.9323,0.9510,pass,pass,fail,pass
+400,Game Engine,Game Development,,5,16.7083,1.0000,fail,fail,fail,pass
+401,3D Rendering,3D Design,,43,949.3983,1.0000,pass,pass,fail,pass
+402,Physics Engine,Game Development,,1,1.0000,1.0000,fail,fail,pass,pass
+403,Audio Engine,Game Development,,0,0.0000,0.0000,fail,fail,skip,skip
+405,Gaming Tools,Game Development,,23,75.3507,0.9130,pass,fail,pass,pass
+407,Kennel,Pet Care,,8,7.1667,1.0000,fail,fail,fail,pass
+409,Landscape Design,Vertical Industry,,9,154.0000,1.0000,fail,pass,fail,pass
+410,Pest Control,Vertical Industry,,14,32.2826,1.0000,pass,fail,pass,pass
+412,Product Information Management (PIM),E-Commerce,,56,312.6129,1.0000,pass,pass,pass,pass
+414,Courier,Vertical Industry,,8,4.6917,1.0000,fail,fail,fail,pass
+416,Aviation MRO,Aviation,,13,24.4364,1.0000,pass,fail,pass,pass
+417,Cleaning Services,Vertical Industry,services,29,55.1576,0.9655,,,,
+418,Bakery,Vertical Industry,,1,1.0000,1.0000,fail,fail,fail,fail
+419,Florist,Vertical Industry,,2,4.0000,1.0000,fail,fail,pass,pass
+42,Sales Compensation,Sales Tools,,45,2384.7253,0.9778,pass,pass,pass,pass
+420,Tour Operator,Travel Arrangement,,29,85.4857,1.0000,pass,fail,pass,pass
+422,Towing,Automotive,,2,2.0000,1.0000,fail,fail,pass,pass
+423,Jewelry Store Management,Vertical Industry,,8,10.6667,1.0000,fail,fail,pass,pass
+424,Child Care,Vertical Industry,,25,297.7833,0.9200,pass,pass,pass,pass
+425,Waste Management,Vertical Industry,,9,8.7941,0.8889,fail,fail,pass,pass
+426,Political Campaign,Political,,7,47.7619,1.0000,fail,fail,fail,pass
+428,Fire Department,Public Safety,,10,13.9583,1.0000,pass,fail,pass,pass
+429,Jail Management,Law Enforcement,,1,0.3333,1.0000,fail,fail,fail,pass
+431,CMMS,Asset Management,,99,394.2814,0.9394,pass,pass,pass,pass
+434,Hotel Management,Hotel,,40,82.2333,0.9000,pass,fail,pass,pass
+436,Foodservice Management,Food,,12,12.9226,0.9167,pass,fail,pass,fail
+437,Food Traceability,Food,,19,53.2408,1.0000,pass,fail,pass,pass
+438,Restaurant Management,Restaurant,,78,402.9415,0.9103,pass,pass,pass,pass
+439,Foodservice Distribution,Food,,10,22.7019,1.0000,pass,fail,pass,pass
+44,Email,Collaboration & Productivity,,45,629.9571,0.9111,pass,pass,pass,pass
+440,Catering,Hotel,,5,49.2667,1.0000,fail,fail,pass,pass
+441,Medical Billing,Health Care Operations,,51,85.1314,1.0000,pass,fail,pass,pass
+442,Patient Scheduling,Patient Experience,,57,95.5824,0.9825,pass,fail,pass,pass
+443,Medical Practice Management,Health Care,,97,336.6597,0.9485,pass,pass,fail,pass
+444,EHR,Health Care,,106,219.4219,0.9906,pass,pass,pass,pass
+446,Clinical Trial Management Systems,Clinical Research,,18,75.2500,0.9444,pass,fail,pass,fail
+447,LIMS,Laboratory,,47,134.9214,1.0000,pass,pass,pass,pass
+448,Radiology Information Systems,Medical Imaging,,7,9.2500,1.0000,fail,fail,pass,pass
+449,Court Management,Law Enforcement,,1,0.5000,1.0000,fail,fail,pass,pass
+450,Optometry,Specialty Practice Management,,15,100.3182,0.9333,pass,pass,fail,pass
+451,Home Care Agency Management,Ambulatory,,29,156.7917,0.9655,pass,pass,pass,pass
+452,Library Management Systems,Education,,6,10.2000,1.0000,fail,fail,pass,pass
+453,Public Transportation,Public Sector,,3,6.5000,1.0000,fail,fail,fail,pass
+455,Exploration,Oil and Gas,,4,2.9167,1.0000,fail,fail,pass,fail
+456,Geology and Seismic,Oil and Gas,,8,7.4167,1.0000,fail,fail,pass,pass
+457,Oil and Gas Engineering,Oil and Gas,,0,0.0000,0.0000,fail,fail,skip,skip
+458,Oil Production,Oil and Gas,,3,1.2500,1.0000,fail,fail,pass,pass
+459,Oil and Gas Back Office,Oil and Gas,,5,4.0000,1.0000,fail,fail,pass,pass
+46,Sales Intelligence,Sales Tools,,292,3698.0027,0.9829,pass,pass,pass,fail
+460,Oil and Gas Simulation and Modeling,Oil and Gas,,4,39.2500,1.0000,fail,fail,pass,pass
+461,Oil and Gas Training,Oil and Gas,,1,0.6429,1.0000,fail,fail,pass,pass
+462,Oil and Gas Project Management,Oil and Gas,,3,10.8000,1.0000,fail,fail,pass,pass
+463,Oil and Gas Asset Management,Oil and Gas,,5,3.8333,1.0000,fail,fail,pass,pass
+464,Dry Cleaning,Vertical Industry,,4,17.5000,1.0000,fail,fail,pass,pass
+465,Funeral Home,Vertical Industry,,4,5.0000,0.7500,fail,fail,pass,pass
+466,Parking Management,Vertical Industry,,16,24.2119,1.0000,pass,fail,pass,pass
+467,Chiropractic,Specialty Practice Management,,14,43.9303,0.9286,pass,fail,pass,pass
+468,Physical Therapy,Ambulatory,,19,49.6157,1.0000,pass,fail,fail,pass
+469,Camp Management,Vertical Industry,,17,35.1464,0.8235,pass,fail,pass,pass
+470,Forestry,Vertical Industry,,3,3.4000,1.0000,fail,fail,pass,pass
+471,Parks and Recreation,Vertical Industry,,9,8.8631,1.0000,fail,fail,fail,pass
+472,Public Works,Vertical Industry,,4,1.9444,1.0000,fail,fail,fail,pass
+474,Mining,Vertical Industry,,6,6.1667,1.0000,fail,fail,pass,pass
+475,Audience Response,Event Management,,46,453.0999,0.9565,pass,pass,pass,pass
+477,Other Event Management,Event Management,other,24,47.5833,1.0000,,,,
+478,Event Planning,Event Management,,53,228.2172,0.9434,pass,pass,pass,pass
+479,Social Customer Service,Customer Service,,87,805.0627,0.9885,pass,pass,pass,pass
+486,Donor Prospect Research,Nonprofit,,10,89.2000,1.0000,pass,fail,pass,pass
+488,Other Nonprofit,Nonprofit,other,11,26.6667,1.0000,,,,
+49,Pricing,Quote Management,,29,77.2734,1.0000,pass,fail,pass,pass
+491,CMS Tools,Content Management,,58,209.6328,0.9828,pass,pass,fail,pass
+493,Lead Capture,Lead Generation,,197,2031.1132,0.9746,pass,pass,pass,pass
+494,Visitor Identification,Lead Generation,,80,896.5706,0.9625,pass,pass,pass,pass
+496,Other Lead Generation,Lead Generation,other,86,1055.6833,0.9419,,,,
+497,Lead Intelligence,Lead Generation,,192,2965.4332,0.9792,pass,pass,pass,fail
+498,Lead Mining,Lead Generation,,86,1254.0831,0.9651,pass,pass,pass,fail
+500,Video Editing,Video,,140,2515.6781,0.9714,pass,pass,fail,pass
+51,Web Content Management,Content Management,,109,862.5783,0.9908,pass,pass,pass,pass
+535,Mobile Crash Reporting,Mobile Analytics,,11,11.4935,0.9091,pass,fail,pass,pass
+538,Desktop Database,Database Software,,9,48.1286,0.8889,fail,fail,pass,pass
+539,WYSIWYG Editors,Editor,,11,42.7382,1.0000,pass,fail,pass,pass
+541,XML Databases,NoSQL Databases,,4,11.0476,1.0000,fail,fail,pass,fail
+542,RDF Databases,NoSQL Databases,,3,1.0667,1.0000,fail,fail,pass,pass
+543,ALM Software,DevOps,,13,74.8485,0.9231,pass,fail,pass,pass
+546,Java Web Frameworks,Web Frameworks,,13,23.0000,0.4615,pass,fail,pass,skip
+547,PHP Web Frameworks,Web Frameworks,,8,26.5000,1.0000,fail,fail,pass,pass
+548,Python Web Frameworks,Web Frameworks,,3,18.0000,1.0000,fail,fail,fail,pass
+551,Mobile Development Frameworks,Mobile Development,,12,70.5549,1.0000,pass,fail,fail,pass
+552,Drag and Drop App Builder,Mobile Development,,49,248.6631,1.0000,pass,pass,pass,pass
+554,Mobile App Debugging,Mobile Development,,13,23.8961,0.8462,pass,fail,pass,pass
+556,Mobile Backend-as-a-Service (mBaaS),Mobile Development,,9,36.8750,1.0000,fail,fail,pass,fail
+557,Other Mobile Development,Mobile Development,other,9,8.5000,1.0000,,,,
+558,Other Web Frameworks,Web Frameworks,other,11,175.0000,0.7273,,,,
+559,Machine Translation,Localization,,38,539.8112,0.9474,pass,pass,fail,fail
+56,Partner Relationship Management (PRM),Partnerships Management,,22,215.1288,1.0000,pass,pass,pass,pass
+560,Computer-Assisted Translation,Localization,,30,277.5439,0.9000,pass,pass,fail,pass
+561,Translation Management,Content Management,,43,378.1250,0.9767,pass,pass,fail,pass
+564,Static Code Analysis,DevSecOps																											,,31,73.0157,1.0000,pass,fail,pass,pass
+57,Proposal,Quote Management,,103,461.0799,1.0000,pass,pass,pass,pass
+571,Web Design,Software Design,,62,235.2914,0.9516,pass,pass,pass,pass
+576,3D Modeling,3D Design,,50,1072.5191,0.9800,pass,pass,fail,pass
+577,Drawing,Graphic Design,,13,92.0000,1.0000,pass,fail,fail,pass
+580,Photo Editing,Photography,,225,2389.5331,0.9289,pass,pass,fail,pass
+581,Video Effects,Video,,12,71.1762,1.0000,pass,fail,fail,pass
+582,Animation,Video,,35,833.2192,1.0000,pass,pass,fail,pass
+583,Video Hosting,Video,,70,410.5457,0.9714,pass,pass,pass,pass
+585,Audio Editing,Design,,37,340.7502,1.0000,pass,pass,fail,pass
+587,3D Painting,3D Design,,6,660.1680,1.0000,fail,pass,fail,pass
+588,Diagramming,Design,,47,349.1480,0.9787,pass,pass,pass,pass
+59,Cloud Platform as a Service (PaaS),Development,,63,786.9601,0.9683,pass,pass,pass,pass
+591,Employee Engagement,Talent Management,,248,5390.4941,0.9919,pass,pass,pass,pass
+592,Other Video,Video,other,96,282.2500,0.9583,,,,
+594,Insurance Suites,Insurance,,10,41.6000,0.9000,pass,fail,pass,pass
+595,Insurance Policy Administration Systems,Insurance,,5,9.5833,1.0000,fail,fail,pass,pass
+596,Insurance Claims Management,Insurance,,20,44.9000,1.0000,pass,fail,pass,pass
+597,Underwriting & Rating,Insurance,,14,95.2944,1.0000,pass,fail,pass,pass
+598,Insurance Billing,Insurance,,8,55.4500,1.0000,fail,fail,pass,pass
+6,Print Fulfillment Services,Marketing,services,32,232.4735,0.9375,,,,
+600,Life Insurance Policy Administration Systems,Insurance,,4,5.7500,1.0000,fail,fail,pass,pass
+601,Property & Casualty Policy Administration Systems,Insurance,,9,16.7000,1.0000,fail,fail,pass,pass
+602,Insurance Compliance,Insurance,,13,64.4333,1.0000,pass,fail,pass,pass
+603,Integrated Workplace Management Systems (IWMS),Real Estate,,19,29.1802,1.0000,pass,fail,pass,pass
+604,Server Virtualization,IT Infrastructure,,40,494.4668,0.8750,pass,pass,pass,pass
+614,Other Sales,Sales Tools,other,49,181.2500,0.9796,,,,
+615,App Monetization Platforms,Digital Advertising Tech,,21,47.3485,0.9048,pass,fail,pass,pass
+616,Publisher Ad Server,Digital Advertising Tech,,26,47.0222,0.9231,pass,fail,fail,fail
+617,Other Marketing,Marketing,other,144,683.4691,0.9583,,,,
+619,Website Builder,Content Management,,185,1718.6409,0.9784,pass,pass,fail,pass
+620,Analytics Platforms,Analytics Tools & Software,,158,1390.8261,0.9810,pass,pass,pass,pass
+623,Market Intelligence,Marketing,,113,611.4753,0.9646,pass,pass,pass,fail
+624,Marketing Analytics,Marketing,,241,1265.3867,0.9751,pass,pass,pass,fail
+625,Other Analytics,Analytics Tools & Software,other,138,464.5778,0.9348,,,,
+627,Inbound Call Tracking,Marketing,,26,163.6729,1.0000,pass,pass,pass,pass
+629,Other Customer Service,Customer Service,other,38,71.4692,0.9737,,,,
+630,A/B Testing,Conversion Rate Optimization Tools,,76,397.4515,0.9868,pass,pass,pass,pass
+631,Heatmap Tools,Conversion Rate Optimization Tools,,40,258.8870,0.9750,pass,pass,pass,pass
+632,Landing Page Builders,Conversion Rate Optimization Tools,,125,1097.3321,0.9920,pass,pass,pass,pass
+633,Other Conversion Rate Optimization,Conversion Rate Optimization Tools,other,17,46.5000,1.0000,,,,
+635,Project-Based ERP,ERP,,32,570.8975,0.9688,pass,pass,pass,pass
+639,Other Hosting Platforms,Hosting,other,15,180.0000,1.0000,,,,
+643,Other Office,Office Management Software,other,49,300.3500,0.9388,,,,
+644,Other Email,Collaboration & Productivity,other,41,311.6667,0.9512,,,,
+645,Spreadsheets,Collaboration & Productivity,,37,816.2508,0.9730,pass,pass,pass,pass
+647,Other Collaboration,Collaboration & Productivity,other,62,144.7666,0.9032,,,,
+649,Other B2B Services,Other Services,other,75,196.8595,0.9600,,,,
+650,Other IT Infrastructure,IT Infrastructure,other,36,112.2968,1.0000,,,,
+651,Container Management,Containerization,,38,167.2278,0.9211,pass,pass,pass,pass
+652,Note-Taking Software,Collaboration & Productivity,,68,1696.0697,0.9706,pass,pass,pass,pass
+654,Web Client Accelerator,Web Accelerator,,2,5.5000,1.0000,fail,fail,pass,pass
+655,Web Server Accelerator,Web Accelerator,,11,17.0833,1.0000,pass,fail,pass,pass
+657,Barcode,Inventory Management,,37,98.8199,1.0000,pass,fail,pass,pass
+658,Version Control Hosting,Source Code Management,,16,75.0716,0.9375,pass,fail,pass,pass
+659,Version Control Clients,Source Code Management,,9,38.7619,1.0000,fail,fail,pass,pass
+662,Other Design,Design,other,119,358.9757,0.9748,,,,
+664,Farm Management,Agriculture,,2,3.2500,1.0000,fail,fail,pass,fail
+665,Livestock Management,Agriculture,,2,2.0000,1.0000,fail,fail,fail,fail
+667,Other Health Care,Health Care,other,27,60.4833,0.9630,,,,
+668,Other Construction,Construction,other,22,116.7956,0.9545,,,,
+669,Other Real Estate,Real Estate,other,47,388.0333,1.0000,,,,
+67,Salesforce AppExchange Apps,Marketplace Apps,,156,745.3412,0.9936,pass,pass,pass,pass
+670,Other Insurance,Insurance,other,23,170.5000,1.0000,,,,
+671,Other Automotive,Automotive,other,11,35.5000,0.9091,,,,
+673,Other Vertical Industry,Vertical Industry,other,65,166.1190,0.9846,,,,
+674,Other Child Care,Vertical Industry,other,3,3.0000,1.0000,,,,
+675,Church Management,Church,,34,64.4833,0.9706,pass,fail,pass,pass
+676,Other Publisher Management,Digital Advertising Tech,other,6,112.4000,1.0000,,,,
+678,Taxi & Limousine,Transportation,,6,7.0000,1.0000,fail,fail,pass,pass
+68,Other Finance & Admin.,Accounting & Finance,other,65,547.6167,0.9846,,,,
+680,Legal Practice Management,Legal,,55,164.0055,1.0000,pass,pass,pass,pass
+681,Influencer Marketing Platforms,Social Media Marketing,,145,1120.1049,0.9655,pass,pass,pass,fail
+682,Other Food,Food,other,9,20.3333,1.0000,,,,
+686,Artificial Neural Network,Deep Learning,,11,93.7500,0.5455,pass,fail,pass,pass
+692,Data Science and Machine Learning Platforms,Artificial Intelligence,,114,640.5881,0.9298,pass,pass,pass,pass
+693,Dental Imaging,Dental,,10,21.6667,1.0000,pass,fail,pass,pass
+694,Dental Practice Management,Dental,,28,270.2000,0.9286,pass,pass,pass,pass
+695,Other Dental,Dental,other,8,12.7333,1.0000,,,,
+699,On-Demand Staffing Services,Staffing Services,services,28,66.9327,1.0000,,,,
+700,Other Staffing Services,Staffing Services,other,3,3.0000,1.0000,,,,
+701,Recruiting Agencies,Staffing Services,services,69,595.2416,0.9855,,,,
+71,Mobile Marketing,Marketing,,105,549.7609,0.9810,pass,pass,pass,pass
+73,Firewall Software,Network Security,,39,493.5977,0.9231,pass,pass,pass,pass
+733,Interpretation,Translation Services,services,6,1.2333,1.0000,,,,
+734,Multilingual Desktop Publishing,Translation Services,services,6,5.9769,1.0000,,,,
+735,Transcription Services,Translation Services,services,16,13.0269,1.0000,,,,
+737,App Localization,Localization Services,services,10,8.4158,1.0000,,,,
+738,eLearning Localization,Localization Services,services,4,1.0491,1.0000,,,,
+739,Marketing Localization,Localization Services,services,7,4.5460,1.0000,,,,
+74,Data Quality,IT Infrastructure,,84,207.4280,1.0000,pass,pass,pass,pass
+740,Multimedia Localization,Localization Services,services,13,17.5825,1.0000,,,,
+741,Game Localization,Localization Services,services,9,5.7491,1.0000,,,,
+742,Software Localization,Localization Services,services,7,2.2158,1.0000,,,,
+743,Website Localization,Localization Services,services,15,8.9325,0.9333,,,,
+744,Audio Translation,Translation,services,9,162.0500,1.0000,,,,
+745,Document Translation,Translation,services,21,38.5491,1.0000,,,,
+746,Website Translation,Translation,services,9,11.8658,1.0000,,,,
+747,Real-Time Text Translation,Translation,services,7,3.5769,0.8571,,,,
+748,Video Translation Services,Translation,services,15,6.5825,1.0000,,,,
+763,Business Intelligence (BI) Consulting,Solution Consulting,services,49,84.3930,0.9592,,,,
+764,Cloud Consulting,Solution Consulting,services,51,149.5819,1.0000,,,,
+765,Cybersecurity Consulting,Security and Privacy Services,services,77,243.9650,0.9870,,,,
+766,Digital Transformation Consulting,Solution Consulting,services,86,118.1085,1.0000,,,,
+767,IT Infrastructure Consulting,Solution Consulting,services,26,12.0802,1.0000,,,,
+768,Mobility Consulting,Solution Consulting,services,9,3.1544,1.0000,,,,
+769,IT Strategy Consulting,Solution Consulting,services,30,27.1419,1.0000,,,,
+770,Cemetery,Vertical Industry,,0,0.0000,0.0000,fail,fail,skip,skip
+774,Digital Marketing,Advertising Agencies,services,332,687.7297,0.9880,,,,
+775,Experiential Marketing Agencies,Advertising Agencies,services,6,6.5444,1.0000,,,,
+776,Traditional Advertising,Advertising Agencies,services,6,2.6278,1.0000,,,,
+777,Email Marketing Services,Outbound Marketing,services,58,125.3410,1.0000,,,,
+778,Mobile Marketing Companies,Outbound Marketing,services,19,79.3444,1.0000,,,,
+780,Content Marketing Agencies,Inbound Marketing,services,65,89.4732,1.0000,,,,
+782,SEO Services,Search Engine Marketing (SEM),services,236,503.8073,0.9746,,,,
+783,PPC Services,Search Engine Marketing (SEM),services,96,170.2143,0.9688,,,,
+784,Social Media Marketing (SMM) Companies,Inbound Marketing,services,108,228.7011,0.9630,,,,
+785,Branding Agencies,Marketing Services,services,60,108.3194,1.0000,,,,
+786,PR Firms,Marketing Services,services,32,94.5833,1.0000,,,,
+787,Marketing Strategy,Marketing Services,services,104,193.4278,1.0000,,,,
+790,Recruitment Marketing,Talent Acquisition Suites,,93,845.7563,0.9785,pass,pass,pass,pass
+792,Other Public Safety,Public Safety,other,6,14.5000,1.0000,,,,
+793,Other Recruiting,Recruiting,other,75,508.4512,0.9467,,,,
+795,Business Filing and Licensing,Business Services,services,12,18.7000,1.0000,,,,
+797,Accounting Firms,Business Finance,services,24,42.4533,0.9583,,,,
+798,Bookkeeping Services,Business Finance,services,31,88.9500,0.9677,,,,
+799,Financial Consulting,Business Finance,services,28,60.5867,1.0000,,,,
+80,Infrastructure as a Service (IaaS),IT Infrastructure,,71,510.2584,0.9155,pass,pass,pass,pass
+800,Other Business Finance,Business Finance,other,18,78.0000,0.9444,,,,
+801,Tax Services,Business Finance,services,23,133.8867,1.0000,,,,
+803,Benefits Consulting,HR Services,services,19,47.6667,1.0000,,,,
+804,HR Consulting,HR Services,services,24,46.8852,0.9167,,,,
+805,Health & Safety,HR Services,services,7,46.2000,1.0000,,,,
+806,Other HR Services,HR Services,other,7,59.0000,1.0000,,,,
+807,Payroll Services,HR Services,services,32,125.3917,0.9062,,,,
+808,Training & Development,HR Services,services,42,161.1117,0.9048,,,,
+81,Subscription Management,E-Commerce,,90,231.4448,0.9778,pass,pass,pass,pass
+810,Corporate Law Firms,Legal Services,services,4,10.5000,1.0000,,,,
+811,Intellectual Property (IP) Law,Legal Services,services,3,5.5000,1.0000,,,,
+812,Other Legal Services,Legal Services,other,5,9.0000,1.0000,,,,
+813,Other Implementation Services,Implementation Services,other,6,2.9695,1.0000,,,,
+814,Other Solution Consulting,Solution Consulting,other,5,10.5714,1.0000,,,,
+820,Certinia Consulting,Implementation Services,services,1,113.5000,1.0000,,,,
+871,Meeting Management,Collaboration & Productivity,,79,579.1192,0.9747,pass,pass,pass,pass
+872,Multi-level Marketing (MLM),Marketing,,15,94.5000,1.0000,pass,fail,pass,pass
+873,Other Finance,Financial Services,other,49,156.2500,0.9796,,,,
+874,Core Banking,Financial Services,services,14,21.4762,0.9286,,,,
+888,Pegasystems Consulting,Implementation Services,services,3,1.2354,0.6667,,,,
+891,Hotel Reservations,Reservation,,15,61.6499,1.0000,pass,fail,pass,pass
+893,Other Hospitality,Hospitality,other,24,71.0455,0.9583,,,,
+894,Restaurant Reservations,Reservation,,20,86.4024,0.8500,pass,fail,pass,pass
+895,Other Reservations,Reservation,other,4,3.0000,1.0000,,,,
+898,Reference Check,Pre-Employment Screening,,33,237.0055,0.9697,pass,pass,pass,pass
+9,Proactive Notification,Customer Service,,51,257.7678,0.9804,pass,pass,pass,pass
+900,Other Social Media,Social Media Marketing,other,67,181.7333,0.9552,,,,
+93,Corporate Tax,Tax Software,,49,292.4880,0.9592,pass,pass,pass,pass
+935,Marina Management,Marine,,2,1.5000,0.5000,fail,fail,pass,pass
+936,Harbor Operations,Marine,,0,0.0000,0.0000,fail,fail,skip,skip
+937,Other Marine,Marine,other,7,6.5000,1.0000,,,,
+938,Other Oil and Gas,Oil and Gas,other,6,11.2500,0.8333,,,,
+941,Cisco Cloud Resellers,Cisco Channel Partners,services,3,14.5000,1.0000,,,,
+942,Cisco Data Center Resellers,Cisco Channel Partners,services,1,0.2143,1.0000,,,,
+943,Cisco Hardware Resellers,Cisco Channel Partners,services,0,0.0000,0.0000,,,,
+944,Cisco Unified Communications Resellers,Cisco Channel Partners,services,4,7.5000,1.0000,,,,
+945,Other Cisco Resellers,Cisco Channel Partners,other,2,1.2000,1.0000,,,,
+946,NetSuite Resellers,NetSuite Ecosystem Services,services,16,22.7706,1.0000,,,,
+947,Salesforce Channel Partners,Value-Added Resellers (VARs),services,6,2.9405,1.0000,,,,
+948,Adobe Channel Partners,Value-Added Resellers (VARs),services,7,4.7333,0.8571,,,,
+949,Acumatica Channel Partners,Value-Added Resellers (VARs),services,13,36.2308,1.0000,,,,
+962,Sage Intacct Channel Partners,Sage Channel Partners,services,18,83.5677,1.0000,,,,
+963,Deltek Resellers,Ecosystem Service Providers,services,3,0.6300,1.0000,,,,
+965,Sage 50 Resellers,Sage Channel Partners,services,1,0.0769,1.0000,,,,
+966,Sage 100 Resellers,Sage Channel Partners,services,12,58.0808,1.0000,,,,
+967,Sage 300 Resellers,Sage Channel Partners,services,8,37.8308,1.0000,,,,
+968,Sage 500 Resellers,Sage Channel Partners,services,5,1.2317,1.0000,,,,
+969,Sage BusinessWorks Resellers,Sage Channel Partners,services,0,0.0000,0.0000,,,,
+970,Sage BusinessVision Resellers,Sage Channel Partners,services,0,0.0000,0.0000,,,,
+971,Sage CRM Resellers,Sage Channel Partners,services,7,20.1532,1.0000,,,,
+972,Sage HRMS Resellers,Sage Channel Partners,services,7,1.4864,1.0000,,,,
+973,Sage X3 Resellers,Sage Channel Partners,services,7,2.3555,1.0000,,,,
+974,Other Sage Resellers,Sage Channel Partners,other,1,0.1538,1.0000,,,,
+975,Epicor Channel Partners,Value-Added Resellers (VARs),services,0,0.0000,0.0000,,,,
+976,Qlik Channel Partners,Value-Added Resellers (VARs),services,1,1.0000,1.0000,,,,
+977,Sage Fixed Assets Resellers,Sage Channel Partners,services,4,0.9388,1.0000,,,,
+978,Autodesk Channel Partners,Value-Added Resellers (VARs),services,4,6.3667,1.0000,,,,
+988,Other Transportation,Transportation,other,7,39.0000,1.0000,,,,
+99,Other HR,HR,other,69,237.4524,0.9710,,,,
+993,Infor LN Resellers,Infor ERP Resellers,services,0,0.0000,0.0000,,,,
+994,Infor M3 Resellers,Infor ERP Resellers,services,0,0.0000,0.0000,,,,
+995,Infor SyteLine Resellers,Infor ERP Resellers,services,1,0.5000,1.0000,,,,
+996,Infor CRM Resellers,Infor Channel Partners,services,0,0.0000,0.0000,,,,
+997,Infor EAM Resellers,Infor Channel Partners,services,0,0.0000,0.0000,,,,
+998,Infor SunSystems Resellers,Infor Channel Partners,services,0,0.0000,0.0000,,,,
+999,Infor Xi Resellers,Infor Channel Partners,services,0,0.0000,0.0000,,,,

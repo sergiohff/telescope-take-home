@@ -112,6 +112,22 @@ def run(root: Path | None = None, weights: dict[str, float] | None = None) -> li
     return write_outputs(base, report_inputs(inputs, result, active_weights))
 
 
+GATE_COLUMNS: tuple[str, ...] = (
+    "market_id", "market_name", "parent_name", "excluded_reason", "n_products_last24",
+    "n_reviews_last24", "coverage", "gate_G1", "gate_G2", "gate_G3", "gate_G4",
+)
+
+
+def run_gates(root: Path | None = None) -> list[Path]:
+    """Write only the scope-gate outcomes; the ranking comes from review/model_ranking.py."""
+    base = output_root() if root is None else Path(root)
+    inputs = load_inputs(base)
+    result = score_markets(inputs.markets, inputs.signals, dict(config.WEIGHTS))
+    gates_path = base / "foundation" / "gates.csv"
+    result.scored[list(GATE_COLUMNS)].to_csv(gates_path, index=False, float_format="%.4f")
+    return [gates_path]
+
+
 def main() -> int:
     for path in run():
         print(f"wrote {path}")

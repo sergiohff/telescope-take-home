@@ -1,0 +1,6 @@
+feature,meaning,weight,weight_share,bootstrap_p5,bootstrap_p95
+growth_w1,review growth vs G2,-0.0549,0.075,-0.1057,-0.0043
+log_reviews_w1,review volume,0.1118,0.153,0.0729,0.15
+new_product_share_w1,share of new products,0.0662,0.09,0.022,0.1149
+early_rounds_per_product,early-stage rounds per product,0.4498,0.614,0.3873,0.5026
+log_parent_exits,exits in the parent category,0.0502,0.068,-0.006,0.1081

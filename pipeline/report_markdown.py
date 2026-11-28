@@ -67,7 +67,7 @@ def _funnel_section(inputs: ReportInputs) -> list[str]:
 def _market_section(inputs: ReportInputs, market: pd.Series) -> list[str]:
     result = inputs.result
     market_id = market["market_id"]
-    flags = ["robust" if market["robust"] else "not robust"]
+    flags = [{"yes": "robust", "mostly": "mostly robust", "no": "not robust"}[_robust_label(market)]]
     if market["low_confidence"]:
         flags.append("low confidence")
     lines = [
